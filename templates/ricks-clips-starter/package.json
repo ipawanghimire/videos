@@ -1,0 +1,26 @@
+{
+  "name": "remotion-3d-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic 9:16 vertical Remotion + Three.js + React Three Fiber starter template",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render MainShort out/video.mp4 --codec=h264 --pixel-format=yuv420p",
+    "still": "remotion still MainShort out/preview.png --frame=45",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/three": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.175.0",
+    "typescript": "^5.8.0"
+  }
+}

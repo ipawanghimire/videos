@@ -1,0 +1,596 @@
+Everyone teaches you how to make those
+3D videos with Claude Code, but nobody
+teaches you how to use antigravity to do
+it for free. Take a look at this
+channel, Zelva Studio. It has been going
+viral recently, and everyone has been
+wondering how to make videos in this
+style. the ones that put it behind a
+paywall still can't figure out how to
+achieve this style. Well, I managed to
+successfully replicate his style, and
+I'm giving it out to you for free. I
+also replicated Rick Clips videos, I
+replicated Zack D Films, and Fern. No
+blender, just code. At first, I didn't
+think antigravity could even make those
+cool 3D videos until I actually used it.
+I never ran out of credits, and
+generations were 10 times faster than
+with Claude. So this video is going to
+be a well-detailed course on how to
+actually make 3D videos with antigravity
+for free. We are going to replicate
+different 3D styles of different YouTube
+channels that are going viral as we
+speak. The very last one will cover how
+to make videos like Zelva Studios. So
+first, we'll show you how to make videos
+like Rick Clips. Then we'll show you how
+to make Netflix-style documentaries.
+Then pixelated 3D explainers. Then the
+viral In This Town Roblox meme. Then
+we'll show you how to make Zack D
+Films-type videos. Then Fern-style of 3D
+videos. And lastly, Zelva Studio-style
+of videos. All with antigravity for
+free. This course is going to be packed
+with knowledge. Now we are going to use
+a lot of skills, references, prompts,
+and documents in this video. If you want
+them for free, first like the video,
+then subscribe to the channel, and
+comment, I want the AI document. Once my
+bot sees you've done all three of these
+things, it'll send it over to you.
+Here are five antigravity skills that
+would help you a lot in this video. One,
+Three.js skills. Builds your 3D scenes,
+cameras, and lighting. Two, watch. Your
+agent watches any video frame by frame.
+Three, REA video. Reverse engineers any
+video shot by shot. Four, shot director.
+Real camera language for shot. Five, web
+app testing. Your agent checks its own
+renders. Now, let's get started. Part
+one, Ricks Clips. A 3D stickman style
+with 220,000 subscribers
+and 12 million views on one short.
+Okay, so this is the very first style
+that we are going to replicate with
+Anti-Gravity.
+A lot of people have made tons of
+tutorials on this because the style is
+actually very unique and it is going
+viral right now as we speak. It's
+accumulating thousands and thousands of
+views. Actually, millions of views. As
+you can see, 12 million views. And I'm
+going to show you how we can replicate
+this for free with Anti-Gravity as the
+very first lesson in this course.
+So I'm going to teach you how you can
+actually engineer the prompt for this.
+Then afterward, I'll show you how to get
+the skill that I'm going to make so that
+it's easier for you. But first of all,
+you need to be able to learn how to
+engineer the prompt yourself so that if
+there's any other style you want to
+replicate, you can work together with
+Anti-Gravity to achieve it. So I want
+you to open up your Anti-Gravity and
+make sure you have a project set up
+specifically for what you're doing.
+Whenever you come across a video whose
+style you'd like to replicate, what you
+want to do is get a few reference videos
+from the site.
+So I've gotten two videos from this
+particular channel and essentially this
+is what you are going to do.
+Here you want to describe the style you
+want to replicate and don't worry about
+the documents provided. You can just
+retrieve them to see the mechanism of
+how it works and then you can basically
+paste it in here. For this, you actually
+want to use the free model that is also
+capable, which is Gemini 4 Neon in here.
+And essentially, it's to create this PDF
+guide for Gemini to follow. Now this
+particular PDF will also be in the
+description for easy access so that you
+don't need to spend unnecessary tokens
+or usage power.
+So this is what you provided. Now I'm
+just going to paste in this PDF. So here
+I have pasted in the prompt and our
+references because we also created
+reference images for it to actually use.
+Then using Gemini 4 Neon, I'm going to
+press enter. But the process is
+basically this. Any video you see
+online, simply go ahead and download the
+videos that you want to replicate. Then
+after that, what you want to do is paste
+in a prompt like this. Hey, you want to
+get this style where the background is
+in 3D. The characters are 2D stickman
+and you must ensure that it is a
+one-to-one style. It should be well
+detailed so you can also look at how the
+script is written, how the camera moves,
+and how the video is directed so that
+you can get exactly the type of result
+that you particularly want. And as you
+can see right here, it is currently
+studying. Now it is done. And this is
+why I love anti-gravity with Gemini for
+Neon. Not only is it fast, but it is
+free. And just take a look at what it
+generated. First of all, you can look at
+the script because the process is
+actually quite interesting and it
+ensures that every frame matches our
+contact sheet because this was part of
+our prompting technique. It made sure
+that everything matched. And this is the
+video generated, obviously with audio as
+well.
+As you can see, it has that 3D look,
+even the same lighting as Rick's clips,
+generated here for free. Now I just told
+it to make a quick 10-second demo just
+so I can show you guys how good it is.
+It really is that everything hinges on
+the prompt. So make sure it looks at the
+references as it is making the video for
+you so that it can get the exact style
+one-to-one. Now again, if you want
+access to the skill so that you can just
+plug it into anti-gravity and do it,
+just type in your idea. First of all,
+like, subscribe, and comment, I want the
+document, and I will send it over to
+you. Let's head over to the next style.
+Part two,
+Vox.
+Netflix style documentary with 12.7
+million subscribers and almost 4 billion
+views.
+Next up, I'm going to show you how I can
+make cool Netflix-like documentaries
+just like this channel with millions of
+subscribers that has accumulated more
+than 3 billion views. This is perfect
+for documentary channels. And you can do
+this by just typing in your idea
+directly on anti-gravity with Gemini for
+Neon, even on the free plan. let me show
+you how you can go ahead and do it.
+Remember our rule. If you see any video
+that you want to replicate with AI,
+simply go ahead and download the video.
+Download around two to three references
+and then use a similar prompt pattern.
+With this, simply go ahead and tell
+Anti-Gravity to create a detailed prompt
+guide for itself to replicate it. For
+me, this is what I got. The skill for
+this, the MD file, and the references.
+Obviously, all of these things will be
+in the description. If you want access
+to it, you know what to do. Subscribe
+and comment, I want the documents, and
+my bot will send it over. So all you
+need to do is paste in the MD file and
+then paste in the references. And you
+can add something like a quick test just
+to see a demo before you fully commit.
+Let's see. When done going through it,
+make a 15-second demo video based on
+what This is just to ensure that once
+it's done reading the references and the
+MD file, it actually makes a demo so we
+can see whether it's good or not. So
+I'll just press enter. And now it's
+cooking. Now Gemini 4 Neon and
+Anti-Gravity have actually gotten this
+done. And as you can see, the final
+video is here. And this is just a
+15-second demo. But just take a look at
+how high quality this thing is. You no
+longer need to pay for a video editor.
+It does all the research for you. If you
+have an idea, just tell it and it
+automatically does all the research, no
+video editing needed. And this is a
+unique style, so YouTube themselves
+cannot even demonetize it because this
+style is unique. Now remember, rule
+number one. If there's any style that
+you naturally want, just simply tell it.
+See, I just said how to make things
+faster and it naturally suggests things
+that will make it faster. And if you now
+look here, as you can see, it suggests
+ways on how to make it faster. So all of
+this is just teaching you to be a better
+prompt engineer. Part three, engineered
+within, Pixel 3D Explainers, only eight
+posts but 106,000 followers.
+Now let me show you another style that
+we are going to do. So this right here
+is this Instagram page. It's only eight
+posts, but it has 106,000 followers. I
+don't know about you, but this is just
+unbelievable. This one has 5.6 million
+views. This one has 1.5 million views,
+1.7 million views, and 2.2 million
+views. Now, if you look closely, they
+made their own unique style.
+Essentially, they are explaining certain
+things, but with this sort of pixelated
+3D explainer along with an upbeat song
+the pace matching each explanation. So,
+this style is actually very, very
+unique. And so, what you're going to do
+again is if you want to replicate this
+style, simply get about three or four
+references, open and see everything, and
+essentially paste a prompt like this.
+So, you can see do for this style how
+the pace is matching the upbeat music
+and the pixelated 3D. Now, obviously,
+all of these skills will be available to
+subscribers who comment at once the AI
+documents. But this is just me teaching
+how to be a good prompt engineer. So, as
+you can see, these are the references,
+and this is the MD file and ref folder
+that I got. So, just simply paste it in
+here. Don't worry. If you want the easy
+life, all of these things will be in the
+description. Paste it in here, and I'll
+be okay. When do I make a short
+10-second video in this style? So, yeah,
+I'll just say when you are done reading
+this file, make a 10-second video in
+this style. So, it is done. I'll just
+take a look at what is generated. As you
+can see, it's copied that style one to
+one using Gemini 4 Neon. And this way,
+you can actually try this even on the
+web. Obviously, using anti-gravity on
+your PC is much better. But we have
+successfully achieved this exact style
+that we have wanted. Some people would
+even think that this was generated with
+Opus. Now, obviously, if you still find
+some issues, always be sure to tell
+Claude. Part four, the viral Roblox
+story style. Reels like these pull an
+estimated 5 million views each.
+Now, the next style is this viral Roblox
+style, where in this world they more or
+less use a very fun script along with a
+very funny meme in order to get a
+realistic and truly engaging piece of
+content using the Roblox style. So
+that's what we're going to do, again
+using our normal method. So as always,
+pick four videos from this page and
+download them. Then in order to get
+those large detailed MD prompts with the
+reference folder, this is essentially
+the prompt structure that you should
+use. I've already done it here, but this
+is the way you want to recreate this
+style in just 3D code.
+Take note of the references, write a
+very detailed prompt together with the
+reference. Take a look at all the
+frames, how they are, how they script
+their videos, the scenes, the direction.
+I want the prompt to be very detailed
+and ensure it's a one over one replica.
+Now the whole point is that whatever
+video you see online, you can try to get
+it by just pasting in the references
+here and this. Now whichever style
+you're going for or whatever inspiration
+you're going for, you can actually maybe
+add certain scenes that you want to
+ensure are in the prompt. But this is
+just the baseline, the general outlook
+of how to get those very large essential
+prompts and guides for your other agents
+to use inside anti-gravity. Like right
+now I'm going to create a new
+conversation. Right now I've created the
+Roblox style prompt. You can see this is
+the MD file which is what we're going to
+use because it's easier for AI. And
+these are more or less the references
+and all of this. Then if you click on
+it, you can see just how detailed this
+is, really getting the AI to understand
+how to work. So now obviously the prompt
+is most important. So I can drag it in
+and also drag in the references as well.
+Like okay, once it's done reading the
+files for the create a 15 second demo
+and I'll basically send it over and it's
+going to start cooking and now it is
+finally done. It is finally done and
+this right here is the video. As you can
+see, you've replicated the style as
+well, especially the realistic lighting
+that comes with Roblox. Blocks, it has
+been able to replicate it. Obviously,
+sometimes it's not perfect. So right now
+I can tell, okay, make the characters
+move more.
+So essentially, each time you correct
+it, and I always recommend you do a
+short 10 to 15 seconds demo, I just say
+make the characters move more, just like
+that, and it's adjusted perfectly. But
+yeah, so I've gotten this style, and as
+you can see, it's very very good. No
+need to be outrageous. Please just learn
+how to do this. You can literally learn
+how to do it yourself. Part five, Zach D
+Films photoreal 3D shorts with almost 30
+million subscribers.
+So now time to the actual complicated or
+complex styles of video that we're going
+to replicate. First of all, it's the
+Zach D Films style of video where, as
+you can see, for the longest time people
+thought that you could only do this with
+Blender, that you had to be a
+professional with every frame costing
+you thousands of dollars. Well, with
+Gemini for Neon, you can even do this
+for free with anti-gravity. So once
+again, what you're going to do is copy
+at least two or three references or two
+videos that you like to rip and take
+those reference videos that you want to
+use and create a proper MD file. So
+right now I've got our MD file on the
+left, and once again, we can just simply
+paste that in. Always include the
+reference back, and when you're done
+with the file, the folder, create a
+short, obviously, 8 seconds in this
+style. Now obviously it's just a demo
+because the Zach D Films style is pretty
+complex. So we'll generate a short demo
+and then from there we'll work towards
+it. All right, so it's finally done. And
+this right here is the video. You can
+click on it. And as you can see, we've
+got that Zach D Films style of video.
+However, this one doesn't have all of
+the humans for some reason. So I'm going
+to prompt it again. So essentially, I
+just wanted to talk about this one with
+it.
+Okay, please ensure the lighting looks
+like the reference given to you and try
+to use a story or a demo story that
+involves textures, lighting, camera
+movement, most of it 100% similar to the
+reference. So essentially, this is what
+I've told it. I'm doing this for you so
+you know how you can control your own
+output. This is like the ultimate
+course. So after this, you can go do it
+by yourself. Now let's see what it
+should do. Now one tip, whenever you're
+doing or whenever you want to create
+Zach D Films type of content, you want
+to go ahead and download certain
+textures. Like now, it's currently
+downloading the HDRI and PBR textures
+and even human GLBs. Obviously, the one
+that's really free that was currently
+doing and it's integrated into the
+video. That's just a simple process. So
+you don't need to start creating the
+models from scratch or textures from
+scratch. No, there are a lot of
+royalty-free frameworks which it's going
+to use that will simplify the process.
+So it's done. And again, it downloaded a
+lot of the textures. Like this, it also
+dropped links to them, rigged humans,
+actual assets. And this right here is
+the video. Let's see how it looks. As
+you can see, it actually looks like Zach
+D Films in terms of style. So this is
+actually pretty decent. Now we only did
+8 seconds. So you can try and make it
+longer and you can tweak whatever you
+want. So like now you can see the humans
+look dead or the hand animation with
+this board, you can just simply tell it
+and it looks so beautiful. I think this
+is very very good, especially because we
+didn't use Blender. So we didn't really
+have to use our graphics card. So if you
+don't have a graphics card, this is good
+for you. And you actually still maintain
+Zach D Films type of style and you can
+actually use it in Gemini 4 Neon, which
+is like a much much cheaper and free
+version of Opus 5.5. All in all, I think
+this is on point.
+Part six, Fern long form 3D
+documentaries with 5.7 million
+subscribers.
+So now, the next channel that we are
+going to work with is Fern. Again, 5.7
+million subscribers. And we have almost
+over 760 million views. We just do
+long-form content. They have almost over
+600 million views. And we are going to
+work with this Fern channel. Now, what
+we are going to do is we're going to
+source the most popular video, and that
+is the one we are going to try to rip.
+So here's what we are going to do to try
+to replicate. So here's what we're going
+to do. Again, remember our style. If you
+ever see any video that you want to
+replicate, simply get around two to
+three references. Then, using our
+reverse engineer any style prompt, just
+paste the ref links here and give it to
+your AI agent or to Gemini. So it is
+finally done. It takes quite some time.
+So I'm going to drag in the MD file and
+the reference. Now, generally for all of
+these, the most important thing is
+honestly the prompt. Once you get the
+prompt, you yourself can find any that
+you like, and then it can make a proper
+skill from there so that it will not
+make the same mistakes. So I'll say,
+make a 20-second demo when you're done
+reading the file slash folder and simply
+send it. And Gemini 4 Neon runs the
+entire agentic workflow in anti-gravity
+along with the entire reference group.
+Now, obviously you're not going to be
+able to do all of this simultaneously on
+the free plan. You can obviously just
+pick a particular style that you want to
+and stick to it. That 's why I love
+anti-gravity so much. Okay, so the Fern
+style video is finally done. It actually
+took some time because the Fern videos
+were long, so you had to incorporate all
+of that to make our perfect video. And
+the demo is here. Now, this right here
+is the demo in Fern style. I can really
+see that Gemini 4 Neon with anti-gravity
+is already cooking. Now, obviously there
+are some errors there. You can always
+correct it, but I I all in all, it's
+pretty decent. Now, here's what I
+noticed from the video. Some scenes
+didn't make sense. So, I use a critique
+agent to ensure that objects aren't
+passing through each other and to ensure
+that things make sense and look cool.
+Now I always try to use a critique agent
+whenever I'm doing anything AI because
+the critique agent points out what is
+wrong and then corrects it. That's why I
+told you to always start with a short
+demo. So from there you can work on it
+properly. So this is done and as you can
+see this is what the critique agent
+called for us. And if you actually play
+the video, you can see his hands are now
+actually typing. It has that fern style
+type of video. It's now very realistic
+and things now make sense. Everything is
+on point. So with this I can do fern
+style. Let's go on to the next part
+seven.
+Zelva.
+Cinematic 2D story shorts pulling 6.2
+million views in just the past week.
+And now this is a style that's been
+going viral on Twitter. A lot of people
+have been trying to replicate it using
+Claude code.
+But is this just being kept behind a
+paywall? Someone selling information on
+how to do it? They still can't manage to
+get results like this because if you
+take a look at this video, it's not your
+regular AI video or even your regular 3D
+video.
+This one was done by professionals and
+people have been trying to find ways to
+replicate it. Well, I 'm going to show
+you how you can get similar quality
+using AI and anti-gravity.
+This is going to be a bit involved, so
+do stick around. Now as always, I want
+you to gather the top five most popular
+videos. Just simply download them, the
+top [clears throat] five videos. And the
+thing about this is it isn't just
+regular Sea Dance 2.5 on its own.
+There's a lot that goes into it. And the
+very first step is this. Head over to
+the site k-e.ai.
+They essentially sell API access to all
+the top AI models and that's the one I
+personally recommend you get in order to
+achieve this. We're going to use a
+combination of Sea Dance 2.5 and
+anti-gravity as well. I'll show you how
+we're we're to integrate it. So you
+actually need to fund your wallet. As
+you can see, this is the cost of
+everything. So just head over to billing
+and add credits and then you'll be able
+to get your API. All you need to do is
+head over here, click on API keys and
+create an API key so that you gain
+access. That way, Antigravity itself can
+access Seedance 2.5 and the image models
+that we're going to use in combination
+with 3D. Then open Antigravity. Now this
+folder is going to be available. So just
+subscribe and comment. Everything I've
+used in this video, all the AI documents
+will be available and my bot will send
+it directly to you. So what you want to
+do is go ahead and paste the Antigravity
+keys right here. Then you can give it a
+prompt like read this carefully,
+recreate it one to one and make sure it
+matches. Then you hit enter. I'm using a
+prompt like this. You send it over and
+Gemini 4 Neon starts cooking. And this
+is where I love Antigravity. It's
+already done. And again, there's nothing
+like usually running out. Even on a free
+planet it may run out, but once you get
+a paid one, you can generate a lot of
+content, a lot of usage. So this right
+here is the video. And as you can see,
+we've achieved the style that we
+actually wanted. Now it's not perfect,
+but this is actually very, very good.
+Now you can work on it. You can correct
+it. Like I can see something here. The
+background characters don't quite stay
+consistent and some aren't even
+translated into our style. I can type in
+something like this and it will fix it
+for us. So we can achieve the style that
+I want. But I think this is very, very
+good. No one else has really been able
+to crack this style except for me. So
+please be sure to like and subscribe.
+You can always edit it and tell the AI
+to look at the video and correct it.
+Tell it what's wrong, what you want
+added, or even come up with your own
+style. So yes, everyone else is keeping
+this behind a paywall, but I'm giving it
+to you for free. If you want the skill,
+just subscribe and comment I want the AI
+document. And my bot will personally
+send it over to you. Please do
+subscribe.

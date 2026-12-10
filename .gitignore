@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Remotion
+node_modules
+node_modules/
+.remotion/
+dist/
+build/
+
+# Active video projects & final exports (kept local only)
+projects/
+exports/
+
+# Large media, downloaded clips & temporary renders
+references/clips/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.onnx
+*.bin
+models_cache/
+
+# OS / Editor
+.DS_Store
+.env
+.env.local

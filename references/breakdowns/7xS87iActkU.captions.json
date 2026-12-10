@@ -1,0 +1,3720 @@
+{
+  "language": "en",
+  "duration": 65.225,
+  "fps": 30,
+  "totalFrames": 1957,
+  "text": "He saw Gaps into a railroad every 39 feet. You see, two companies are racing to build a railroad along a canyon so deep you can't see the bottom. And whoever finishes first gets the whole country's business. He's the youngest engineer on the job, and when his boss sees a finger-wide gap between every single rail, his face goes purple. You're wrecking my railroad, but he won't close a single one. The other company lays their rails end to end, perfectly smooth and finishes first. Their trains glide across the canyon without a sound. While his go clickety-clack over every gap, the newspaper start calling it the clickety-clack line, and everyone switches to the quiet trains. Then, some are comes, and something weird happens. His gaps start shrinking. In May, you can fit a coin in them. By July, barely a sheet of paper, and his boss is thrilled. See, even your gaps know you were wrong. Meanwhile, on the perfect railroad, the rails have started groaning in the afternoon sun, pushing against each other like they want to get out. On the hottest day, anyone can remember his gaps finally close. Rail touching rail. And halfway across the canyon, the perfect railroad kicks sideways like a snake, right as a train rolls on to it.",
+  "words": [
+    {
+      "word": "He",
+      "start": 0.0,
+      "end": 0.3,
+      "startFrame": 0,
+      "endFrame": 9,
+      "probability": 0.787
+    },
+    {
+      "word": "saw",
+      "start": 0.3,
+      "end": 0.58,
+      "startFrame": 9,
+      "endFrame": 17,
+      "probability": 0.929
+    },
+    {
+      "word": "Gaps",
+      "start": 0.58,
+      "end": 0.98,
+      "startFrame": 17,
+      "endFrame": 29,
+      "probability": 0.514
+    },
+    {
+      "word": "into",
+      "start": 0.98,
+      "end": 1.22,
+      "startFrame": 29,
+      "endFrame": 37,
+      "probability": 0.945
+    },
+    {
+      "word": "a",
+      "start": 1.22,
+      "end": 1.48,
+      "startFrame": 37,
+      "endFrame": 44,
+      "probability": 0.992
+    },
+    {
+      "word": "railroad",
+      "start": 1.48,
+      "end": 1.74,
+      "startFrame": 44,
+      "endFrame": 52,
+      "probability": 0.796
+    },
+    {
+      "word": "every",
+      "start": 1.74,
+      "end": 2.3,
+      "startFrame": 52,
+      "endFrame": 69,
+      "probability": 0.979
+    },
+    {
+      "word": "39",
+      "start": 2.3,
+      "end": 2.84,
+      "startFrame": 69,
+      "endFrame": 85,
+      "probability": 0.885
+    },
+    {
+      "word": "feet.",
+      "start": 2.84,
+      "end": 3.32,
+      "startFrame": 85,
+      "endFrame": 100,
+      "probability": 0.988
+    },
+    {
+      "word": "You",
+      "start": 3.4,
+      "end": 3.56,
+      "startFrame": 102,
+      "endFrame": 107,
+      "probability": 0.986
+    },
+    {
+      "word": "see,",
+      "start": 3.56,
+      "end": 3.74,
+      "startFrame": 107,
+      "endFrame": 112,
+      "probability": 0.996
+    },
+    {
+      "word": "two",
+      "start": 3.86,
+      "end": 4.08,
+      "startFrame": 116,
+      "endFrame": 122,
+      "probability": 0.979
+    },
+    {
+      "word": "companies",
+      "start": 4.08,
+      "end": 4.4,
+      "startFrame": 122,
+      "endFrame": 132,
+      "probability": 0.997
+    },
+    {
+      "word": "are",
+      "start": 4.4,
+      "end": 4.8,
+      "startFrame": 132,
+      "endFrame": 144,
+      "probability": 0.997
+    },
+    {
+      "word": "racing",
+      "start": 4.8,
+      "end": 5.1,
+      "startFrame": 144,
+      "endFrame": 153,
+      "probability": 0.982
+    },
+    {
+      "word": "to",
+      "start": 5.1,
+      "end": 5.28,
+      "startFrame": 153,
+      "endFrame": 158,
+      "probability": 0.989
+    },
+    {
+      "word": "build",
+      "start": 5.28,
+      "end": 5.44,
+      "startFrame": 158,
+      "endFrame": 163,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 5.44,
+      "end": 5.62,
+      "startFrame": 163,
+      "endFrame": 169,
+      "probability": 0.997
+    },
+    {
+      "word": "railroad",
+      "start": 5.62,
+      "end": 5.92,
+      "startFrame": 169,
+      "endFrame": 178,
+      "probability": 0.974
+    },
+    {
+      "word": "along",
+      "start": 5.92,
+      "end": 6.24,
+      "startFrame": 178,
+      "endFrame": 187,
+      "probability": 0.99
+    },
+    {
+      "word": "a",
+      "start": 6.24,
+      "end": 6.54,
+      "startFrame": 187,
+      "endFrame": 196,
+      "probability": 0.952
+    },
+    {
+      "word": "canyon",
+      "start": 6.54,
+      "end": 6.74,
+      "startFrame": 196,
+      "endFrame": 202,
+      "probability": 0.826
+    },
+    {
+      "word": "so",
+      "start": 6.74,
+      "end": 7.22,
+      "startFrame": 202,
+      "endFrame": 217,
+      "probability": 0.807
+    },
+    {
+      "word": "deep",
+      "start": 7.22,
+      "end": 7.48,
+      "startFrame": 217,
+      "endFrame": 224,
+      "probability": 0.997
+    },
+    {
+      "word": "you",
+      "start": 7.48,
+      "end": 7.66,
+      "startFrame": 224,
+      "endFrame": 230,
+      "probability": 0.494
+    },
+    {
+      "word": "can't",
+      "start": 7.66,
+      "end": 7.96,
+      "startFrame": 230,
+      "endFrame": 239,
+      "probability": 0.988
+    },
+    {
+      "word": "see",
+      "start": 7.96,
+      "end": 8.1,
+      "startFrame": 239,
+      "endFrame": 243,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 8.1,
+      "end": 8.28,
+      "startFrame": 243,
+      "endFrame": 248,
+      "probability": 0.999
+    },
+    {
+      "word": "bottom.",
+      "start": 8.28,
+      "end": 8.54,
+      "startFrame": 248,
+      "endFrame": 256,
+      "probability": 0.987
+    },
+    {
+      "word": "And",
+      "start": 8.66,
+      "end": 8.8,
+      "startFrame": 260,
+      "endFrame": 264,
+      "probability": 0.975
+    },
+    {
+      "word": "whoever",
+      "start": 8.8,
+      "end": 9.06,
+      "startFrame": 264,
+      "endFrame": 272,
+      "probability": 0.961
+    },
+    {
+      "word": "finishes",
+      "start": 9.06,
+      "end": 9.38,
+      "startFrame": 272,
+      "endFrame": 281,
+      "probability": 0.98
+    },
+    {
+      "word": "first",
+      "start": 9.38,
+      "end": 9.92,
+      "startFrame": 281,
+      "endFrame": 298,
+      "probability": 0.998
+    },
+    {
+      "word": "gets",
+      "start": 9.92,
+      "end": 10.12,
+      "startFrame": 298,
+      "endFrame": 304,
+      "probability": 0.938
+    },
+    {
+      "word": "the",
+      "start": 10.12,
+      "end": 10.44,
+      "startFrame": 304,
+      "endFrame": 313,
+      "probability": 0.995
+    },
+    {
+      "word": "whole",
+      "start": 10.44,
+      "end": 10.7,
+      "startFrame": 313,
+      "endFrame": 321,
+      "probability": 0.992
+    },
+    {
+      "word": "country's",
+      "start": 10.7,
+      "end": 11.26,
+      "startFrame": 321,
+      "endFrame": 338,
+      "probability": 0.993
+    },
+    {
+      "word": "business.",
+      "start": 11.26,
+      "end": 11.58,
+      "startFrame": 338,
+      "endFrame": 347,
+      "probability": 0.998
+    },
+    {
+      "word": "He's",
+      "start": 11.7,
+      "end": 11.94,
+      "startFrame": 351,
+      "endFrame": 358,
+      "probability": 0.989
+    },
+    {
+      "word": "the",
+      "start": 11.94,
+      "end": 12.16,
+      "startFrame": 358,
+      "endFrame": 365,
+      "probability": 0.999
+    },
+    {
+      "word": "youngest",
+      "start": 12.16,
+      "end": 12.4,
+      "startFrame": 365,
+      "endFrame": 372,
+      "probability": 0.997
+    },
+    {
+      "word": "engineer",
+      "start": 12.4,
+      "end": 12.74,
+      "startFrame": 372,
+      "endFrame": 382,
+      "probability": 0.995
+    },
+    {
+      "word": "on",
+      "start": 12.74,
+      "end": 12.98,
+      "startFrame": 382,
+      "endFrame": 389,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 12.98,
+      "end": 13.1,
+      "startFrame": 389,
+      "endFrame": 393,
+      "probability": 0.995
+    },
+    {
+      "word": "job,",
+      "start": 13.1,
+      "end": 13.4,
+      "startFrame": 393,
+      "endFrame": 402,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 13.54,
+      "end": 13.6,
+      "startFrame": 406,
+      "endFrame": 408,
+      "probability": 0.987
+    },
+    {
+      "word": "when",
+      "start": 13.6,
+      "end": 13.72,
+      "startFrame": 408,
+      "endFrame": 412,
+      "probability": 0.912
+    },
+    {
+      "word": "his",
+      "start": 13.72,
+      "end": 13.92,
+      "startFrame": 412,
+      "endFrame": 418,
+      "probability": 0.949
+    },
+    {
+      "word": "boss",
+      "start": 13.92,
+      "end": 14.12,
+      "startFrame": 418,
+      "endFrame": 424,
+      "probability": 0.984
+    },
+    {
+      "word": "sees",
+      "start": 14.12,
+      "end": 14.34,
+      "startFrame": 424,
+      "endFrame": 430,
+      "probability": 0.992
+    },
+    {
+      "word": "a",
+      "start": 14.34,
+      "end": 14.6,
+      "startFrame": 430,
+      "endFrame": 438,
+      "probability": 0.999
+    },
+    {
+      "word": "finger",
+      "start": 14.6,
+      "end": 14.84,
+      "startFrame": 438,
+      "endFrame": 445,
+      "probability": 0.782
+    },
+    {
+      "word": "-wide",
+      "start": 14.84,
+      "end": 15.1,
+      "startFrame": 445,
+      "endFrame": 453,
+      "probability": 0.86
+    },
+    {
+      "word": "gap",
+      "start": 15.1,
+      "end": 15.4,
+      "startFrame": 453,
+      "endFrame": 462,
+      "probability": 0.984
+    },
+    {
+      "word": "between",
+      "start": 15.4,
+      "end": 15.66,
+      "startFrame": 462,
+      "endFrame": 470,
+      "probability": 0.999
+    },
+    {
+      "word": "every",
+      "start": 15.66,
+      "end": 16.2,
+      "startFrame": 470,
+      "endFrame": 486,
+      "probability": 0.994
+    },
+    {
+      "word": "single",
+      "start": 16.2,
+      "end": 16.48,
+      "startFrame": 486,
+      "endFrame": 494,
+      "probability": 0.994
+    },
+    {
+      "word": "rail,",
+      "start": 16.48,
+      "end": 16.78,
+      "startFrame": 494,
+      "endFrame": 503,
+      "probability": 0.961
+    },
+    {
+      "word": "his",
+      "start": 16.96,
+      "end": 17.08,
+      "startFrame": 509,
+      "endFrame": 512,
+      "probability": 0.996
+    },
+    {
+      "word": "face",
+      "start": 17.08,
+      "end": 17.36,
+      "startFrame": 512,
+      "endFrame": 521,
+      "probability": 0.981
+    },
+    {
+      "word": "goes",
+      "start": 17.36,
+      "end": 17.6,
+      "startFrame": 521,
+      "endFrame": 528,
+      "probability": 0.997
+    },
+    {
+      "word": "purple.",
+      "start": 17.6,
+      "end": 18.1,
+      "startFrame": 528,
+      "endFrame": 543,
+      "probability": 0.965
+    },
+    {
+      "word": "You're",
+      "start": 18.26,
+      "end": 18.46,
+      "startFrame": 548,
+      "endFrame": 554,
+      "probability": 0.917
+    },
+    {
+      "word": "wrecking",
+      "start": 18.46,
+      "end": 18.78,
+      "startFrame": 554,
+      "endFrame": 563,
+      "probability": 0.969
+    },
+    {
+      "word": "my",
+      "start": 18.78,
+      "end": 19.08,
+      "startFrame": 563,
+      "endFrame": 572,
+      "probability": 0.992
+    },
+    {
+      "word": "railroad,",
+      "start": 19.08,
+      "end": 19.5,
+      "startFrame": 572,
+      "endFrame": 585,
+      "probability": 0.968
+    },
+    {
+      "word": "but",
+      "start": 19.7,
+      "end": 19.86,
+      "startFrame": 591,
+      "endFrame": 596,
+      "probability": 0.994
+    },
+    {
+      "word": "he",
+      "start": 19.86,
+      "end": 20.06,
+      "startFrame": 596,
+      "endFrame": 602,
+      "probability": 0.997
+    },
+    {
+      "word": "won't",
+      "start": 20.06,
+      "end": 20.38,
+      "startFrame": 602,
+      "endFrame": 611,
+      "probability": 0.997
+    },
+    {
+      "word": "close",
+      "start": 20.38,
+      "end": 20.64,
+      "startFrame": 611,
+      "endFrame": 619,
+      "probability": 0.984
+    },
+    {
+      "word": "a",
+      "start": 20.64,
+      "end": 21.06,
+      "startFrame": 619,
+      "endFrame": 632,
+      "probability": 0.998
+    },
+    {
+      "word": "single",
+      "start": 21.06,
+      "end": 21.28,
+      "startFrame": 632,
+      "endFrame": 638,
+      "probability": 0.999
+    },
+    {
+      "word": "one.",
+      "start": 21.28,
+      "end": 21.6,
+      "startFrame": 638,
+      "endFrame": 648,
+      "probability": 0.971
+    },
+    {
+      "word": "The",
+      "start": 21.7,
+      "end": 21.86,
+      "startFrame": 651,
+      "endFrame": 656,
+      "probability": 0.992
+    },
+    {
+      "word": "other",
+      "start": 21.86,
+      "end": 22.1,
+      "startFrame": 656,
+      "endFrame": 663,
+      "probability": 0.999
+    },
+    {
+      "word": "company",
+      "start": 22.1,
+      "end": 22.46,
+      "startFrame": 663,
+      "endFrame": 674,
+      "probability": 0.99
+    },
+    {
+      "word": "lays",
+      "start": 22.46,
+      "end": 22.7,
+      "startFrame": 674,
+      "endFrame": 681,
+      "probability": 0.961
+    },
+    {
+      "word": "their",
+      "start": 22.7,
+      "end": 22.92,
+      "startFrame": 681,
+      "endFrame": 688,
+      "probability": 0.996
+    },
+    {
+      "word": "rails",
+      "start": 22.92,
+      "end": 23.18,
+      "startFrame": 688,
+      "endFrame": 695,
+      "probability": 0.976
+    },
+    {
+      "word": "end",
+      "start": 23.18,
+      "end": 23.54,
+      "startFrame": 695,
+      "endFrame": 706,
+      "probability": 0.798
+    },
+    {
+      "word": "to",
+      "start": 23.54,
+      "end": 23.72,
+      "startFrame": 706,
+      "endFrame": 712,
+      "probability": 0.75
+    },
+    {
+      "word": "end,",
+      "start": 23.72,
+      "end": 23.94,
+      "startFrame": 712,
+      "endFrame": 718,
+      "probability": 0.999
+    },
+    {
+      "word": "perfectly",
+      "start": 24.24,
+      "end": 24.4,
+      "startFrame": 727,
+      "endFrame": 732,
+      "probability": 0.982
+    },
+    {
+      "word": "smooth",
+      "start": 24.4,
+      "end": 24.9,
+      "startFrame": 732,
+      "endFrame": 747,
+      "probability": 0.992
+    },
+    {
+      "word": "and",
+      "start": 24.9,
+      "end": 25.2,
+      "startFrame": 747,
+      "endFrame": 756,
+      "probability": 0.641
+    },
+    {
+      "word": "finishes",
+      "start": 25.2,
+      "end": 25.5,
+      "startFrame": 756,
+      "endFrame": 765,
+      "probability": 0.989
+    },
+    {
+      "word": "first.",
+      "start": 25.5,
+      "end": 25.98,
+      "startFrame": 765,
+      "endFrame": 779,
+      "probability": 0.999
+    },
+    {
+      "word": "Their",
+      "start": 26.12,
+      "end": 26.32,
+      "startFrame": 784,
+      "endFrame": 790,
+      "probability": 0.695
+    },
+    {
+      "word": "trains",
+      "start": 26.32,
+      "end": 26.6,
+      "startFrame": 790,
+      "endFrame": 798,
+      "probability": 0.942
+    },
+    {
+      "word": "glide",
+      "start": 26.6,
+      "end": 27.0,
+      "startFrame": 798,
+      "endFrame": 810,
+      "probability": 0.968
+    },
+    {
+      "word": "across",
+      "start": 27.0,
+      "end": 27.3,
+      "startFrame": 810,
+      "endFrame": 819,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 27.3,
+      "end": 27.6,
+      "startFrame": 819,
+      "endFrame": 828,
+      "probability": 0.993
+    },
+    {
+      "word": "canyon",
+      "start": 27.6,
+      "end": 27.8,
+      "startFrame": 828,
+      "endFrame": 834,
+      "probability": 0.993
+    },
+    {
+      "word": "without",
+      "start": 27.8,
+      "end": 28.16,
+      "startFrame": 834,
+      "endFrame": 845,
+      "probability": 0.995
+    },
+    {
+      "word": "a",
+      "start": 28.16,
+      "end": 28.5,
+      "startFrame": 845,
+      "endFrame": 855,
+      "probability": 0.998
+    },
+    {
+      "word": "sound.",
+      "start": 28.5,
+      "end": 28.64,
+      "startFrame": 855,
+      "endFrame": 859,
+      "probability": 0.997
+    },
+    {
+      "word": "While",
+      "start": 28.64,
+      "end": 28.94,
+      "startFrame": 859,
+      "endFrame": 868,
+      "probability": 0.709
+    },
+    {
+      "word": "his",
+      "start": 28.94,
+      "end": 29.22,
+      "startFrame": 868,
+      "endFrame": 877,
+      "probability": 0.96
+    },
+    {
+      "word": "go",
+      "start": 29.22,
+      "end": 29.52,
+      "startFrame": 877,
+      "endFrame": 886,
+      "probability": 0.919
+    },
+    {
+      "word": "clickety",
+      "start": 29.52,
+      "end": 29.92,
+      "startFrame": 886,
+      "endFrame": 898,
+      "probability": 0.488
+    },
+    {
+      "word": "-clack",
+      "start": 29.92,
+      "end": 30.16,
+      "startFrame": 898,
+      "endFrame": 905,
+      "probability": 0.763
+    },
+    {
+      "word": "over",
+      "start": 30.16,
+      "end": 30.44,
+      "startFrame": 905,
+      "endFrame": 913,
+      "probability": 0.937
+    },
+    {
+      "word": "every",
+      "start": 30.44,
+      "end": 30.84,
+      "startFrame": 913,
+      "endFrame": 925,
+      "probability": 0.9
+    },
+    {
+      "word": "gap,",
+      "start": 30.84,
+      "end": 31.16,
+      "startFrame": 925,
+      "endFrame": 935,
+      "probability": 0.932
+    },
+    {
+      "word": "the",
+      "start": 31.32,
+      "end": 31.42,
+      "startFrame": 940,
+      "endFrame": 943,
+      "probability": 0.96
+    },
+    {
+      "word": "newspaper",
+      "start": 31.42,
+      "end": 31.74,
+      "startFrame": 943,
+      "endFrame": 952,
+      "probability": 0.567
+    },
+    {
+      "word": "start",
+      "start": 31.74,
+      "end": 32.1,
+      "startFrame": 952,
+      "endFrame": 963,
+      "probability": 0.884
+    },
+    {
+      "word": "calling",
+      "start": 32.1,
+      "end": 32.38,
+      "startFrame": 963,
+      "endFrame": 971,
+      "probability": 0.995
+    },
+    {
+      "word": "it",
+      "start": 32.38,
+      "end": 32.62,
+      "startFrame": 971,
+      "endFrame": 979,
+      "probability": 0.987
+    },
+    {
+      "word": "the",
+      "start": 32.62,
+      "end": 32.8,
+      "startFrame": 979,
+      "endFrame": 984,
+      "probability": 0.784
+    },
+    {
+      "word": "clickety",
+      "start": 32.8,
+      "end": 33.18,
+      "startFrame": 984,
+      "endFrame": 995,
+      "probability": 0.772
+    },
+    {
+      "word": "-clack",
+      "start": 33.18,
+      "end": 33.42,
+      "startFrame": 995,
+      "endFrame": 1003,
+      "probability": 0.957
+    },
+    {
+      "word": "line,",
+      "start": 33.42,
+      "end": 33.74,
+      "startFrame": 1003,
+      "endFrame": 1012,
+      "probability": 0.968
+    },
+    {
+      "word": "and",
+      "start": 33.94,
+      "end": 34.1,
+      "startFrame": 1018,
+      "endFrame": 1023,
+      "probability": 0.968
+    },
+    {
+      "word": "everyone",
+      "start": 34.1,
+      "end": 34.48,
+      "startFrame": 1023,
+      "endFrame": 1034,
+      "probability": 0.867
+    },
+    {
+      "word": "switches",
+      "start": 34.48,
+      "end": 34.78,
+      "startFrame": 1034,
+      "endFrame": 1043,
+      "probability": 0.966
+    },
+    {
+      "word": "to",
+      "start": 34.78,
+      "end": 35.06,
+      "startFrame": 1043,
+      "endFrame": 1052,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 35.06,
+      "end": 35.26,
+      "startFrame": 1052,
+      "endFrame": 1058,
+      "probability": 0.977
+    },
+    {
+      "word": "quiet",
+      "start": 35.26,
+      "end": 35.46,
+      "startFrame": 1058,
+      "endFrame": 1064,
+      "probability": 0.966
+    },
+    {
+      "word": "trains.",
+      "start": 35.46,
+      "end": 35.88,
+      "startFrame": 1064,
+      "endFrame": 1076,
+      "probability": 0.962
+    },
+    {
+      "word": "Then,",
+      "start": 36.08,
+      "end": 36.32,
+      "startFrame": 1082,
+      "endFrame": 1090,
+      "probability": 0.981
+    },
+    {
+      "word": "some",
+      "start": 36.52,
+      "end": 36.62,
+      "startFrame": 1096,
+      "endFrame": 1099,
+      "probability": 0.297
+    },
+    {
+      "word": "are",
+      "start": 36.62,
+      "end": 36.8,
+      "startFrame": 1099,
+      "endFrame": 1104,
+      "probability": 0.787
+    },
+    {
+      "word": "comes,",
+      "start": 36.8,
+      "end": 37.18,
+      "startFrame": 1104,
+      "endFrame": 1115,
+      "probability": 0.615
+    },
+    {
+      "word": "and",
+      "start": 37.38,
+      "end": 37.52,
+      "startFrame": 1121,
+      "endFrame": 1126,
+      "probability": 0.994
+    },
+    {
+      "word": "something",
+      "start": 37.52,
+      "end": 37.88,
+      "startFrame": 1126,
+      "endFrame": 1136,
+      "probability": 0.986
+    },
+    {
+      "word": "weird",
+      "start": 37.88,
+      "end": 38.24,
+      "startFrame": 1136,
+      "endFrame": 1147,
+      "probability": 0.995
+    },
+    {
+      "word": "happens.",
+      "start": 38.24,
+      "end": 38.66,
+      "startFrame": 1147,
+      "endFrame": 1160,
+      "probability": 0.99
+    },
+    {
+      "word": "His",
+      "start": 38.84,
+      "end": 38.98,
+      "startFrame": 1165,
+      "endFrame": 1169,
+      "probability": 0.968
+    },
+    {
+      "word": "gaps",
+      "start": 38.98,
+      "end": 39.38,
+      "startFrame": 1169,
+      "endFrame": 1181,
+      "probability": 0.941
+    },
+    {
+      "word": "start",
+      "start": 39.38,
+      "end": 39.74,
+      "startFrame": 1181,
+      "endFrame": 1192,
+      "probability": 0.984
+    },
+    {
+      "word": "shrinking.",
+      "start": 39.74,
+      "end": 40.1,
+      "startFrame": 1192,
+      "endFrame": 1203,
+      "probability": 0.991
+    },
+    {
+      "word": "In",
+      "start": 40.34,
+      "end": 40.54,
+      "startFrame": 1210,
+      "endFrame": 1216,
+      "probability": 0.993
+    },
+    {
+      "word": "May,",
+      "start": 40.54,
+      "end": 40.84,
+      "startFrame": 1216,
+      "endFrame": 1225,
+      "probability": 0.972
+    },
+    {
+      "word": "you",
+      "start": 40.96,
+      "end": 41.02,
+      "startFrame": 1229,
+      "endFrame": 1231,
+      "probability": 0.995
+    },
+    {
+      "word": "can",
+      "start": 41.02,
+      "end": 41.2,
+      "startFrame": 1231,
+      "endFrame": 1236,
+      "probability": 0.993
+    },
+    {
+      "word": "fit",
+      "start": 41.2,
+      "end": 41.34,
+      "startFrame": 1236,
+      "endFrame": 1240,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 41.34,
+      "end": 41.6,
+      "startFrame": 1240,
+      "endFrame": 1248,
+      "probability": 0.992
+    },
+    {
+      "word": "coin",
+      "start": 41.6,
+      "end": 41.66,
+      "startFrame": 1248,
+      "endFrame": 1250,
+      "probability": 0.996
+    },
+    {
+      "word": "in",
+      "start": 41.66,
+      "end": 41.9,
+      "startFrame": 1250,
+      "endFrame": 1257,
+      "probability": 0.996
+    },
+    {
+      "word": "them.",
+      "start": 41.9,
+      "end": 42.02,
+      "startFrame": 1257,
+      "endFrame": 1261,
+      "probability": 0.994
+    },
+    {
+      "word": "By",
+      "start": 42.1,
+      "end": 42.24,
+      "startFrame": 1263,
+      "endFrame": 1267,
+      "probability": 0.908
+    },
+    {
+      "word": "July,",
+      "start": 42.24,
+      "end": 42.54,
+      "startFrame": 1267,
+      "endFrame": 1276,
+      "probability": 0.965
+    },
+    {
+      "word": "barely",
+      "start": 42.84,
+      "end": 43.04,
+      "startFrame": 1285,
+      "endFrame": 1291,
+      "probability": 0.962
+    },
+    {
+      "word": "a",
+      "start": 43.04,
+      "end": 43.34,
+      "startFrame": 1291,
+      "endFrame": 1300,
+      "probability": 0.973
+    },
+    {
+      "word": "sheet",
+      "start": 43.34,
+      "end": 43.44,
+      "startFrame": 1300,
+      "endFrame": 1303,
+      "probability": 0.982
+    },
+    {
+      "word": "of",
+      "start": 43.44,
+      "end": 43.64,
+      "startFrame": 1303,
+      "endFrame": 1309,
+      "probability": 0.998
+    },
+    {
+      "word": "paper,",
+      "start": 43.64,
+      "end": 44.0,
+      "startFrame": 1309,
+      "endFrame": 1320,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 44.06,
+      "end": 44.2,
+      "startFrame": 1322,
+      "endFrame": 1326,
+      "probability": 0.995
+    },
+    {
+      "word": "his",
+      "start": 44.2,
+      "end": 44.5,
+      "startFrame": 1326,
+      "endFrame": 1335,
+      "probability": 0.993
+    },
+    {
+      "word": "boss",
+      "start": 44.5,
+      "end": 44.7,
+      "startFrame": 1335,
+      "endFrame": 1341,
+      "probability": 0.96
+    },
+    {
+      "word": "is",
+      "start": 44.7,
+      "end": 45.16,
+      "startFrame": 1341,
+      "endFrame": 1355,
+      "probability": 0.996
+    },
+    {
+      "word": "thrilled.",
+      "start": 45.16,
+      "end": 45.46,
+      "startFrame": 1355,
+      "endFrame": 1364,
+      "probability": 0.987
+    },
+    {
+      "word": "See,",
+      "start": 45.76,
+      "end": 46.02,
+      "startFrame": 1373,
+      "endFrame": 1381,
+      "probability": 0.972
+    },
+    {
+      "word": "even",
+      "start": 46.2,
+      "end": 46.44,
+      "startFrame": 1386,
+      "endFrame": 1393,
+      "probability": 0.987
+    },
+    {
+      "word": "your",
+      "start": 46.44,
+      "end": 46.72,
+      "startFrame": 1393,
+      "endFrame": 1402,
+      "probability": 0.993
+    },
+    {
+      "word": "gaps",
+      "start": 46.72,
+      "end": 46.98,
+      "startFrame": 1402,
+      "endFrame": 1409,
+      "probability": 0.991
+    },
+    {
+      "word": "know",
+      "start": 46.98,
+      "end": 47.2,
+      "startFrame": 1409,
+      "endFrame": 1416,
+      "probability": 0.977
+    },
+    {
+      "word": "you",
+      "start": 47.2,
+      "end": 47.32,
+      "startFrame": 1416,
+      "endFrame": 1420,
+      "probability": 0.99
+    },
+    {
+      "word": "were",
+      "start": 47.32,
+      "end": 47.52,
+      "startFrame": 1420,
+      "endFrame": 1426,
+      "probability": 0.908
+    },
+    {
+      "word": "wrong.",
+      "start": 47.52,
+      "end": 47.8,
+      "startFrame": 1426,
+      "endFrame": 1434,
+      "probability": 0.998
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 47.94,
+      "end": 48.34,
+      "startFrame": 1438,
+      "endFrame": 1450,
+      "probability": 0.992
+    },
+    {
+      "word": "on",
+      "start": 48.54,
+      "end": 48.74,
+      "startFrame": 1456,
+      "endFrame": 1462,
+      "probability": 0.992
+    },
+    {
+      "word": "the",
+      "start": 48.74,
+      "end": 48.9,
+      "startFrame": 1462,
+      "endFrame": 1467,
+      "probability": 0.995
+    },
+    {
+      "word": "perfect",
+      "start": 48.9,
+      "end": 49.18,
+      "startFrame": 1467,
+      "endFrame": 1475,
+      "probability": 0.958
+    },
+    {
+      "word": "railroad,",
+      "start": 49.18,
+      "end": 49.54,
+      "startFrame": 1475,
+      "endFrame": 1486,
+      "probability": 0.739
+    },
+    {
+      "word": "the",
+      "start": 49.8,
+      "end": 49.96,
+      "startFrame": 1494,
+      "endFrame": 1499,
+      "probability": 0.961
+    },
+    {
+      "word": "rails",
+      "start": 49.96,
+      "end": 50.12,
+      "startFrame": 1499,
+      "endFrame": 1504,
+      "probability": 0.976
+    },
+    {
+      "word": "have",
+      "start": 50.12,
+      "end": 50.34,
+      "startFrame": 1504,
+      "endFrame": 1510,
+      "probability": 0.994
+    },
+    {
+      "word": "started",
+      "start": 50.34,
+      "end": 50.64,
+      "startFrame": 1510,
+      "endFrame": 1519,
+      "probability": 0.997
+    },
+    {
+      "word": "groaning",
+      "start": 50.64,
+      "end": 51.12,
+      "startFrame": 1519,
+      "endFrame": 1534,
+      "probability": 0.85
+    },
+    {
+      "word": "in",
+      "start": 51.12,
+      "end": 51.32,
+      "startFrame": 1534,
+      "endFrame": 1540,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 51.32,
+      "end": 51.5,
+      "startFrame": 1540,
+      "endFrame": 1545,
+      "probability": 0.996
+    },
+    {
+      "word": "afternoon",
+      "start": 51.5,
+      "end": 51.7,
+      "startFrame": 1545,
+      "endFrame": 1551,
+      "probability": 0.99
+    },
+    {
+      "word": "sun,",
+      "start": 51.7,
+      "end": 52.18,
+      "startFrame": 1551,
+      "endFrame": 1565,
+      "probability": 0.703
+    },
+    {
+      "word": "pushing",
+      "start": 52.34,
+      "end": 52.54,
+      "startFrame": 1570,
+      "endFrame": 1576,
+      "probability": 0.997
+    },
+    {
+      "word": "against",
+      "start": 52.54,
+      "end": 52.9,
+      "startFrame": 1576,
+      "endFrame": 1587,
+      "probability": 0.991
+    },
+    {
+      "word": "each",
+      "start": 52.9,
+      "end": 53.14,
+      "startFrame": 1587,
+      "endFrame": 1594,
+      "probability": 1.0
+    },
+    {
+      "word": "other",
+      "start": 53.14,
+      "end": 53.28,
+      "startFrame": 1594,
+      "endFrame": 1598,
+      "probability": 0.956
+    },
+    {
+      "word": "like",
+      "start": 53.28,
+      "end": 53.5,
+      "startFrame": 1598,
+      "endFrame": 1605,
+      "probability": 0.809
+    },
+    {
+      "word": "they",
+      "start": 53.5,
+      "end": 53.7,
+      "startFrame": 1605,
+      "endFrame": 1611,
+      "probability": 0.997
+    },
+    {
+      "word": "want",
+      "start": 53.7,
+      "end": 53.84,
+      "startFrame": 1611,
+      "endFrame": 1615,
+      "probability": 0.808
+    },
+    {
+      "word": "to",
+      "start": 53.84,
+      "end": 53.9,
+      "startFrame": 1615,
+      "endFrame": 1617,
+      "probability": 0.998
+    },
+    {
+      "word": "get",
+      "start": 53.9,
+      "end": 54.04,
+      "startFrame": 1617,
+      "endFrame": 1621,
+      "probability": 0.999
+    },
+    {
+      "word": "out.",
+      "start": 54.04,
+      "end": 54.32,
+      "startFrame": 1621,
+      "endFrame": 1630,
+      "probability": 1.0
+    },
+    {
+      "word": "On",
+      "start": 54.42,
+      "end": 54.58,
+      "startFrame": 1633,
+      "endFrame": 1637,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 54.58,
+      "end": 54.84,
+      "startFrame": 1637,
+      "endFrame": 1645,
+      "probability": 0.993
+    },
+    {
+      "word": "hottest",
+      "start": 54.84,
+      "end": 55.06,
+      "startFrame": 1645,
+      "endFrame": 1652,
+      "probability": 0.984
+    },
+    {
+      "word": "day,",
+      "start": 55.06,
+      "end": 55.4,
+      "startFrame": 1652,
+      "endFrame": 1662,
+      "probability": 0.998
+    },
+    {
+      "word": "anyone",
+      "start": 55.56,
+      "end": 55.76,
+      "startFrame": 1667,
+      "endFrame": 1673,
+      "probability": 0.983
+    },
+    {
+      "word": "can",
+      "start": 55.76,
+      "end": 56.04,
+      "startFrame": 1673,
+      "endFrame": 1681,
+      "probability": 0.999
+    },
+    {
+      "word": "remember",
+      "start": 56.04,
+      "end": 56.38,
+      "startFrame": 1681,
+      "endFrame": 1691,
+      "probability": 0.998
+    },
+    {
+      "word": "his",
+      "start": 56.38,
+      "end": 56.72,
+      "startFrame": 1691,
+      "endFrame": 1702,
+      "probability": 0.529
+    },
+    {
+      "word": "gaps",
+      "start": 56.72,
+      "end": 57.04,
+      "startFrame": 1702,
+      "endFrame": 1711,
+      "probability": 0.983
+    },
+    {
+      "word": "finally",
+      "start": 57.04,
+      "end": 57.52,
+      "startFrame": 1711,
+      "endFrame": 1726,
+      "probability": 0.964
+    },
+    {
+      "word": "close.",
+      "start": 57.52,
+      "end": 57.98,
+      "startFrame": 1726,
+      "endFrame": 1739,
+      "probability": 0.743
+    },
+    {
+      "word": "Rail",
+      "start": 57.98,
+      "end": 58.52,
+      "startFrame": 1739,
+      "endFrame": 1756,
+      "probability": 0.033
+    },
+    {
+      "word": "touching",
+      "start": 58.52,
+      "end": 58.9,
+      "startFrame": 1756,
+      "endFrame": 1767,
+      "probability": 0.465
+    },
+    {
+      "word": "rail.",
+      "start": 58.9,
+      "end": 59.32,
+      "startFrame": 1767,
+      "endFrame": 1780,
+      "probability": 0.958
+    },
+    {
+      "word": "And",
+      "start": 59.5,
+      "end": 59.6,
+      "startFrame": 1785,
+      "endFrame": 1788,
+      "probability": 0.855
+    },
+    {
+      "word": "halfway",
+      "start": 59.6,
+      "end": 59.84,
+      "startFrame": 1788,
+      "endFrame": 1795,
+      "probability": 0.901
+    },
+    {
+      "word": "across",
+      "start": 59.84,
+      "end": 60.14,
+      "startFrame": 1795,
+      "endFrame": 1804,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 60.14,
+      "end": 60.36,
+      "startFrame": 1804,
+      "endFrame": 1811,
+      "probability": 0.987
+    },
+    {
+      "word": "canyon,",
+      "start": 60.36,
+      "end": 60.62,
+      "startFrame": 1811,
+      "endFrame": 1819,
+      "probability": 0.946
+    },
+    {
+      "word": "the",
+      "start": 60.96,
+      "end": 60.96,
+      "startFrame": 1829,
+      "endFrame": 1829,
+      "probability": 0.994
+    },
+    {
+      "word": "perfect",
+      "start": 60.96,
+      "end": 61.26,
+      "startFrame": 1829,
+      "endFrame": 1838,
+      "probability": 0.933
+    },
+    {
+      "word": "railroad",
+      "start": 61.26,
+      "end": 61.68,
+      "startFrame": 1838,
+      "endFrame": 1850,
+      "probability": 0.948
+    },
+    {
+      "word": "kicks",
+      "start": 61.68,
+      "end": 62.14,
+      "startFrame": 1850,
+      "endFrame": 1864,
+      "probability": 0.33
+    },
+    {
+      "word": "sideways",
+      "start": 62.14,
+      "end": 62.48,
+      "startFrame": 1864,
+      "endFrame": 1874,
+      "probability": 0.998
+    },
+    {
+      "word": "like",
+      "start": 62.48,
+      "end": 62.78,
+      "startFrame": 1874,
+      "endFrame": 1883,
+      "probability": 0.913
+    },
+    {
+      "word": "a",
+      "start": 62.78,
+      "end": 63.02,
+      "startFrame": 1883,
+      "endFrame": 1891,
+      "probability": 0.999
+    },
+    {
+      "word": "snake,",
+      "start": 63.02,
+      "end": 63.26,
+      "startFrame": 1891,
+      "endFrame": 1898,
+      "probability": 0.702
+    },
+    {
+      "word": "right",
+      "start": 63.5,
+      "end": 63.64,
+      "startFrame": 1905,
+      "endFrame": 1909,
+      "probability": 0.992
+    },
+    {
+      "word": "as",
+      "start": 63.64,
+      "end": 63.9,
+      "startFrame": 1909,
+      "endFrame": 1917,
+      "probability": 0.989
+    },
+    {
+      "word": "a",
+      "start": 63.9,
+      "end": 64.08,
+      "startFrame": 1917,
+      "endFrame": 1922,
+      "probability": 0.977
+    },
+    {
+      "word": "train",
+      "start": 64.08,
+      "end": 64.3,
+      "startFrame": 1922,
+      "endFrame": 1929,
+      "probability": 0.974
+    },
+    {
+      "word": "rolls",
+      "start": 64.3,
+      "end": 64.52,
+      "startFrame": 1929,
+      "endFrame": 1936,
+      "probability": 0.959
+    },
+    {
+      "word": "on",
+      "start": 64.52,
+      "end": 64.76,
+      "startFrame": 1936,
+      "endFrame": 1943,
+      "probability": 0.63
+    },
+    {
+      "word": "to",
+      "start": 64.76,
+      "end": 64.88,
+      "startFrame": 1943,
+      "endFrame": 1946,
+      "probability": 0.998
+    },
+    {
+      "word": "it.",
+      "start": 64.88,
+      "end": 65.1,
+      "startFrame": 1946,
+      "endFrame": 1953,
+      "probability": 0.972
+    }
+  ],
+  "segments": [
+    {
+      "text": "He saw Gaps into a railroad every 39 feet.",
+      "start": 0.0,
+      "end": 3.32,
+      "startFrame": 0,
+      "endFrame": 100,
+      "words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.3,
+          "startFrame": 0,
+          "endFrame": 9,
+          "probability": 0.787
+        },
+        {
+          "word": "saw",
+          "start": 0.3,
+          "end": 0.58,
+          "startFrame": 9,
+          "endFrame": 17,
+          "probability": 0.929
+        },
+        {
+          "word": "Gaps",
+          "start": 0.58,
+          "end": 0.98,
+          "startFrame": 17,
+          "endFrame": 29,
+          "probability": 0.514
+        },
+        {
+          "word": "into",
+          "start": 0.98,
+          "end": 1.22,
+          "startFrame": 29,
+          "endFrame": 37,
+          "probability": 0.945
+        },
+        {
+          "word": "a",
+          "start": 1.22,
+          "end": 1.48,
+          "startFrame": 37,
+          "endFrame": 44,
+          "probability": 0.992
+        },
+        {
+          "word": "railroad",
+          "start": 1.48,
+          "end": 1.74,
+          "startFrame": 44,
+          "endFrame": 52,
+          "probability": 0.796
+        },
+        {
+          "word": "every",
+          "start": 1.74,
+          "end": 2.3,
+          "startFrame": 52,
+          "endFrame": 69,
+          "probability": 0.979
+        },
+        {
+          "word": "39",
+          "start": 2.3,
+          "end": 2.84,
+          "startFrame": 69,
+          "endFrame": 85,
+          "probability": 0.885
+        },
+        {
+          "word": "feet.",
+          "start": 2.84,
+          "end": 3.32,
+          "startFrame": 85,
+          "endFrame": 100,
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "text": "You see, two companies are racing to build a railroad along a canyon so deep you can't see the bottom.",
+      "start": 3.4,
+      "end": 8.54,
+      "startFrame": 102,
+      "endFrame": 256,
+      "words": [
+        {
+          "word": "You",
+          "start": 3.4,
+          "end": 3.56,
+          "startFrame": 102,
+          "endFrame": 107,
+          "probability": 0.986
+        },
+        {
+          "word": "see,",
+          "start": 3.56,
+          "end": 3.74,
+          "startFrame": 107,
+          "endFrame": 112,
+          "probability": 0.996
+        },
+        {
+          "word": "two",
+          "start": 3.86,
+          "end": 4.08,
+          "startFrame": 116,
+          "endFrame": 122,
+          "probability": 0.979
+        },
+        {
+          "word": "companies",
+          "start": 4.08,
+          "end": 4.4,
+          "startFrame": 122,
+          "endFrame": 132,
+          "probability": 0.997
+        },
+        {
+          "word": "are",
+          "start": 4.4,
+          "end": 4.8,
+          "startFrame": 132,
+          "endFrame": 144,
+          "probability": 0.997
+        },
+        {
+          "word": "racing",
+          "start": 4.8,
+          "end": 5.1,
+          "startFrame": 144,
+          "endFrame": 153,
+          "probability": 0.982
+        },
+        {
+          "word": "to",
+          "start": 5.1,
+          "end": 5.28,
+          "startFrame": 153,
+          "endFrame": 158,
+          "probability": 0.989
+        },
+        {
+          "word": "build",
+          "start": 5.28,
+          "end": 5.44,
+          "startFrame": 158,
+          "endFrame": 163,
+          "probability": 0.996
+        },
+        {
+          "word": "a",
+          "start": 5.44,
+          "end": 5.62,
+          "startFrame": 163,
+          "endFrame": 169,
+          "probability": 0.997
+        },
+        {
+          "word": "railroad",
+          "start": 5.62,
+          "end": 5.92,
+          "startFrame": 169,
+          "endFrame": 178,
+          "probability": 0.974
+        },
+        {
+          "word": "along",
+          "start": 5.92,
+          "end": 6.24,
+          "startFrame": 178,
+          "endFrame": 187,
+          "probability": 0.99
+        },
+        {
+          "word": "a",
+          "start": 6.24,
+          "end": 6.54,
+          "startFrame": 187,
+          "endFrame": 196,
+          "probability": 0.952
+        },
+        {
+          "word": "canyon",
+          "start": 6.54,
+          "end": 6.74,
+          "startFrame": 196,
+          "endFrame": 202,
+          "probability": 0.826
+        },
+        {
+          "word": "so",
+          "start": 6.74,
+          "end": 7.22,
+          "startFrame": 202,
+          "endFrame": 217,
+          "probability": 0.807
+        },
+        {
+          "word": "deep",
+          "start": 7.22,
+          "end": 7.48,
+          "startFrame": 217,
+          "endFrame": 224,
+          "probability": 0.997
+        },
+        {
+          "word": "you",
+          "start": 7.48,
+          "end": 7.66,
+          "startFrame": 224,
+          "endFrame": 230,
+          "probability": 0.494
+        },
+        {
+          "word": "can't",
+          "start": 7.66,
+          "end": 7.96,
+          "startFrame": 230,
+          "endFrame": 239,
+          "probability": 0.988
+        },
+        {
+          "word": "see",
+          "start": 7.96,
+          "end": 8.1,
+          "startFrame": 239,
+          "endFrame": 243,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 8.1,
+          "end": 8.28,
+          "startFrame": 243,
+          "endFrame": 248,
+          "probability": 0.999
+        },
+        {
+          "word": "bottom.",
+          "start": 8.28,
+          "end": 8.54,
+          "startFrame": 248,
+          "endFrame": 256,
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "text": "And whoever finishes first gets the whole country's business.",
+      "start": 8.66,
+      "end": 11.58,
+      "startFrame": 260,
+      "endFrame": 347,
+      "words": [
+        {
+          "word": "And",
+          "start": 8.66,
+          "end": 8.8,
+          "startFrame": 260,
+          "endFrame": 264,
+          "probability": 0.975
+        },
+        {
+          "word": "whoever",
+          "start": 8.8,
+          "end": 9.06,
+          "startFrame": 264,
+          "endFrame": 272,
+          "probability": 0.961
+        },
+        {
+          "word": "finishes",
+          "start": 9.06,
+          "end": 9.38,
+          "startFrame": 272,
+          "endFrame": 281,
+          "probability": 0.98
+        },
+        {
+          "word": "first",
+          "start": 9.38,
+          "end": 9.92,
+          "startFrame": 281,
+          "endFrame": 298,
+          "probability": 0.998
+        },
+        {
+          "word": "gets",
+          "start": 9.92,
+          "end": 10.12,
+          "startFrame": 298,
+          "endFrame": 304,
+          "probability": 0.938
+        },
+        {
+          "word": "the",
+          "start": 10.12,
+          "end": 10.44,
+          "startFrame": 304,
+          "endFrame": 313,
+          "probability": 0.995
+        },
+        {
+          "word": "whole",
+          "start": 10.44,
+          "end": 10.7,
+          "startFrame": 313,
+          "endFrame": 321,
+          "probability": 0.992
+        },
+        {
+          "word": "country's",
+          "start": 10.7,
+          "end": 11.26,
+          "startFrame": 321,
+          "endFrame": 338,
+          "probability": 0.993
+        },
+        {
+          "word": "business.",
+          "start": 11.26,
+          "end": 11.58,
+          "startFrame": 338,
+          "endFrame": 347,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "text": "He's the youngest engineer on the job, and when his boss sees a finger-wide gap between",
+      "start": 11.7,
+      "end": 15.66,
+      "startFrame": 351,
+      "endFrame": 470,
+      "words": [
+        {
+          "word": "He's",
+          "start": 11.7,
+          "end": 11.94,
+          "startFrame": 351,
+          "endFrame": 358,
+          "probability": 0.989
+        },
+        {
+          "word": "the",
+          "start": 11.94,
+          "end": 12.16,
+          "startFrame": 358,
+          "endFrame": 365,
+          "probability": 0.999
+        },
+        {
+          "word": "youngest",
+          "start": 12.16,
+          "end": 12.4,
+          "startFrame": 365,
+          "endFrame": 372,
+          "probability": 0.997
+        },
+        {
+          "word": "engineer",
+          "start": 12.4,
+          "end": 12.74,
+          "startFrame": 372,
+          "endFrame": 382,
+          "probability": 0.995
+        },
+        {
+          "word": "on",
+          "start": 12.74,
+          "end": 12.98,
+          "startFrame": 382,
+          "endFrame": 389,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 12.98,
+          "end": 13.1,
+          "startFrame": 389,
+          "endFrame": 393,
+          "probability": 0.995
+        },
+        {
+          "word": "job,",
+          "start": 13.1,
+          "end": 13.4,
+          "startFrame": 393,
+          "endFrame": 402,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 13.54,
+          "end": 13.6,
+          "startFrame": 406,
+          "endFrame": 408,
+          "probability": 0.987
+        },
+        {
+          "word": "when",
+          "start": 13.6,
+          "end": 13.72,
+          "startFrame": 408,
+          "endFrame": 412,
+          "probability": 0.912
+        },
+        {
+          "word": "his",
+          "start": 13.72,
+          "end": 13.92,
+          "startFrame": 412,
+          "endFrame": 418,
+          "probability": 0.949
+        },
+        {
+          "word": "boss",
+          "start": 13.92,
+          "end": 14.12,
+          "startFrame": 418,
+          "endFrame": 424,
+          "probability": 0.984
+        },
+        {
+          "word": "sees",
+          "start": 14.12,
+          "end": 14.34,
+          "startFrame": 424,
+          "endFrame": 430,
+          "probability": 0.992
+        },
+        {
+          "word": "a",
+          "start": 14.34,
+          "end": 14.6,
+          "startFrame": 430,
+          "endFrame": 438,
+          "probability": 0.999
+        },
+        {
+          "word": "finger",
+          "start": 14.6,
+          "end": 14.84,
+          "startFrame": 438,
+          "endFrame": 445,
+          "probability": 0.782
+        },
+        {
+          "word": "-wide",
+          "start": 14.84,
+          "end": 15.1,
+          "startFrame": 445,
+          "endFrame": 453,
+          "probability": 0.86
+        },
+        {
+          "word": "gap",
+          "start": 15.1,
+          "end": 15.4,
+          "startFrame": 453,
+          "endFrame": 462,
+          "probability": 0.984
+        },
+        {
+          "word": "between",
+          "start": 15.4,
+          "end": 15.66,
+          "startFrame": 462,
+          "endFrame": 470,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "text": "every single rail, his face goes purple.",
+      "start": 15.66,
+      "end": 18.1,
+      "startFrame": 470,
+      "endFrame": 543,
+      "words": [
+        {
+          "word": "every",
+          "start": 15.66,
+          "end": 16.2,
+          "startFrame": 470,
+          "endFrame": 486,
+          "probability": 0.994
+        },
+        {
+          "word": "single",
+          "start": 16.2,
+          "end": 16.48,
+          "startFrame": 486,
+          "endFrame": 494,
+          "probability": 0.994
+        },
+        {
+          "word": "rail,",
+          "start": 16.48,
+          "end": 16.78,
+          "startFrame": 494,
+          "endFrame": 503,
+          "probability": 0.961
+        },
+        {
+          "word": "his",
+          "start": 16.96,
+          "end": 17.08,
+          "startFrame": 509,
+          "endFrame": 512,
+          "probability": 0.996
+        },
+        {
+          "word": "face",
+          "start": 17.08,
+          "end": 17.36,
+          "startFrame": 512,
+          "endFrame": 521,
+          "probability": 0.981
+        },
+        {
+          "word": "goes",
+          "start": 17.36,
+          "end": 17.6,
+          "startFrame": 521,
+          "endFrame": 528,
+          "probability": 0.997
+        },
+        {
+          "word": "purple.",
+          "start": 17.6,
+          "end": 18.1,
+          "startFrame": 528,
+          "endFrame": 543,
+          "probability": 0.965
+        }
+      ]
+    },
+    {
+      "text": "You're wrecking my railroad, but he won't close a single one.",
+      "start": 18.26,
+      "end": 21.6,
+      "startFrame": 548,
+      "endFrame": 648,
+      "words": [
+        {
+          "word": "You're",
+          "start": 18.26,
+          "end": 18.46,
+          "startFrame": 548,
+          "endFrame": 554,
+          "probability": 0.917
+        },
+        {
+          "word": "wrecking",
+          "start": 18.46,
+          "end": 18.78,
+          "startFrame": 554,
+          "endFrame": 563,
+          "probability": 0.969
+        },
+        {
+          "word": "my",
+          "start": 18.78,
+          "end": 19.08,
+          "startFrame": 563,
+          "endFrame": 572,
+          "probability": 0.992
+        },
+        {
+          "word": "railroad,",
+          "start": 19.08,
+          "end": 19.5,
+          "startFrame": 572,
+          "endFrame": 585,
+          "probability": 0.968
+        },
+        {
+          "word": "but",
+          "start": 19.7,
+          "end": 19.86,
+          "startFrame": 591,
+          "endFrame": 596,
+          "probability": 0.994
+        },
+        {
+          "word": "he",
+          "start": 19.86,
+          "end": 20.06,
+          "startFrame": 596,
+          "endFrame": 602,
+          "probability": 0.997
+        },
+        {
+          "word": "won't",
+          "start": 20.06,
+          "end": 20.38,
+          "startFrame": 602,
+          "endFrame": 611,
+          "probability": 0.997
+        },
+        {
+          "word": "close",
+          "start": 20.38,
+          "end": 20.64,
+          "startFrame": 611,
+          "endFrame": 619,
+          "probability": 0.984
+        },
+        {
+          "word": "a",
+          "start": 20.64,
+          "end": 21.06,
+          "startFrame": 619,
+          "endFrame": 632,
+          "probability": 0.998
+        },
+        {
+          "word": "single",
+          "start": 21.06,
+          "end": 21.28,
+          "startFrame": 632,
+          "endFrame": 638,
+          "probability": 0.999
+        },
+        {
+          "word": "one.",
+          "start": 21.28,
+          "end": 21.6,
+          "startFrame": 638,
+          "endFrame": 648,
+          "probability": 0.971
+        }
+      ]
+    },
+    {
+      "text": "The other company lays their rails end to end, perfectly smooth and finishes first.",
+      "start": 21.7,
+      "end": 25.98,
+      "startFrame": 651,
+      "endFrame": 779,
+      "words": [
+        {
+          "word": "The",
+          "start": 21.7,
+          "end": 21.86,
+          "startFrame": 651,
+          "endFrame": 656,
+          "probability": 0.992
+        },
+        {
+          "word": "other",
+          "start": 21.86,
+          "end": 22.1,
+          "startFrame": 656,
+          "endFrame": 663,
+          "probability": 0.999
+        },
+        {
+          "word": "company",
+          "start": 22.1,
+          "end": 22.46,
+          "startFrame": 663,
+          "endFrame": 674,
+          "probability": 0.99
+        },
+        {
+          "word": "lays",
+          "start": 22.46,
+          "end": 22.7,
+          "startFrame": 674,
+          "endFrame": 681,
+          "probability": 0.961
+        },
+        {
+          "word": "their",
+          "start": 22.7,
+          "end": 22.92,
+          "startFrame": 681,
+          "endFrame": 688,
+          "probability": 0.996
+        },
+        {
+          "word": "rails",
+          "start": 22.92,
+          "end": 23.18,
+          "startFrame": 688,
+          "endFrame": 695,
+          "probability": 0.976
+        },
+        {
+          "word": "end",
+          "start": 23.18,
+          "end": 23.54,
+          "startFrame": 695,
+          "endFrame": 706,
+          "probability": 0.798
+        },
+        {
+          "word": "to",
+          "start": 23.54,
+          "end": 23.72,
+          "startFrame": 706,
+          "endFrame": 712,
+          "probability": 0.75
+        },
+        {
+          "word": "end,",
+          "start": 23.72,
+          "end": 23.94,
+          "startFrame": 712,
+          "endFrame": 718,
+          "probability": 0.999
+        },
+        {
+          "word": "perfectly",
+          "start": 24.24,
+          "end": 24.4,
+          "startFrame": 727,
+          "endFrame": 732,
+          "probability": 0.982
+        },
+        {
+          "word": "smooth",
+          "start": 24.4,
+          "end": 24.9,
+          "startFrame": 732,
+          "endFrame": 747,
+          "probability": 0.992
+        },
+        {
+          "word": "and",
+          "start": 24.9,
+          "end": 25.2,
+          "startFrame": 747,
+          "endFrame": 756,
+          "probability": 0.641
+        },
+        {
+          "word": "finishes",
+          "start": 25.2,
+          "end": 25.5,
+          "startFrame": 756,
+          "endFrame": 765,
+          "probability": 0.989
+        },
+        {
+          "word": "first.",
+          "start": 25.5,
+          "end": 25.98,
+          "startFrame": 765,
+          "endFrame": 779,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "text": "Their trains glide across the canyon without a sound.",
+      "start": 26.12,
+      "end": 28.64,
+      "startFrame": 784,
+      "endFrame": 859,
+      "words": [
+        {
+          "word": "Their",
+          "start": 26.12,
+          "end": 26.32,
+          "startFrame": 784,
+          "endFrame": 790,
+          "probability": 0.695
+        },
+        {
+          "word": "trains",
+          "start": 26.32,
+          "end": 26.6,
+          "startFrame": 790,
+          "endFrame": 798,
+          "probability": 0.942
+        },
+        {
+          "word": "glide",
+          "start": 26.6,
+          "end": 27.0,
+          "startFrame": 798,
+          "endFrame": 810,
+          "probability": 0.968
+        },
+        {
+          "word": "across",
+          "start": 27.0,
+          "end": 27.3,
+          "startFrame": 810,
+          "endFrame": 819,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 27.3,
+          "end": 27.6,
+          "startFrame": 819,
+          "endFrame": 828,
+          "probability": 0.993
+        },
+        {
+          "word": "canyon",
+          "start": 27.6,
+          "end": 27.8,
+          "startFrame": 828,
+          "endFrame": 834,
+          "probability": 0.993
+        },
+        {
+          "word": "without",
+          "start": 27.8,
+          "end": 28.16,
+          "startFrame": 834,
+          "endFrame": 845,
+          "probability": 0.995
+        },
+        {
+          "word": "a",
+          "start": 28.16,
+          "end": 28.5,
+          "startFrame": 845,
+          "endFrame": 855,
+          "probability": 0.998
+        },
+        {
+          "word": "sound.",
+          "start": 28.5,
+          "end": 28.64,
+          "startFrame": 855,
+          "endFrame": 859,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "text": "While his go clickety-clack over every gap, the newspaper start calling it the clickety-clack line,",
+      "start": 28.64,
+      "end": 33.74,
+      "startFrame": 859,
+      "endFrame": 1012,
+      "words": [
+        {
+          "word": "While",
+          "start": 28.64,
+          "end": 28.94,
+          "startFrame": 859,
+          "endFrame": 868,
+          "probability": 0.709
+        },
+        {
+          "word": "his",
+          "start": 28.94,
+          "end": 29.22,
+          "startFrame": 868,
+          "endFrame": 877,
+          "probability": 0.96
+        },
+        {
+          "word": "go",
+          "start": 29.22,
+          "end": 29.52,
+          "startFrame": 877,
+          "endFrame": 886,
+          "probability": 0.919
+        },
+        {
+          "word": "clickety",
+          "start": 29.52,
+          "end": 29.92,
+          "startFrame": 886,
+          "endFrame": 898,
+          "probability": 0.488
+        },
+        {
+          "word": "-clack",
+          "start": 29.92,
+          "end": 30.16,
+          "startFrame": 898,
+          "endFrame": 905,
+          "probability": 0.763
+        },
+        {
+          "word": "over",
+          "start": 30.16,
+          "end": 30.44,
+          "startFrame": 905,
+          "endFrame": 913,
+          "probability": 0.937
+        },
+        {
+          "word": "every",
+          "start": 30.44,
+          "end": 30.84,
+          "startFrame": 913,
+          "endFrame": 925,
+          "probability": 0.9
+        },
+        {
+          "word": "gap,",
+          "start": 30.84,
+          "end": 31.16,
+          "startFrame": 925,
+          "endFrame": 935,
+          "probability": 0.932
+        },
+        {
+          "word": "the",
+          "start": 31.32,
+          "end": 31.42,
+          "startFrame": 940,
+          "endFrame": 943,
+          "probability": 0.96
+        },
+        {
+          "word": "newspaper",
+          "start": 31.42,
+          "end": 31.74,
+          "startFrame": 943,
+          "endFrame": 952,
+          "probability": 0.567
+        },
+        {
+          "word": "start",
+          "start": 31.74,
+          "end": 32.1,
+          "startFrame": 952,
+          "endFrame": 963,
+          "probability": 0.884
+        },
+        {
+          "word": "calling",
+          "start": 32.1,
+          "end": 32.38,
+          "startFrame": 963,
+          "endFrame": 971,
+          "probability": 0.995
+        },
+        {
+          "word": "it",
+          "start": 32.38,
+          "end": 32.62,
+          "startFrame": 971,
+          "endFrame": 979,
+          "probability": 0.987
+        },
+        {
+          "word": "the",
+          "start": 32.62,
+          "end": 32.8,
+          "startFrame": 979,
+          "endFrame": 984,
+          "probability": 0.784
+        },
+        {
+          "word": "clickety",
+          "start": 32.8,
+          "end": 33.18,
+          "startFrame": 984,
+          "endFrame": 995,
+          "probability": 0.772
+        },
+        {
+          "word": "-clack",
+          "start": 33.18,
+          "end": 33.42,
+          "startFrame": 995,
+          "endFrame": 1003,
+          "probability": 0.957
+        },
+        {
+          "word": "line,",
+          "start": 33.42,
+          "end": 33.74,
+          "startFrame": 1003,
+          "endFrame": 1012,
+          "probability": 0.968
+        }
+      ]
+    },
+    {
+      "text": "and everyone switches to the quiet trains.",
+      "start": 33.94,
+      "end": 35.88,
+      "startFrame": 1018,
+      "endFrame": 1076,
+      "words": [
+        {
+          "word": "and",
+          "start": 33.94,
+          "end": 34.1,
+          "startFrame": 1018,
+          "endFrame": 1023,
+          "probability": 0.968
+        },
+        {
+          "word": "everyone",
+          "start": 34.1,
+          "end": 34.48,
+          "startFrame": 1023,
+          "endFrame": 1034,
+          "probability": 0.867
+        },
+        {
+          "word": "switches",
+          "start": 34.48,
+          "end": 34.78,
+          "startFrame": 1034,
+          "endFrame": 1043,
+          "probability": 0.966
+        },
+        {
+          "word": "to",
+          "start": 34.78,
+          "end": 35.06,
+          "startFrame": 1043,
+          "endFrame": 1052,
+          "probability": 0.994
+        },
+        {
+          "word": "the",
+          "start": 35.06,
+          "end": 35.26,
+          "startFrame": 1052,
+          "endFrame": 1058,
+          "probability": 0.977
+        },
+        {
+          "word": "quiet",
+          "start": 35.26,
+          "end": 35.46,
+          "startFrame": 1058,
+          "endFrame": 1064,
+          "probability": 0.966
+        },
+        {
+          "word": "trains.",
+          "start": 35.46,
+          "end": 35.88,
+          "startFrame": 1064,
+          "endFrame": 1076,
+          "probability": 0.962
+        }
+      ]
+    },
+    {
+      "text": "Then, some are comes, and something weird happens.",
+      "start": 36.08,
+      "end": 38.66,
+      "startFrame": 1082,
+      "endFrame": 1160,
+      "words": [
+        {
+          "word": "Then,",
+          "start": 36.08,
+          "end": 36.32,
+          "startFrame": 1082,
+          "endFrame": 1090,
+          "probability": 0.981
+        },
+        {
+          "word": "some",
+          "start": 36.52,
+          "end": 36.62,
+          "startFrame": 1096,
+          "endFrame": 1099,
+          "probability": 0.297
+        },
+        {
+          "word": "are",
+          "start": 36.62,
+          "end": 36.8,
+          "startFrame": 1099,
+          "endFrame": 1104,
+          "probability": 0.787
+        },
+        {
+          "word": "comes,",
+          "start": 36.8,
+          "end": 37.18,
+          "startFrame": 1104,
+          "endFrame": 1115,
+          "probability": 0.615
+        },
+        {
+          "word": "and",
+          "start": 37.38,
+          "end": 37.52,
+          "startFrame": 1121,
+          "endFrame": 1126,
+          "probability": 0.994
+        },
+        {
+          "word": "something",
+          "start": 37.52,
+          "end": 37.88,
+          "startFrame": 1126,
+          "endFrame": 1136,
+          "probability": 0.986
+        },
+        {
+          "word": "weird",
+          "start": 37.88,
+          "end": 38.24,
+          "startFrame": 1136,
+          "endFrame": 1147,
+          "probability": 0.995
+        },
+        {
+          "word": "happens.",
+          "start": 38.24,
+          "end": 38.66,
+          "startFrame": 1147,
+          "endFrame": 1160,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "text": "His gaps start shrinking.",
+      "start": 38.84,
+      "end": 40.1,
+      "startFrame": 1165,
+      "endFrame": 1203,
+      "words": [
+        {
+          "word": "His",
+          "start": 38.84,
+          "end": 38.98,
+          "startFrame": 1165,
+          "endFrame": 1169,
+          "probability": 0.968
+        },
+        {
+          "word": "gaps",
+          "start": 38.98,
+          "end": 39.38,
+          "startFrame": 1169,
+          "endFrame": 1181,
+          "probability": 0.941
+        },
+        {
+          "word": "start",
+          "start": 39.38,
+          "end": 39.74,
+          "startFrame": 1181,
+          "endFrame": 1192,
+          "probability": 0.984
+        },
+        {
+          "word": "shrinking.",
+          "start": 39.74,
+          "end": 40.1,
+          "startFrame": 1192,
+          "endFrame": 1203,
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "text": "In May, you can fit a coin in them.",
+      "start": 40.34,
+      "end": 42.02,
+      "startFrame": 1210,
+      "endFrame": 1261,
+      "words": [
+        {
+          "word": "In",
+          "start": 40.34,
+          "end": 40.54,
+          "startFrame": 1210,
+          "endFrame": 1216,
+          "probability": 0.993
+        },
+        {
+          "word": "May,",
+          "start": 40.54,
+          "end": 40.84,
+          "startFrame": 1216,
+          "endFrame": 1225,
+          "probability": 0.972
+        },
+        {
+          "word": "you",
+          "start": 40.96,
+          "end": 41.02,
+          "startFrame": 1229,
+          "endFrame": 1231,
+          "probability": 0.995
+        },
+        {
+          "word": "can",
+          "start": 41.02,
+          "end": 41.2,
+          "startFrame": 1231,
+          "endFrame": 1236,
+          "probability": 0.993
+        },
+        {
+          "word": "fit",
+          "start": 41.2,
+          "end": 41.34,
+          "startFrame": 1236,
+          "endFrame": 1240,
+          "probability": 0.996
+        },
+        {
+          "word": "a",
+          "start": 41.34,
+          "end": 41.6,
+          "startFrame": 1240,
+          "endFrame": 1248,
+          "probability": 0.992
+        },
+        {
+          "word": "coin",
+          "start": 41.6,
+          "end": 41.66,
+          "startFrame": 1248,
+          "endFrame": 1250,
+          "probability": 0.996
+        },
+        {
+          "word": "in",
+          "start": 41.66,
+          "end": 41.9,
+          "startFrame": 1250,
+          "endFrame": 1257,
+          "probability": 0.996
+        },
+        {
+          "word": "them.",
+          "start": 41.9,
+          "end": 42.02,
+          "startFrame": 1257,
+          "endFrame": 1261,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "text": "By July, barely a sheet of paper, and his boss is thrilled.",
+      "start": 42.1,
+      "end": 45.46,
+      "startFrame": 1263,
+      "endFrame": 1364,
+      "words": [
+        {
+          "word": "By",
+          "start": 42.1,
+          "end": 42.24,
+          "startFrame": 1263,
+          "endFrame": 1267,
+          "probability": 0.908
+        },
+        {
+          "word": "July,",
+          "start": 42.24,
+          "end": 42.54,
+          "startFrame": 1267,
+          "endFrame": 1276,
+          "probability": 0.965
+        },
+        {
+          "word": "barely",
+          "start": 42.84,
+          "end": 43.04,
+          "startFrame": 1285,
+          "endFrame": 1291,
+          "probability": 0.962
+        },
+        {
+          "word": "a",
+          "start": 43.04,
+          "end": 43.34,
+          "startFrame": 1291,
+          "endFrame": 1300,
+          "probability": 0.973
+        },
+        {
+          "word": "sheet",
+          "start": 43.34,
+          "end": 43.44,
+          "startFrame": 1300,
+          "endFrame": 1303,
+          "probability": 0.982
+        },
+        {
+          "word": "of",
+          "start": 43.44,
+          "end": 43.64,
+          "startFrame": 1303,
+          "endFrame": 1309,
+          "probability": 0.998
+        },
+        {
+          "word": "paper,",
+          "start": 43.64,
+          "end": 44.0,
+          "startFrame": 1309,
+          "endFrame": 1320,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 44.06,
+          "end": 44.2,
+          "startFrame": 1322,
+          "endFrame": 1326,
+          "probability": 0.995
+        },
+        {
+          "word": "his",
+          "start": 44.2,
+          "end": 44.5,
+          "startFrame": 1326,
+          "endFrame": 1335,
+          "probability": 0.993
+        },
+        {
+          "word": "boss",
+          "start": 44.5,
+          "end": 44.7,
+          "startFrame": 1335,
+          "endFrame": 1341,
+          "probability": 0.96
+        },
+        {
+          "word": "is",
+          "start": 44.7,
+          "end": 45.16,
+          "startFrame": 1341,
+          "endFrame": 1355,
+          "probability": 0.996
+        },
+        {
+          "word": "thrilled.",
+          "start": 45.16,
+          "end": 45.46,
+          "startFrame": 1355,
+          "endFrame": 1364,
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "text": "See, even your gaps know you were wrong.",
+      "start": 45.76,
+      "end": 47.8,
+      "startFrame": 1373,
+      "endFrame": 1434,
+      "words": [
+        {
+          "word": "See,",
+          "start": 45.76,
+          "end": 46.02,
+          "startFrame": 1373,
+          "endFrame": 1381,
+          "probability": 0.972
+        },
+        {
+          "word": "even",
+          "start": 46.2,
+          "end": 46.44,
+          "startFrame": 1386,
+          "endFrame": 1393,
+          "probability": 0.987
+        },
+        {
+          "word": "your",
+          "start": 46.44,
+          "end": 46.72,
+          "startFrame": 1393,
+          "endFrame": 1402,
+          "probability": 0.993
+        },
+        {
+          "word": "gaps",
+          "start": 46.72,
+          "end": 46.98,
+          "startFrame": 1402,
+          "endFrame": 1409,
+          "probability": 0.991
+        },
+        {
+          "word": "know",
+          "start": 46.98,
+          "end": 47.2,
+          "startFrame": 1409,
+          "endFrame": 1416,
+          "probability": 0.977
+        },
+        {
+          "word": "you",
+          "start": 47.2,
+          "end": 47.32,
+          "startFrame": 1416,
+          "endFrame": 1420,
+          "probability": 0.99
+        },
+        {
+          "word": "were",
+          "start": 47.32,
+          "end": 47.52,
+          "startFrame": 1420,
+          "endFrame": 1426,
+          "probability": 0.908
+        },
+        {
+          "word": "wrong.",
+          "start": 47.52,
+          "end": 47.8,
+          "startFrame": 1426,
+          "endFrame": 1434,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "text": "Meanwhile, on the perfect railroad, the rails have started groaning in the afternoon sun,",
+      "start": 47.94,
+      "end": 52.18,
+      "startFrame": 1438,
+      "endFrame": 1565,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start": 47.94,
+          "end": 48.34,
+          "startFrame": 1438,
+          "endFrame": 1450,
+          "probability": 0.992
+        },
+        {
+          "word": "on",
+          "start": 48.54,
+          "end": 48.74,
+          "startFrame": 1456,
+          "endFrame": 1462,
+          "probability": 0.992
+        },
+        {
+          "word": "the",
+          "start": 48.74,
+          "end": 48.9,
+          "startFrame": 1462,
+          "endFrame": 1467,
+          "probability": 0.995
+        },
+        {
+          "word": "perfect",
+          "start": 48.9,
+          "end": 49.18,
+          "startFrame": 1467,
+          "endFrame": 1475,
+          "probability": 0.958
+        },
+        {
+          "word": "railroad,",
+          "start": 49.18,
+          "end": 49.54,
+          "startFrame": 1475,
+          "endFrame": 1486,
+          "probability": 0.739
+        },
+        {
+          "word": "the",
+          "start": 49.8,
+          "end": 49.96,
+          "startFrame": 1494,
+          "endFrame": 1499,
+          "probability": 0.961
+        },
+        {
+          "word": "rails",
+          "start": 49.96,
+          "end": 50.12,
+          "startFrame": 1499,
+          "endFrame": 1504,
+          "probability": 0.976
+        },
+        {
+          "word": "have",
+          "start": 50.12,
+          "end": 50.34,
+          "startFrame": 1504,
+          "endFrame": 1510,
+          "probability": 0.994
+        },
+        {
+          "word": "started",
+          "start": 50.34,
+          "end": 50.64,
+          "startFrame": 1510,
+          "endFrame": 1519,
+          "probability": 0.997
+        },
+        {
+          "word": "groaning",
+          "start": 50.64,
+          "end": 51.12,
+          "startFrame": 1519,
+          "endFrame": 1534,
+          "probability": 0.85
+        },
+        {
+          "word": "in",
+          "start": 51.12,
+          "end": 51.32,
+          "startFrame": 1534,
+          "endFrame": 1540,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 51.32,
+          "end": 51.5,
+          "startFrame": 1540,
+          "endFrame": 1545,
+          "probability": 0.996
+        },
+        {
+          "word": "afternoon",
+          "start": 51.5,
+          "end": 51.7,
+          "startFrame": 1545,
+          "endFrame": 1551,
+          "probability": 0.99
+        },
+        {
+          "word": "sun,",
+          "start": 51.7,
+          "end": 52.18,
+          "startFrame": 1551,
+          "endFrame": 1565,
+          "probability": 0.703
+        }
+      ]
+    },
+    {
+      "text": "pushing against each other like they want to get out.",
+      "start": 52.34,
+      "end": 54.32,
+      "startFrame": 1570,
+      "endFrame": 1630,
+      "words": [
+        {
+          "word": "pushing",
+          "start": 52.34,
+          "end": 52.54,
+          "startFrame": 1570,
+          "endFrame": 1576,
+          "probability": 0.997
+        },
+        {
+          "word": "against",
+          "start": 52.54,
+          "end": 52.9,
+          "startFrame": 1576,
+          "endFrame": 1587,
+          "probability": 0.991
+        },
+        {
+          "word": "each",
+          "start": 52.9,
+          "end": 53.14,
+          "startFrame": 1587,
+          "endFrame": 1594,
+          "probability": 1.0
+        },
+        {
+          "word": "other",
+          "start": 53.14,
+          "end": 53.28,
+          "startFrame": 1594,
+          "endFrame": 1598,
+          "probability": 0.956
+        },
+        {
+          "word": "like",
+          "start": 53.28,
+          "end": 53.5,
+          "startFrame": 1598,
+          "endFrame": 1605,
+          "probability": 0.809
+        },
+        {
+          "word": "they",
+          "start": 53.5,
+          "end": 53.7,
+          "startFrame": 1605,
+          "endFrame": 1611,
+          "probability": 0.997
+        },
+        {
+          "word": "want",
+          "start": 53.7,
+          "end": 53.84,
+          "startFrame": 1611,
+          "endFrame": 1615,
+          "probability": 0.808
+        },
+        {
+          "word": "to",
+          "start": 53.84,
+          "end": 53.9,
+          "startFrame": 1615,
+          "endFrame": 1617,
+          "probability": 0.998
+        },
+        {
+          "word": "get",
+          "start": 53.9,
+          "end": 54.04,
+          "startFrame": 1617,
+          "endFrame": 1621,
+          "probability": 0.999
+        },
+        {
+          "word": "out.",
+          "start": 54.04,
+          "end": 54.32,
+          "startFrame": 1621,
+          "endFrame": 1630,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "text": "On the hottest day, anyone can remember his gaps finally close.",
+      "start": 54.42,
+      "end": 57.98,
+      "startFrame": 1633,
+      "endFrame": 1739,
+      "words": [
+        {
+          "word": "On",
+          "start": 54.42,
+          "end": 54.58,
+          "startFrame": 1633,
+          "endFrame": 1637,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 54.58,
+          "end": 54.84,
+          "startFrame": 1637,
+          "endFrame": 1645,
+          "probability": 0.993
+        },
+        {
+          "word": "hottest",
+          "start": 54.84,
+          "end": 55.06,
+          "startFrame": 1645,
+          "endFrame": 1652,
+          "probability": 0.984
+        },
+        {
+          "word": "day,",
+          "start": 55.06,
+          "end": 55.4,
+          "startFrame": 1652,
+          "endFrame": 1662,
+          "probability": 0.998
+        },
+        {
+          "word": "anyone",
+          "start": 55.56,
+          "end": 55.76,
+          "startFrame": 1667,
+          "endFrame": 1673,
+          "probability": 0.983
+        },
+        {
+          "word": "can",
+          "start": 55.76,
+          "end": 56.04,
+          "startFrame": 1673,
+          "endFrame": 1681,
+          "probability": 0.999
+        },
+        {
+          "word": "remember",
+          "start": 56.04,
+          "end": 56.38,
+          "startFrame": 1681,
+          "endFrame": 1691,
+          "probability": 0.998
+        },
+        {
+          "word": "his",
+          "start": 56.38,
+          "end": 56.72,
+          "startFrame": 1691,
+          "endFrame": 1702,
+          "probability": 0.529
+        },
+        {
+          "word": "gaps",
+          "start": 56.72,
+          "end": 57.04,
+          "startFrame": 1702,
+          "endFrame": 1711,
+          "probability": 0.983
+        },
+        {
+          "word": "finally",
+          "start": 57.04,
+          "end": 57.52,
+          "startFrame": 1711,
+          "endFrame": 1726,
+          "probability": 0.964
+        },
+        {
+          "word": "close.",
+          "start": 57.52,
+          "end": 57.98,
+          "startFrame": 1726,
+          "endFrame": 1739,
+          "probability": 0.743
+        }
+      ]
+    },
+    {
+      "text": "Rail touching rail.",
+      "start": 57.98,
+      "end": 59.32,
+      "startFrame": 1739,
+      "endFrame": 1780,
+      "words": [
+        {
+          "word": "Rail",
+          "start": 57.98,
+          "end": 58.52,
+          "startFrame": 1739,
+          "endFrame": 1756,
+          "probability": 0.033
+        },
+        {
+          "word": "touching",
+          "start": 58.52,
+          "end": 58.9,
+          "startFrame": 1756,
+          "endFrame": 1767,
+          "probability": 0.465
+        },
+        {
+          "word": "rail.",
+          "start": 58.9,
+          "end": 59.32,
+          "startFrame": 1767,
+          "endFrame": 1780,
+          "probability": 0.958
+        }
+      ]
+    },
+    {
+      "text": "And halfway across the canyon, the perfect railroad kicks sideways like a snake,",
+      "start": 59.5,
+      "end": 63.26,
+      "startFrame": 1785,
+      "endFrame": 1898,
+      "words": [
+        {
+          "word": "And",
+          "start": 59.5,
+          "end": 59.6,
+          "startFrame": 1785,
+          "endFrame": 1788,
+          "probability": 0.855
+        },
+        {
+          "word": "halfway",
+          "start": 59.6,
+          "end": 59.84,
+          "startFrame": 1788,
+          "endFrame": 1795,
+          "probability": 0.901
+        },
+        {
+          "word": "across",
+          "start": 59.84,
+          "end": 60.14,
+          "startFrame": 1795,
+          "endFrame": 1804,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 60.14,
+          "end": 60.36,
+          "startFrame": 1804,
+          "endFrame": 1811,
+          "probability": 0.987
+        },
+        {
+          "word": "canyon,",
+          "start": 60.36,
+          "end": 60.62,
+          "startFrame": 1811,
+          "endFrame": 1819,
+          "probability": 0.946
+        },
+        {
+          "word": "the",
+          "start": 60.96,
+          "end": 60.96,
+          "startFrame": 1829,
+          "endFrame": 1829,
+          "probability": 0.994
+        },
+        {
+          "word": "perfect",
+          "start": 60.96,
+          "end": 61.26,
+          "startFrame": 1829,
+          "endFrame": 1838,
+          "probability": 0.933
+        },
+        {
+          "word": "railroad",
+          "start": 61.26,
+          "end": 61.68,
+          "startFrame": 1838,
+          "endFrame": 1850,
+          "probability": 0.948
+        },
+        {
+          "word": "kicks",
+          "start": 61.68,
+          "end": 62.14,
+          "startFrame": 1850,
+          "endFrame": 1864,
+          "probability": 0.33
+        },
+        {
+          "word": "sideways",
+          "start": 62.14,
+          "end": 62.48,
+          "startFrame": 1864,
+          "endFrame": 1874,
+          "probability": 0.998
+        },
+        {
+          "word": "like",
+          "start": 62.48,
+          "end": 62.78,
+          "startFrame": 1874,
+          "endFrame": 1883,
+          "probability": 0.913
+        },
+        {
+          "word": "a",
+          "start": 62.78,
+          "end": 63.02,
+          "startFrame": 1883,
+          "endFrame": 1891,
+          "probability": 0.999
+        },
+        {
+          "word": "snake,",
+          "start": 63.02,
+          "end": 63.26,
+          "startFrame": 1891,
+          "endFrame": 1898,
+          "probability": 0.702
+        }
+      ]
+    },
+    {
+      "text": "right as a train rolls on to it.",
+      "start": 63.5,
+      "end": 65.1,
+      "startFrame": 1905,
+      "endFrame": 1953,
+      "words": [
+        {
+          "word": "right",
+          "start": 63.5,
+          "end": 63.64,
+          "startFrame": 1905,
+          "endFrame": 1909,
+          "probability": 0.992
+        },
+        {
+          "word": "as",
+          "start": 63.64,
+          "end": 63.9,
+          "startFrame": 1909,
+          "endFrame": 1917,
+          "probability": 0.989
+        },
+        {
+          "word": "a",
+          "start": 63.9,
+          "end": 64.08,
+          "startFrame": 1917,
+          "endFrame": 1922,
+          "probability": 0.977
+        },
+        {
+          "word": "train",
+          "start": 64.08,
+          "end": 64.3,
+          "startFrame": 1922,
+          "endFrame": 1929,
+          "probability": 0.974
+        },
+        {
+          "word": "rolls",
+          "start": 64.3,
+          "end": 64.52,
+          "startFrame": 1929,
+          "endFrame": 1936,
+          "probability": 0.959
+        },
+        {
+          "word": "on",
+          "start": 64.52,
+          "end": 64.76,
+          "startFrame": 1936,
+          "endFrame": 1943,
+          "probability": 0.63
+        },
+        {
+          "word": "to",
+          "start": 64.76,
+          "end": 64.88,
+          "startFrame": 1943,
+          "endFrame": 1946,
+          "probability": 0.998
+        },
+        {
+          "word": "it.",
+          "start": 64.88,
+          "end": 65.1,
+          "startFrame": 1946,
+          "endFrame": 1953,
+          "probability": 0.972
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3728 @@
+{
+  "language": "en",
+  "duration": 60.558,
+  "fps": 30,
+  "totalFrames": 1817,
+  "text": "It's impossible to get fired in Japan, but companies found something way worse. Imagine your boss walks you past your desk to a tiny room with no computer and no work. Just a ticking clock and a guy with his feet up, scrolling on his phone like he's on vacation. Your new job, your boss says, is nothing. Just sit here until 6. And you're thinking, wait, I'm getting paid for this? At first, it's paradise. Then, your co-worker starts staring when you walk past. The email stop, and your old desk already has someone else's family photos on it. Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role. Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building. So, if they want to pay you to do nothing, fine, you kick your feet up right next to him. Then, one Monday, you walk in and he's gone. His chair is pushed in, his desk is cleared, and nobody will tell you where he went. You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable. So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+  "words": [
+    {
+      "word": "It's",
+      "start": 0.0,
+      "end": 0.36,
+      "startFrame": 0,
+      "endFrame": 11,
+      "probability": 0.892
+    },
+    {
+      "word": "impossible",
+      "start": 0.36,
+      "end": 0.92,
+      "startFrame": 11,
+      "endFrame": 28,
+      "probability": 0.994
+    },
+    {
+      "word": "to",
+      "start": 0.92,
+      "end": 1.12,
+      "startFrame": 28,
+      "endFrame": 34,
+      "probability": 0.998
+    },
+    {
+      "word": "get",
+      "start": 1.12,
+      "end": 1.36,
+      "startFrame": 34,
+      "endFrame": 41,
+      "probability": 0.998
+    },
+    {
+      "word": "fired",
+      "start": 1.36,
+      "end": 1.58,
+      "startFrame": 41,
+      "endFrame": 47,
+      "probability": 0.976
+    },
+    {
+      "word": "in",
+      "start": 1.58,
+      "end": 1.78,
+      "startFrame": 47,
+      "endFrame": 53,
+      "probability": 0.659
+    },
+    {
+      "word": "Japan,",
+      "start": 1.78,
+      "end": 2.2,
+      "startFrame": 53,
+      "endFrame": 66,
+      "probability": 0.994
+    },
+    {
+      "word": "but",
+      "start": 2.3,
+      "end": 2.48,
+      "startFrame": 69,
+      "endFrame": 74,
+      "probability": 0.993
+    },
+    {
+      "word": "companies",
+      "start": 2.48,
+      "end": 2.8,
+      "startFrame": 74,
+      "endFrame": 84,
+      "probability": 0.967
+    },
+    {
+      "word": "found",
+      "start": 2.8,
+      "end": 3.14,
+      "startFrame": 84,
+      "endFrame": 94,
+      "probability": 0.981
+    },
+    {
+      "word": "something",
+      "start": 3.14,
+      "end": 3.54,
+      "startFrame": 94,
+      "endFrame": 106,
+      "probability": 0.995
+    },
+    {
+      "word": "way",
+      "start": 3.54,
+      "end": 3.94,
+      "startFrame": 106,
+      "endFrame": 118,
+      "probability": 0.787
+    },
+    {
+      "word": "worse.",
+      "start": 3.94,
+      "end": 4.4,
+      "startFrame": 118,
+      "endFrame": 132,
+      "probability": 0.997
+    },
+    {
+      "word": "Imagine",
+      "start": 4.7,
+      "end": 4.78,
+      "startFrame": 141,
+      "endFrame": 143,
+      "probability": 0.978
+    },
+    {
+      "word": "your",
+      "start": 4.78,
+      "end": 5.16,
+      "startFrame": 143,
+      "endFrame": 155,
+      "probability": 0.98
+    },
+    {
+      "word": "boss",
+      "start": 5.16,
+      "end": 5.38,
+      "startFrame": 155,
+      "endFrame": 161,
+      "probability": 0.982
+    },
+    {
+      "word": "walks",
+      "start": 5.38,
+      "end": 5.64,
+      "startFrame": 161,
+      "endFrame": 169,
+      "probability": 0.974
+    },
+    {
+      "word": "you",
+      "start": 5.64,
+      "end": 5.86,
+      "startFrame": 169,
+      "endFrame": 176,
+      "probability": 0.975
+    },
+    {
+      "word": "past",
+      "start": 5.86,
+      "end": 6.04,
+      "startFrame": 176,
+      "endFrame": 181,
+      "probability": 0.91
+    },
+    {
+      "word": "your",
+      "start": 6.04,
+      "end": 6.24,
+      "startFrame": 181,
+      "endFrame": 187,
+      "probability": 0.995
+    },
+    {
+      "word": "desk",
+      "start": 6.24,
+      "end": 6.52,
+      "startFrame": 187,
+      "endFrame": 196,
+      "probability": 0.981
+    },
+    {
+      "word": "to",
+      "start": 6.52,
+      "end": 6.72,
+      "startFrame": 196,
+      "endFrame": 202,
+      "probability": 0.983
+    },
+    {
+      "word": "a",
+      "start": 6.72,
+      "end": 6.88,
+      "startFrame": 202,
+      "endFrame": 206,
+      "probability": 0.999
+    },
+    {
+      "word": "tiny",
+      "start": 6.88,
+      "end": 7.16,
+      "startFrame": 206,
+      "endFrame": 215,
+      "probability": 0.995
+    },
+    {
+      "word": "room",
+      "start": 7.16,
+      "end": 7.48,
+      "startFrame": 215,
+      "endFrame": 224,
+      "probability": 0.998
+    },
+    {
+      "word": "with",
+      "start": 7.48,
+      "end": 7.76,
+      "startFrame": 224,
+      "endFrame": 233,
+      "probability": 0.996
+    },
+    {
+      "word": "no",
+      "start": 7.76,
+      "end": 7.98,
+      "startFrame": 233,
+      "endFrame": 239,
+      "probability": 0.996
+    },
+    {
+      "word": "computer",
+      "start": 7.98,
+      "end": 8.32,
+      "startFrame": 239,
+      "endFrame": 250,
+      "probability": 0.994
+    },
+    {
+      "word": "and",
+      "start": 8.32,
+      "end": 8.72,
+      "startFrame": 250,
+      "endFrame": 262,
+      "probability": 0.978
+    },
+    {
+      "word": "no",
+      "start": 8.72,
+      "end": 8.98,
+      "startFrame": 262,
+      "endFrame": 269,
+      "probability": 0.993
+    },
+    {
+      "word": "work.",
+      "start": 8.98,
+      "end": 9.24,
+      "startFrame": 269,
+      "endFrame": 277,
+      "probability": 0.997
+    },
+    {
+      "word": "Just",
+      "start": 9.44,
+      "end": 9.52,
+      "startFrame": 283,
+      "endFrame": 286,
+      "probability": 0.963
+    },
+    {
+      "word": "a",
+      "start": 9.52,
+      "end": 9.78,
+      "startFrame": 286,
+      "endFrame": 293,
+      "probability": 0.955
+    },
+    {
+      "word": "ticking",
+      "start": 9.78,
+      "end": 9.98,
+      "startFrame": 293,
+      "endFrame": 299,
+      "probability": 0.974
+    },
+    {
+      "word": "clock",
+      "start": 9.98,
+      "end": 10.34,
+      "startFrame": 299,
+      "endFrame": 310,
+      "probability": 0.997
+    },
+    {
+      "word": "and",
+      "start": 10.34,
+      "end": 10.56,
+      "startFrame": 310,
+      "endFrame": 317,
+      "probability": 0.414
+    },
+    {
+      "word": "a",
+      "start": 10.56,
+      "end": 10.68,
+      "startFrame": 317,
+      "endFrame": 320,
+      "probability": 0.998
+    },
+    {
+      "word": "guy",
+      "start": 10.68,
+      "end": 10.82,
+      "startFrame": 320,
+      "endFrame": 325,
+      "probability": 0.993
+    },
+    {
+      "word": "with",
+      "start": 10.82,
+      "end": 11.0,
+      "startFrame": 325,
+      "endFrame": 330,
+      "probability": 0.998
+    },
+    {
+      "word": "his",
+      "start": 11.0,
+      "end": 11.16,
+      "startFrame": 330,
+      "endFrame": 335,
+      "probability": 0.927
+    },
+    {
+      "word": "feet",
+      "start": 11.16,
+      "end": 11.38,
+      "startFrame": 335,
+      "endFrame": 341,
+      "probability": 0.915
+    },
+    {
+      "word": "up,",
+      "start": 11.38,
+      "end": 11.66,
+      "startFrame": 341,
+      "endFrame": 350,
+      "probability": 0.993
+    },
+    {
+      "word": "scrolling",
+      "start": 11.78,
+      "end": 11.9,
+      "startFrame": 353,
+      "endFrame": 357,
+      "probability": 0.93
+    },
+    {
+      "word": "on",
+      "start": 11.9,
+      "end": 12.14,
+      "startFrame": 357,
+      "endFrame": 364,
+      "probability": 0.992
+    },
+    {
+      "word": "his",
+      "start": 12.14,
+      "end": 12.3,
+      "startFrame": 364,
+      "endFrame": 369,
+      "probability": 0.996
+    },
+    {
+      "word": "phone",
+      "start": 12.3,
+      "end": 12.52,
+      "startFrame": 369,
+      "endFrame": 376,
+      "probability": 0.998
+    },
+    {
+      "word": "like",
+      "start": 12.52,
+      "end": 12.72,
+      "startFrame": 376,
+      "endFrame": 382,
+      "probability": 0.947
+    },
+    {
+      "word": "he's",
+      "start": 12.72,
+      "end": 12.88,
+      "startFrame": 382,
+      "endFrame": 386,
+      "probability": 0.937
+    },
+    {
+      "word": "on",
+      "start": 12.88,
+      "end": 12.96,
+      "startFrame": 386,
+      "endFrame": 389,
+      "probability": 0.995
+    },
+    {
+      "word": "vacation.",
+      "start": 12.96,
+      "end": 13.38,
+      "startFrame": 389,
+      "endFrame": 401,
+      "probability": 0.994
+    },
+    {
+      "word": "Your",
+      "start": 13.72,
+      "end": 13.82,
+      "startFrame": 412,
+      "endFrame": 415,
+      "probability": 0.961
+    },
+    {
+      "word": "new",
+      "start": 13.82,
+      "end": 14.02,
+      "startFrame": 415,
+      "endFrame": 421,
+      "probability": 0.989
+    },
+    {
+      "word": "job,",
+      "start": 14.02,
+      "end": 14.4,
+      "startFrame": 421,
+      "endFrame": 432,
+      "probability": 0.996
+    },
+    {
+      "word": "your",
+      "start": 14.48,
+      "end": 14.66,
+      "startFrame": 434,
+      "endFrame": 440,
+      "probability": 0.992
+    },
+    {
+      "word": "boss",
+      "start": 14.66,
+      "end": 14.84,
+      "startFrame": 440,
+      "endFrame": 445,
+      "probability": 0.997
+    },
+    {
+      "word": "says,",
+      "start": 14.84,
+      "end": 15.26,
+      "startFrame": 445,
+      "endFrame": 458,
+      "probability": 0.976
+    },
+    {
+      "word": "is",
+      "start": 15.52,
+      "end": 15.52,
+      "startFrame": 466,
+      "endFrame": 466,
+      "probability": 0.256
+    },
+    {
+      "word": "nothing.",
+      "start": 15.52,
+      "end": 15.92,
+      "startFrame": 466,
+      "endFrame": 478,
+      "probability": 0.873
+    },
+    {
+      "word": "Just",
+      "start": 16.16,
+      "end": 16.28,
+      "startFrame": 485,
+      "endFrame": 488,
+      "probability": 0.97
+    },
+    {
+      "word": "sit",
+      "start": 16.28,
+      "end": 16.48,
+      "startFrame": 488,
+      "endFrame": 494,
+      "probability": 0.999
+    },
+    {
+      "word": "here",
+      "start": 16.48,
+      "end": 16.7,
+      "startFrame": 494,
+      "endFrame": 501,
+      "probability": 0.994
+    },
+    {
+      "word": "until",
+      "start": 16.7,
+      "end": 16.9,
+      "startFrame": 501,
+      "endFrame": 507,
+      "probability": 0.994
+    },
+    {
+      "word": "6.",
+      "start": 16.9,
+      "end": 17.32,
+      "startFrame": 507,
+      "endFrame": 520,
+      "probability": 0.667
+    },
+    {
+      "word": "And",
+      "start": 17.46,
+      "end": 17.56,
+      "startFrame": 524,
+      "endFrame": 527,
+      "probability": 0.934
+    },
+    {
+      "word": "you're",
+      "start": 17.56,
+      "end": 17.98,
+      "startFrame": 527,
+      "endFrame": 539,
+      "probability": 0.965
+    },
+    {
+      "word": "thinking,",
+      "start": 17.98,
+      "end": 18.0,
+      "startFrame": 539,
+      "endFrame": 540,
+      "probability": 0.996
+    },
+    {
+      "word": "wait,",
+      "start": 18.32,
+      "end": 18.48,
+      "startFrame": 550,
+      "endFrame": 554,
+      "probability": 0.621
+    },
+    {
+      "word": "I'm",
+      "start": 18.6,
+      "end": 18.82,
+      "startFrame": 558,
+      "endFrame": 565,
+      "probability": 0.973
+    },
+    {
+      "word": "getting",
+      "start": 18.82,
+      "end": 19.12,
+      "startFrame": 565,
+      "endFrame": 574,
+      "probability": 0.984
+    },
+    {
+      "word": "paid",
+      "start": 19.12,
+      "end": 19.34,
+      "startFrame": 574,
+      "endFrame": 580,
+      "probability": 0.995
+    },
+    {
+      "word": "for",
+      "start": 19.34,
+      "end": 19.54,
+      "startFrame": 580,
+      "endFrame": 586,
+      "probability": 0.997
+    },
+    {
+      "word": "this?",
+      "start": 19.54,
+      "end": 19.82,
+      "startFrame": 586,
+      "endFrame": 595,
+      "probability": 0.996
+    },
+    {
+      "word": "At",
+      "start": 19.98,
+      "end": 20.2,
+      "startFrame": 599,
+      "endFrame": 606,
+      "probability": 0.98
+    },
+    {
+      "word": "first,",
+      "start": 20.2,
+      "end": 20.54,
+      "startFrame": 606,
+      "endFrame": 616,
+      "probability": 0.994
+    },
+    {
+      "word": "it's",
+      "start": 20.78,
+      "end": 21.08,
+      "startFrame": 623,
+      "endFrame": 632,
+      "probability": 0.958
+    },
+    {
+      "word": "paradise.",
+      "start": 21.08,
+      "end": 21.32,
+      "startFrame": 632,
+      "endFrame": 640,
+      "probability": 0.892
+    },
+    {
+      "word": "Then,",
+      "start": 21.76,
+      "end": 22.06,
+      "startFrame": 653,
+      "endFrame": 662,
+      "probability": 0.98
+    },
+    {
+      "word": "your",
+      "start": 22.14,
+      "end": 22.38,
+      "startFrame": 664,
+      "endFrame": 671,
+      "probability": 0.994
+    },
+    {
+      "word": "co",
+      "start": 22.38,
+      "end": 22.56,
+      "startFrame": 671,
+      "endFrame": 677,
+      "probability": 0.376
+    },
+    {
+      "word": "-worker",
+      "start": 22.56,
+      "end": 22.8,
+      "startFrame": 677,
+      "endFrame": 684,
+      "probability": 0.877
+    },
+    {
+      "word": "starts",
+      "start": 22.8,
+      "end": 23.16,
+      "startFrame": 684,
+      "endFrame": 695,
+      "probability": 0.903
+    },
+    {
+      "word": "staring",
+      "start": 23.16,
+      "end": 23.5,
+      "startFrame": 695,
+      "endFrame": 705,
+      "probability": 0.966
+    },
+    {
+      "word": "when",
+      "start": 23.5,
+      "end": 23.74,
+      "startFrame": 705,
+      "endFrame": 712,
+      "probability": 0.996
+    },
+    {
+      "word": "you",
+      "start": 23.74,
+      "end": 23.86,
+      "startFrame": 712,
+      "endFrame": 716,
+      "probability": 0.975
+    },
+    {
+      "word": "walk",
+      "start": 23.86,
+      "end": 24.02,
+      "startFrame": 716,
+      "endFrame": 721,
+      "probability": 0.993
+    },
+    {
+      "word": "past.",
+      "start": 24.02,
+      "end": 24.42,
+      "startFrame": 721,
+      "endFrame": 733,
+      "probability": 0.997
+    },
+    {
+      "word": "The",
+      "start": 24.56,
+      "end": 24.8,
+      "startFrame": 737,
+      "endFrame": 744,
+      "probability": 0.99
+    },
+    {
+      "word": "email",
+      "start": 24.8,
+      "end": 25.02,
+      "startFrame": 744,
+      "endFrame": 751,
+      "probability": 0.655
+    },
+    {
+      "word": "stop,",
+      "start": 25.02,
+      "end": 25.38,
+      "startFrame": 751,
+      "endFrame": 761,
+      "probability": 0.872
+    },
+    {
+      "word": "and",
+      "start": 25.56,
+      "end": 25.68,
+      "startFrame": 767,
+      "endFrame": 770,
+      "probability": 0.978
+    },
+    {
+      "word": "your",
+      "start": 25.68,
+      "end": 25.78,
+      "startFrame": 770,
+      "endFrame": 773,
+      "probability": 0.985
+    },
+    {
+      "word": "old",
+      "start": 25.78,
+      "end": 25.98,
+      "startFrame": 773,
+      "endFrame": 779,
+      "probability": 0.979
+    },
+    {
+      "word": "desk",
+      "start": 25.98,
+      "end": 26.26,
+      "startFrame": 779,
+      "endFrame": 788,
+      "probability": 0.998
+    },
+    {
+      "word": "already",
+      "start": 26.26,
+      "end": 26.58,
+      "startFrame": 788,
+      "endFrame": 797,
+      "probability": 0.982
+    },
+    {
+      "word": "has",
+      "start": 26.58,
+      "end": 26.86,
+      "startFrame": 797,
+      "endFrame": 806,
+      "probability": 0.99
+    },
+    {
+      "word": "someone",
+      "start": 26.86,
+      "end": 27.04,
+      "startFrame": 806,
+      "endFrame": 811,
+      "probability": 0.995
+    },
+    {
+      "word": "else's",
+      "start": 27.04,
+      "end": 27.42,
+      "startFrame": 811,
+      "endFrame": 823,
+      "probability": 0.996
+    },
+    {
+      "word": "family",
+      "start": 27.42,
+      "end": 27.74,
+      "startFrame": 823,
+      "endFrame": 832,
+      "probability": 0.995
+    },
+    {
+      "word": "photos",
+      "start": 27.74,
+      "end": 28.06,
+      "startFrame": 832,
+      "endFrame": 842,
+      "probability": 0.987
+    },
+    {
+      "word": "on",
+      "start": 28.06,
+      "end": 28.28,
+      "startFrame": 842,
+      "endFrame": 848,
+      "probability": 0.994
+    },
+    {
+      "word": "it.",
+      "start": 28.28,
+      "end": 28.48,
+      "startFrame": 848,
+      "endFrame": 854,
+      "probability": 0.998
+    },
+    {
+      "word": "Every",
+      "start": 28.48,
+      "end": 28.82,
+      "startFrame": 854,
+      "endFrame": 865,
+      "probability": 0.832
+    },
+    {
+      "word": "Friday,",
+      "start": 28.82,
+      "end": 29.24,
+      "startFrame": 865,
+      "endFrame": 877,
+      "probability": 0.988
+    },
+    {
+      "word": "your",
+      "start": 29.42,
+      "end": 29.56,
+      "startFrame": 883,
+      "endFrame": 887,
+      "probability": 0.981
+    },
+    {
+      "word": "boss",
+      "start": 29.56,
+      "end": 29.82,
+      "startFrame": 887,
+      "endFrame": 895,
+      "probability": 0.932
+    },
+    {
+      "word": "pops",
+      "start": 29.82,
+      "end": 30.06,
+      "startFrame": 895,
+      "endFrame": 902,
+      "probability": 0.976
+    },
+    {
+      "word": "his",
+      "start": 30.06,
+      "end": 30.28,
+      "startFrame": 902,
+      "endFrame": 908,
+      "probability": 0.997
+    },
+    {
+      "word": "head",
+      "start": 30.28,
+      "end": 30.42,
+      "startFrame": 908,
+      "endFrame": 913,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 30.42,
+      "end": 30.54,
+      "startFrame": 913,
+      "endFrame": 916,
+      "probability": 0.993
+    },
+    {
+      "word": "with",
+      "start": 30.54,
+      "end": 30.7,
+      "startFrame": 916,
+      "endFrame": 921,
+      "probability": 0.978
+    },
+    {
+      "word": "a",
+      "start": 30.7,
+      "end": 30.88,
+      "startFrame": 921,
+      "endFrame": 926,
+      "probability": 0.995
+    },
+    {
+      "word": "big",
+      "start": 30.88,
+      "end": 31.1,
+      "startFrame": 926,
+      "endFrame": 933,
+      "probability": 0.988
+    },
+    {
+      "word": "smile",
+      "start": 31.1,
+      "end": 31.44,
+      "startFrame": 933,
+      "endFrame": 943,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 31.44,
+      "end": 31.62,
+      "startFrame": 943,
+      "endFrame": 949,
+      "probability": 0.992
+    },
+    {
+      "word": "ask",
+      "start": 31.62,
+      "end": 31.8,
+      "startFrame": 949,
+      "endFrame": 954,
+      "probability": 0.997
+    },
+    {
+      "word": "how",
+      "start": 31.8,
+      "end": 31.98,
+      "startFrame": 954,
+      "endFrame": 959,
+      "probability": 0.973
+    },
+    {
+      "word": "you're",
+      "start": 31.98,
+      "end": 32.14,
+      "startFrame": 959,
+      "endFrame": 964,
+      "probability": 0.961
+    },
+    {
+      "word": "enjoying",
+      "start": 32.14,
+      "end": 32.42,
+      "startFrame": 964,
+      "endFrame": 973,
+      "probability": 0.994
+    },
+    {
+      "word": "your",
+      "start": 32.42,
+      "end": 32.62,
+      "startFrame": 973,
+      "endFrame": 979,
+      "probability": 0.995
+    },
+    {
+      "word": "new",
+      "start": 32.62,
+      "end": 32.9,
+      "startFrame": 979,
+      "endFrame": 987,
+      "probability": 0.987
+    },
+    {
+      "word": "role.",
+      "start": 32.9,
+      "end": 33.08,
+      "startFrame": 987,
+      "endFrame": 992,
+      "probability": 0.944
+    },
+    {
+      "word": "Still,",
+      "start": 33.38,
+      "end": 33.58,
+      "startFrame": 1001,
+      "endFrame": 1007,
+      "probability": 0.982
+    },
+    {
+      "word": "the",
+      "start": 33.76,
+      "end": 33.92,
+      "startFrame": 1013,
+      "endFrame": 1018,
+      "probability": 0.971
+    },
+    {
+      "word": "guy",
+      "start": 33.92,
+      "end": 34.0,
+      "startFrame": 1018,
+      "endFrame": 1020,
+      "probability": 0.997
+    },
+    {
+      "word": "in",
+      "start": 34.0,
+      "end": 34.16,
+      "startFrame": 1020,
+      "endFrame": 1025,
+      "probability": 0.916
+    },
+    {
+      "word": "the",
+      "start": 34.16,
+      "end": 34.26,
+      "startFrame": 1025,
+      "endFrame": 1028,
+      "probability": 0.988
+    },
+    {
+      "word": "corner",
+      "start": 34.26,
+      "end": 34.48,
+      "startFrame": 1028,
+      "endFrame": 1034,
+      "probability": 0.982
+    },
+    {
+      "word": "has",
+      "start": 34.48,
+      "end": 34.72,
+      "startFrame": 1034,
+      "endFrame": 1042,
+      "probability": 0.987
+    },
+    {
+      "word": "been",
+      "start": 34.72,
+      "end": 34.8,
+      "startFrame": 1042,
+      "endFrame": 1044,
+      "probability": 0.998
+    },
+    {
+      "word": "doing",
+      "start": 34.8,
+      "end": 35.02,
+      "startFrame": 1044,
+      "endFrame": 1051,
+      "probability": 0.997
+    },
+    {
+      "word": "this",
+      "start": 35.02,
+      "end": 35.2,
+      "startFrame": 1051,
+      "endFrame": 1056,
+      "probability": 0.997
+    },
+    {
+      "word": "for",
+      "start": 35.2,
+      "end": 35.42,
+      "startFrame": 1056,
+      "endFrame": 1063,
+      "probability": 0.999
+    },
+    {
+      "word": "three",
+      "start": 35.42,
+      "end": 35.7,
+      "startFrame": 1063,
+      "endFrame": 1071,
+      "probability": 0.792
+    },
+    {
+      "word": "years",
+      "start": 35.7,
+      "end": 36.2,
+      "startFrame": 1071,
+      "endFrame": 1086,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 36.2,
+      "end": 36.36,
+      "startFrame": 1086,
+      "endFrame": 1091,
+      "probability": 0.639
+    },
+    {
+      "word": "looks",
+      "start": 36.36,
+      "end": 36.58,
+      "startFrame": 1091,
+      "endFrame": 1097,
+      "probability": 0.992
+    },
+    {
+      "word": "happier",
+      "start": 36.58,
+      "end": 36.9,
+      "startFrame": 1097,
+      "endFrame": 1107,
+      "probability": 0.986
+    },
+    {
+      "word": "than",
+      "start": 36.9,
+      "end": 37.24,
+      "startFrame": 1107,
+      "endFrame": 1117,
+      "probability": 0.998
+    },
+    {
+      "word": "anyone",
+      "start": 37.24,
+      "end": 37.52,
+      "startFrame": 1117,
+      "endFrame": 1126,
+      "probability": 0.98
+    },
+    {
+      "word": "in",
+      "start": 37.52,
+      "end": 37.7,
+      "startFrame": 1126,
+      "endFrame": 1131,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 37.7,
+      "end": 37.78,
+      "startFrame": 1131,
+      "endFrame": 1133,
+      "probability": 0.996
+    },
+    {
+      "word": "building.",
+      "start": 37.78,
+      "end": 38.1,
+      "startFrame": 1133,
+      "endFrame": 1143,
+      "probability": 0.997
+    },
+    {
+      "word": "So,",
+      "start": 38.34,
+      "end": 38.6,
+      "startFrame": 1150,
+      "endFrame": 1158,
+      "probability": 0.988
+    },
+    {
+      "word": "if",
+      "start": 38.66,
+      "end": 38.74,
+      "startFrame": 1160,
+      "endFrame": 1162,
+      "probability": 0.997
+    },
+    {
+      "word": "they",
+      "start": 38.74,
+      "end": 38.94,
+      "startFrame": 1162,
+      "endFrame": 1168,
+      "probability": 0.991
+    },
+    {
+      "word": "want",
+      "start": 38.94,
+      "end": 39.1,
+      "startFrame": 1168,
+      "endFrame": 1173,
+      "probability": 0.818
+    },
+    {
+      "word": "to",
+      "start": 39.1,
+      "end": 39.18,
+      "startFrame": 1173,
+      "endFrame": 1175,
+      "probability": 0.997
+    },
+    {
+      "word": "pay",
+      "start": 39.18,
+      "end": 39.28,
+      "startFrame": 1175,
+      "endFrame": 1178,
+      "probability": 0.985
+    },
+    {
+      "word": "you",
+      "start": 39.28,
+      "end": 39.44,
+      "startFrame": 1178,
+      "endFrame": 1183,
+      "probability": 0.996
+    },
+    {
+      "word": "to",
+      "start": 39.44,
+      "end": 39.54,
+      "startFrame": 1183,
+      "endFrame": 1186,
+      "probability": 0.992
+    },
+    {
+      "word": "do",
+      "start": 39.54,
+      "end": 39.68,
+      "startFrame": 1186,
+      "endFrame": 1190,
+      "probability": 0.995
+    },
+    {
+      "word": "nothing,",
+      "start": 39.68,
+      "end": 39.98,
+      "startFrame": 1190,
+      "endFrame": 1199,
+      "probability": 0.993
+    },
+    {
+      "word": "fine,",
+      "start": 40.3,
+      "end": 40.52,
+      "startFrame": 1209,
+      "endFrame": 1216,
+      "probability": 0.831
+    },
+    {
+      "word": "you",
+      "start": 40.64,
+      "end": 40.8,
+      "startFrame": 1219,
+      "endFrame": 1224,
+      "probability": 0.989
+    },
+    {
+      "word": "kick",
+      "start": 40.8,
+      "end": 40.96,
+      "startFrame": 1224,
+      "endFrame": 1229,
+      "probability": 0.985
+    },
+    {
+      "word": "your",
+      "start": 40.96,
+      "end": 41.16,
+      "startFrame": 1229,
+      "endFrame": 1235,
+      "probability": 0.994
+    },
+    {
+      "word": "feet",
+      "start": 41.16,
+      "end": 41.36,
+      "startFrame": 1235,
+      "endFrame": 1241,
+      "probability": 0.936
+    },
+    {
+      "word": "up",
+      "start": 41.36,
+      "end": 41.58,
+      "startFrame": 1241,
+      "endFrame": 1247,
+      "probability": 0.99
+    },
+    {
+      "word": "right",
+      "start": 41.58,
+      "end": 41.8,
+      "startFrame": 1247,
+      "endFrame": 1254,
+      "probability": 0.973
+    },
+    {
+      "word": "next",
+      "start": 41.8,
+      "end": 42.02,
+      "startFrame": 1254,
+      "endFrame": 1261,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 42.02,
+      "end": 42.16,
+      "startFrame": 1261,
+      "endFrame": 1265,
+      "probability": 0.999
+    },
+    {
+      "word": "him.",
+      "start": 42.16,
+      "end": 42.38,
+      "startFrame": 1265,
+      "endFrame": 1271,
+      "probability": 0.926
+    },
+    {
+      "word": "Then,",
+      "start": 42.44,
+      "end": 42.72,
+      "startFrame": 1273,
+      "endFrame": 1282,
+      "probability": 0.983
+    },
+    {
+      "word": "one",
+      "start": 42.96,
+      "end": 43.08,
+      "startFrame": 1289,
+      "endFrame": 1292,
+      "probability": 0.961
+    },
+    {
+      "word": "Monday,",
+      "start": 43.08,
+      "end": 43.42,
+      "startFrame": 1292,
+      "endFrame": 1303,
+      "probability": 0.93
+    },
+    {
+      "word": "you",
+      "start": 43.68,
+      "end": 43.82,
+      "startFrame": 1310,
+      "endFrame": 1315,
+      "probability": 0.99
+    },
+    {
+      "word": "walk",
+      "start": 43.82,
+      "end": 44.02,
+      "startFrame": 1315,
+      "endFrame": 1321,
+      "probability": 0.996
+    },
+    {
+      "word": "in",
+      "start": 44.02,
+      "end": 44.36,
+      "startFrame": 1321,
+      "endFrame": 1331,
+      "probability": 0.979
+    },
+    {
+      "word": "and",
+      "start": 44.36,
+      "end": 44.52,
+      "startFrame": 1331,
+      "endFrame": 1336,
+      "probability": 0.635
+    },
+    {
+      "word": "he's",
+      "start": 44.52,
+      "end": 44.78,
+      "startFrame": 1336,
+      "endFrame": 1343,
+      "probability": 0.995
+    },
+    {
+      "word": "gone.",
+      "start": 44.78,
+      "end": 45.02,
+      "startFrame": 1343,
+      "endFrame": 1351,
+      "probability": 0.998
+    },
+    {
+      "word": "His",
+      "start": 45.18,
+      "end": 45.42,
+      "startFrame": 1355,
+      "endFrame": 1363,
+      "probability": 0.986
+    },
+    {
+      "word": "chair",
+      "start": 45.42,
+      "end": 45.62,
+      "startFrame": 1363,
+      "endFrame": 1369,
+      "probability": 0.976
+    },
+    {
+      "word": "is",
+      "start": 45.62,
+      "end": 45.8,
+      "startFrame": 1369,
+      "endFrame": 1374,
+      "probability": 0.908
+    },
+    {
+      "word": "pushed",
+      "start": 45.8,
+      "end": 46.02,
+      "startFrame": 1374,
+      "endFrame": 1381,
+      "probability": 0.99
+    },
+    {
+      "word": "in,",
+      "start": 46.02,
+      "end": 46.38,
+      "startFrame": 1381,
+      "endFrame": 1391,
+      "probability": 0.999
+    },
+    {
+      "word": "his",
+      "start": 46.5,
+      "end": 46.66,
+      "startFrame": 1395,
+      "endFrame": 1400,
+      "probability": 0.992
+    },
+    {
+      "word": "desk",
+      "start": 46.66,
+      "end": 46.9,
+      "startFrame": 1400,
+      "endFrame": 1407,
+      "probability": 0.995
+    },
+    {
+      "word": "is",
+      "start": 46.9,
+      "end": 47.14,
+      "startFrame": 1407,
+      "endFrame": 1414,
+      "probability": 0.994
+    },
+    {
+      "word": "cleared,",
+      "start": 47.14,
+      "end": 47.36,
+      "startFrame": 1414,
+      "endFrame": 1421,
+      "probability": 0.988
+    },
+    {
+      "word": "and",
+      "start": 47.6,
+      "end": 47.8,
+      "startFrame": 1428,
+      "endFrame": 1434,
+      "probability": 0.997
+    },
+    {
+      "word": "nobody",
+      "start": 47.8,
+      "end": 48.1,
+      "startFrame": 1434,
+      "endFrame": 1443,
+      "probability": 0.994
+    },
+    {
+      "word": "will",
+      "start": 48.1,
+      "end": 48.34,
+      "startFrame": 1443,
+      "endFrame": 1450,
+      "probability": 0.998
+    },
+    {
+      "word": "tell",
+      "start": 48.34,
+      "end": 48.54,
+      "startFrame": 1450,
+      "endFrame": 1456,
+      "probability": 0.999
+    },
+    {
+      "word": "you",
+      "start": 48.54,
+      "end": 48.64,
+      "startFrame": 1456,
+      "endFrame": 1459,
+      "probability": 0.993
+    },
+    {
+      "word": "where",
+      "start": 48.64,
+      "end": 48.74,
+      "startFrame": 1459,
+      "endFrame": 1462,
+      "probability": 0.997
+    },
+    {
+      "word": "he",
+      "start": 48.74,
+      "end": 48.88,
+      "startFrame": 1462,
+      "endFrame": 1466,
+      "probability": 0.996
+    },
+    {
+      "word": "went.",
+      "start": 48.88,
+      "end": 49.1,
+      "startFrame": 1466,
+      "endFrame": 1473,
+      "probability": 0.999
+    },
+    {
+      "word": "You",
+      "start": 49.26,
+      "end": 49.4,
+      "startFrame": 1478,
+      "endFrame": 1482,
+      "probability": 0.989
+    },
+    {
+      "word": "see,",
+      "start": 49.4,
+      "end": 49.78,
+      "startFrame": 1482,
+      "endFrame": 1493,
+      "probability": 0.998
+    },
+    {
+      "word": "Japanese",
+      "start": 49.86,
+      "end": 50.16,
+      "startFrame": 1496,
+      "endFrame": 1505,
+      "probability": 0.951
+    },
+    {
+      "word": "law",
+      "start": 50.16,
+      "end": 50.54,
+      "startFrame": 1505,
+      "endFrame": 1516,
+      "probability": 0.909
+    },
+    {
+      "word": "makes",
+      "start": 50.54,
+      "end": 50.74,
+      "startFrame": 1516,
+      "endFrame": 1522,
+      "probability": 0.996
+    },
+    {
+      "word": "it",
+      "start": 50.74,
+      "end": 51.02,
+      "startFrame": 1522,
+      "endFrame": 1531,
+      "probability": 1.0
+    },
+    {
+      "word": "almost",
+      "start": 51.02,
+      "end": 51.28,
+      "startFrame": 1531,
+      "endFrame": 1538,
+      "probability": 0.998
+    },
+    {
+      "word": "impossible",
+      "start": 51.28,
+      "end": 51.9,
+      "startFrame": 1538,
+      "endFrame": 1557,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 51.9,
+      "end": 52.14,
+      "startFrame": 1557,
+      "endFrame": 1564,
+      "probability": 1.0
+    },
+    {
+      "word": "fire",
+      "start": 52.14,
+      "end": 52.4,
+      "startFrame": 1564,
+      "endFrame": 1572,
+      "probability": 0.99
+    },
+    {
+      "word": "someone,",
+      "start": 52.4,
+      "end": 52.76,
+      "startFrame": 1572,
+      "endFrame": 1583,
+      "probability": 0.994
+    },
+    {
+      "word": "but",
+      "start": 52.88,
+      "end": 52.98,
+      "startFrame": 1586,
+      "endFrame": 1589,
+      "probability": 0.996
+    },
+    {
+      "word": "there's",
+      "start": 52.98,
+      "end": 53.22,
+      "startFrame": 1589,
+      "endFrame": 1597,
+      "probability": 0.993
+    },
+    {
+      "word": "no",
+      "start": 53.22,
+      "end": 53.46,
+      "startFrame": 1597,
+      "endFrame": 1604,
+      "probability": 0.999
+    },
+    {
+      "word": "law",
+      "start": 53.46,
+      "end": 53.74,
+      "startFrame": 1604,
+      "endFrame": 1612,
+      "probability": 0.9
+    },
+    {
+      "word": "against",
+      "start": 53.74,
+      "end": 53.98,
+      "startFrame": 1612,
+      "endFrame": 1619,
+      "probability": 0.998
+    },
+    {
+      "word": "making",
+      "start": 53.98,
+      "end": 54.26,
+      "startFrame": 1619,
+      "endFrame": 1628,
+      "probability": 0.997
+    },
+    {
+      "word": "them",
+      "start": 54.26,
+      "end": 54.54,
+      "startFrame": 1628,
+      "endFrame": 1636,
+      "probability": 0.94
+    },
+    {
+      "word": "miserable.",
+      "start": 54.54,
+      "end": 54.94,
+      "startFrame": 1636,
+      "endFrame": 1648,
+      "probability": 0.993
+    },
+    {
+      "word": "So,",
+      "start": 54.94,
+      "end": 55.4,
+      "startFrame": 1648,
+      "endFrame": 1662,
+      "probability": 0.618
+    },
+    {
+      "word": "they",
+      "start": 55.6,
+      "end": 55.7,
+      "startFrame": 1668,
+      "endFrame": 1671,
+      "probability": 0.962
+    },
+    {
+      "word": "take",
+      "start": 55.7,
+      "end": 55.98,
+      "startFrame": 1671,
+      "endFrame": 1679,
+      "probability": 0.992
+    },
+    {
+      "word": "away",
+      "start": 55.98,
+      "end": 56.14,
+      "startFrame": 1679,
+      "endFrame": 1684,
+      "probability": 0.99
+    },
+    {
+      "word": "your",
+      "start": 56.14,
+      "end": 56.34,
+      "startFrame": 1684,
+      "endFrame": 1690,
+      "probability": 0.997
+    },
+    {
+      "word": "work",
+      "start": 56.34,
+      "end": 56.62,
+      "startFrame": 1690,
+      "endFrame": 1699,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 56.62,
+      "end": 56.96,
+      "startFrame": 1699,
+      "endFrame": 1709,
+      "probability": 0.784
+    },
+    {
+      "word": "your",
+      "start": 56.96,
+      "end": 57.1,
+      "startFrame": 1709,
+      "endFrame": 1713,
+      "probability": 0.986
+    },
+    {
+      "word": "friends",
+      "start": 57.1,
+      "end": 57.5,
+      "startFrame": 1713,
+      "endFrame": 1725,
+      "probability": 0.994
+    },
+    {
+      "word": "and",
+      "start": 57.5,
+      "end": 57.84,
+      "startFrame": 1725,
+      "endFrame": 1735,
+      "probability": 0.661
+    },
+    {
+      "word": "just",
+      "start": 57.84,
+      "end": 58.1,
+      "startFrame": 1735,
+      "endFrame": 1743,
+      "probability": 0.976
+    },
+    {
+      "word": "wait",
+      "start": 58.1,
+      "end": 58.32,
+      "startFrame": 1743,
+      "endFrame": 1750,
+      "probability": 0.991
+    },
+    {
+      "word": "because",
+      "start": 58.32,
+      "end": 58.64,
+      "startFrame": 1750,
+      "endFrame": 1759,
+      "probability": 0.573
+    },
+    {
+      "word": "nobody",
+      "start": 58.64,
+      "end": 59.08,
+      "startFrame": 1759,
+      "endFrame": 1772,
+      "probability": 0.985
+    },
+    {
+      "word": "can",
+      "start": 59.08,
+      "end": 59.36,
+      "startFrame": 1772,
+      "endFrame": 1781,
+      "probability": 0.997
+    },
+    {
+      "word": "do",
+      "start": 59.36,
+      "end": 59.62,
+      "startFrame": 1781,
+      "endFrame": 1789,
+      "probability": 0.99
+    },
+    {
+      "word": "nothing",
+      "start": 59.62,
+      "end": 59.9,
+      "startFrame": 1789,
+      "endFrame": 1797,
+      "probability": 0.984
+    },
+    {
+      "word": "forever.",
+      "start": 59.9,
+      "end": 60.28,
+      "startFrame": 1797,
+      "endFrame": 1808,
+      "probability": 0.97
+    }
+  ],
+  "segments": [
+    {
+      "text": "It's impossible to get fired in Japan, but companies found something way worse.",
+      "start": 0.0,
+      "end": 4.4,
+      "startFrame": 0,
+      "endFrame": 132,
+      "words": [
+        {
+          "word": "It's",
+          "start": 0.0,
+          "end": 0.36,
+          "startFrame": 0,
+          "endFrame": 11,
+          "probability": 0.892
+        },
+        {
+          "word": "impossible",
+          "start": 0.36,
+          "end": 0.92,
+          "startFrame": 11,
+          "endFrame": 28,
+          "probability": 0.994
+        },
+        {
+          "word": "to",
+          "start": 0.92,
+          "end": 1.12,
+          "startFrame": 28,
+          "endFrame": 34,
+          "probability": 0.998
+        },
+        {
+          "word": "get",
+          "start": 1.12,
+          "end": 1.36,
+          "startFrame": 34,
+          "endFrame": 41,
+          "probability": 0.998
+        },
+        {
+          "word": "fired",
+          "start": 1.36,
+          "end": 1.58,
+          "startFrame": 41,
+          "endFrame": 47,
+          "probability": 0.976
+        },
+        {
+          "word": "in",
+          "start": 1.58,
+          "end": 1.78,
+          "startFrame": 47,
+          "endFrame": 53,
+          "probability": 0.659
+        },
+        {
+          "word": "Japan,",
+          "start": 1.78,
+          "end": 2.2,
+          "startFrame": 53,
+          "endFrame": 66,
+          "probability": 0.994
+        },
+        {
+          "word": "but",
+          "start": 2.3,
+          "end": 2.48,
+          "startFrame": 69,
+          "endFrame": 74,
+          "probability": 0.993
+        },
+        {
+          "word": "companies",
+          "start": 2.48,
+          "end": 2.8,
+          "startFrame": 74,
+          "endFrame": 84,
+          "probability": 0.967
+        },
+        {
+          "word": "found",
+          "start": 2.8,
+          "end": 3.14,
+          "startFrame": 84,
+          "endFrame": 94,
+          "probability": 0.981
+        },
+        {
+          "word": "something",
+          "start": 3.14,
+          "end": 3.54,
+          "startFrame": 94,
+          "endFrame": 106,
+          "probability": 0.995
+        },
+        {
+          "word": "way",
+          "start": 3.54,
+          "end": 3.94,
+          "startFrame": 106,
+          "endFrame": 118,
+          "probability": 0.787
+        },
+        {
+          "word": "worse.",
+          "start": 3.94,
+          "end": 4.4,
+          "startFrame": 118,
+          "endFrame": 132,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "text": "Imagine your boss walks you past your desk to a tiny room with no computer and no work.",
+      "start": 4.7,
+      "end": 9.24,
+      "startFrame": 141,
+      "endFrame": 277,
+      "words": [
+        {
+          "word": "Imagine",
+          "start": 4.7,
+          "end": 4.78,
+          "startFrame": 141,
+          "endFrame": 143,
+          "probability": 0.978
+        },
+        {
+          "word": "your",
+          "start": 4.78,
+          "end": 5.16,
+          "startFrame": 143,
+          "endFrame": 155,
+          "probability": 0.98
+        },
+        {
+          "word": "boss",
+          "start": 5.16,
+          "end": 5.38,
+          "startFrame": 155,
+          "endFrame": 161,
+          "probability": 0.982
+        },
+        {
+          "word": "walks",
+          "start": 5.38,
+          "end": 5.64,
+          "startFrame": 161,
+          "endFrame": 169,
+          "probability": 0.974
+        },
+        {
+          "word": "you",
+          "start": 5.64,
+          "end": 5.86,
+          "startFrame": 169,
+          "endFrame": 176,
+          "probability": 0.975
+        },
+        {
+          "word": "past",
+          "start": 5.86,
+          "end": 6.04,
+          "startFrame": 176,
+          "endFrame": 181,
+          "probability": 0.91
+        },
+        {
+          "word": "your",
+          "start": 6.04,
+          "end": 6.24,
+          "startFrame": 181,
+          "endFrame": 187,
+          "probability": 0.995
+        },
+        {
+          "word": "desk",
+          "start": 6.24,
+          "end": 6.52,
+          "startFrame": 187,
+          "endFrame": 196,
+          "probability": 0.981
+        },
+        {
+          "word": "to",
+          "start": 6.52,
+          "end": 6.72,
+          "startFrame": 196,
+          "endFrame": 202,
+          "probability": 0.983
+        },
+        {
+          "word": "a",
+          "start": 6.72,
+          "end": 6.88,
+          "startFrame": 202,
+          "endFrame": 206,
+          "probability": 0.999
+        },
+        {
+          "word": "tiny",
+          "start": 6.88,
+          "end": 7.16,
+          "startFrame": 206,
+          "endFrame": 215,
+          "probability": 0.995
+        },
+        {
+          "word": "room",
+          "start": 7.16,
+          "end": 7.48,
+          "startFrame": 215,
+          "endFrame": 224,
+          "probability": 0.998
+        },
+        {
+          "word": "with",
+          "start": 7.48,
+          "end": 7.76,
+          "startFrame": 224,
+          "endFrame": 233,
+          "probability": 0.996
+        },
+        {
+          "word": "no",
+          "start": 7.76,
+          "end": 7.98,
+          "startFrame": 233,
+          "endFrame": 239,
+          "probability": 0.996
+        },
+        {
+          "word": "computer",
+          "start": 7.98,
+          "end": 8.32,
+          "startFrame": 239,
+          "endFrame": 250,
+          "probability": 0.994
+        },
+        {
+          "word": "and",
+          "start": 8.32,
+          "end": 8.72,
+          "startFrame": 250,
+          "endFrame": 262,
+          "probability": 0.978
+        },
+        {
+          "word": "no",
+          "start": 8.72,
+          "end": 8.98,
+          "startFrame": 262,
+          "endFrame": 269,
+          "probability": 0.993
+        },
+        {
+          "word": "work.",
+          "start": 8.98,
+          "end": 9.24,
+          "startFrame": 269,
+          "endFrame": 277,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "text": "Just a ticking clock and a guy with his feet up, scrolling on his phone like he's on vacation.",
+      "start": 9.44,
+      "end": 13.38,
+      "startFrame": 283,
+      "endFrame": 401,
+      "words": [
+        {
+          "word": "Just",
+          "start": 9.44,
+          "end": 9.52,
+          "startFrame": 283,
+          "endFrame": 286,
+          "probability": 0.963
+        },
+        {
+          "word": "a",
+          "start": 9.52,
+          "end": 9.78,
+          "startFrame": 286,
+          "endFrame": 293,
+          "probability": 0.955
+        },
+        {
+          "word": "ticking",
+          "start": 9.78,
+          "end": 9.98,
+          "startFrame": 293,
+          "endFrame": 299,
+          "probability": 0.974
+        },
+        {
+          "word": "clock",
+          "start": 9.98,
+          "end": 10.34,
+          "startFrame": 299,
+          "endFrame": 310,
+          "probability": 0.997
+        },
+        {
+          "word": "and",
+          "start": 10.34,
+          "end": 10.56,
+          "startFrame": 310,
+          "endFrame": 317,
+          "probability": 0.414
+        },
+        {
+          "word": "a",
+          "start": 10.56,
+          "end": 10.68,
+          "startFrame": 317,
+          "endFrame": 320,
+          "probability": 0.998
+        },
+        {
+          "word": "guy",
+          "start": 10.68,
+          "end": 10.82,
+          "startFrame": 320,
+          "endFrame": 325,
+          "probability": 0.993
+        },
+        {
+          "word": "with",
+          "start": 10.82,
+          "end": 11.0,
+          "startFrame": 325,
+          "endFrame": 330,
+          "probability": 0.998
+        },
+        {
+          "word": "his",
+          "start": 11.0,
+          "end": 11.16,
+          "startFrame": 330,
+          "endFrame": 335,
+          "probability": 0.927
+        },
+        {
+          "word": "feet",
+          "start": 11.16,
+          "end": 11.38,
+          "startFrame": 335,
+          "endFrame": 341,
+          "probability": 0.915
+        },
+        {
+          "word": "up,",
+          "start": 11.38,
+          "end": 11.66,
+          "startFrame": 341,
+          "endFrame": 350,
+          "probability": 0.993
+        },
+        {
+          "word": "scrolling",
+          "start": 11.78,
+          "end": 11.9,
+          "startFrame": 353,
+          "endFrame": 357,
+          "probability": 0.93
+        },
+        {
+          "word": "on",
+          "start": 11.9,
+          "end": 12.14,
+          "startFrame": 357,
+          "endFrame": 364,
+          "probability": 0.992
+        },
+        {
+          "word": "his",
+          "start": 12.14,
+          "end": 12.3,
+          "startFrame": 364,
+          "endFrame": 369,
+          "probability": 0.996
+        },
+        {
+          "word": "phone",
+          "start": 12.3,
+          "end": 12.52,
+          "startFrame": 369,
+          "endFrame": 376,
+          "probability": 0.998
+        },
+        {
+          "word": "like",
+          "start": 12.52,
+          "end": 12.72,
+          "startFrame": 376,
+          "endFrame": 382,
+          "probability": 0.947
+        },
+        {
+          "word": "he's",
+          "start": 12.72,
+          "end": 12.88,
+          "startFrame": 382,
+          "endFrame": 386,
+          "probability": 0.937
+        },
+        {
+          "word": "on",
+          "start": 12.88,
+          "end": 12.96,
+          "startFrame": 386,
+          "endFrame": 389,
+          "probability": 0.995
+        },
+        {
+          "word": "vacation.",
+          "start": 12.96,
+          "end": 13.38,
+          "startFrame": 389,
+          "endFrame": 401,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "text": "Your new job, your boss says, is nothing. Just sit here until 6.",
+      "start": 13.72,
+      "end": 17.32,
+      "startFrame": 412,
+      "endFrame": 520,
+      "words": [
+        {
+          "word": "Your",
+          "start": 13.72,
+          "end": 13.82,
+          "startFrame": 412,
+          "endFrame": 415,
+          "probability": 0.961
+        },
+        {
+          "word": "new",
+          "start": 13.82,
+          "end": 14.02,
+          "startFrame": 415,
+          "endFrame": 421,
+          "probability": 0.989
+        },
+        {
+          "word": "job,",
+          "start": 14.02,
+          "end": 14.4,
+          "startFrame": 421,
+          "endFrame": 432,
+          "probability": 0.996
+        },
+        {
+          "word": "your",
+          "start": 14.48,
+          "end": 14.66,
+          "startFrame": 434,
+          "endFrame": 440,
+          "probability": 0.992
+        },
+        {
+          "word": "boss",
+          "start": 14.66,
+          "end": 14.84,
+          "startFrame": 440,
+          "endFrame": 445,
+          "probability": 0.997
+        },
+        {
+          "word": "says,",
+          "start": 14.84,
+          "end": 15.26,
+          "startFrame": 445,
+          "endFrame": 458,
+          "probability": 0.976
+        },
+        {
+          "word": "is",
+          "start": 15.52,
+          "end": 15.52,
+          "startFrame": 466,
+          "endFrame": 466,
+          "probability": 0.256
+        },
+        {
+          "word": "nothing.",
+          "start": 15.52,
+          "end": 15.92,
+          "startFrame": 466,
+          "endFrame": 478,
+          "probability": 0.873
+        },
+        {
+          "word": "Just",
+          "start": 16.16,
+          "end": 16.28,
+          "startFrame": 485,
+          "endFrame": 488,
+          "probability": 0.97
+        },
+        {
+          "word": "sit",
+          "start": 16.28,
+          "end": 16.48,
+          "startFrame": 488,
+          "endFrame": 494,
+          "probability": 0.999
+        },
+        {
+          "word": "here",
+          "start": 16.48,
+          "end": 16.7,
+          "startFrame": 494,
+          "endFrame": 501,
+          "probability": 0.994
+        },
+        {
+          "word": "until",
+          "start": 16.7,
+          "end": 16.9,
+          "startFrame": 501,
+          "endFrame": 507,
+          "probability": 0.994
+        },
+        {
+          "word": "6.",
+          "start": 16.9,
+          "end": 17.32,
+          "startFrame": 507,
+          "endFrame": 520,
+          "probability": 0.667
+        }
+      ]
+    },
+    {
+      "text": "And you're thinking, wait, I'm getting paid for this?",
+      "start": 17.46,
+      "end": 19.82,
+      "startFrame": 524,
+      "endFrame": 595,
+      "words": [
+        {
+          "word": "And",
+          "start": 17.46,
+          "end": 17.56,
+          "startFrame": 524,
+          "endFrame": 527,
+          "probability": 0.934
+        },
+        {
+          "word": "you're",
+          "start": 17.56,
+          "end": 17.98,
+          "startFrame": 527,
+          "endFrame": 539,
+          "probability": 0.965
+        },
+        {
+          "word": "thinking,",
+          "start": 17.98,
+          "end": 18.0,
+          "startFrame": 539,
+          "endFrame": 540,
+          "probability": 0.996
+        },
+        {
+          "word": "wait,",
+          "start": 18.32,
+          "end": 18.48,
+          "startFrame": 550,
+          "endFrame": 554,
+          "probability": 0.621
+        },
+        {
+          "word": "I'm",
+          "start": 18.6,
+          "end": 18.82,
+          "startFrame": 558,
+          "endFrame": 565,
+          "probability": 0.973
+        },
+        {
+          "word": "getting",
+          "start": 18.82,
+          "end": 19.12,
+          "startFrame": 565,
+          "endFrame": 574,
+          "probability": 0.984
+        },
+        {
+          "word": "paid",
+          "start": 19.12,
+          "end": 19.34,
+          "startFrame": 574,
+          "endFrame": 580,
+          "probability": 0.995
+        },
+        {
+          "word": "for",
+          "start": 19.34,
+          "end": 19.54,
+          "startFrame": 580,
+          "endFrame": 586,
+          "probability": 0.997
+        },
+        {
+          "word": "this?",
+          "start": 19.54,
+          "end": 19.82,
+          "startFrame": 586,
+          "endFrame": 595,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "text": "At first, it's paradise. Then, your co-worker starts staring when you walk past.",
+      "start": 19.98,
+      "end": 24.42,
+      "startFrame": 599,
+      "endFrame": 733,
+      "words": [
+        {
+          "word": "At",
+          "start": 19.98,
+          "end": 20.2,
+          "startFrame": 599,
+          "endFrame": 606,
+          "probability": 0.98
+        },
+        {
+          "word": "first,",
+          "start": 20.2,
+          "end": 20.54,
+          "startFrame": 606,
+          "endFrame": 616,
+          "probability": 0.994
+        },
+        {
+          "word": "it's",
+          "start": 20.78,
+          "end": 21.08,
+          "startFrame": 623,
+          "endFrame": 632,
+          "probability": 0.958
+        },
+        {
+          "word": "paradise.",
+          "start": 21.08,
+          "end": 21.32,
+          "startFrame": 632,
+          "endFrame": 640,
+          "probability": 0.892
+        },
+        {
+          "word": "Then,",
+          "start": 21.76,
+          "end": 22.06,
+          "startFrame": 653,
+          "endFrame": 662,
+          "probability": 0.98
+        },
+        {
+          "word": "your",
+          "start": 22.14,
+          "end": 22.38,
+          "startFrame": 664,
+          "endFrame": 671,
+          "probability": 0.994
+        },
+        {
+          "word": "co",
+          "start": 22.38,
+          "end": 22.56,
+          "startFrame": 671,
+          "endFrame": 677,
+          "probability": 0.376
+        },
+        {
+          "word": "-worker",
+          "start": 22.56,
+          "end": 22.8,
+          "startFrame": 677,
+          "endFrame": 684,
+          "probability": 0.877
+        },
+        {
+          "word": "starts",
+          "start": 22.8,
+          "end": 23.16,
+          "startFrame": 684,
+          "endFrame": 695,
+          "probability": 0.903
+        },
+        {
+          "word": "staring",
+          "start": 23.16,
+          "end": 23.5,
+          "startFrame": 695,
+          "endFrame": 705,
+          "probability": 0.966
+        },
+        {
+          "word": "when",
+          "start": 23.5,
+          "end": 23.74,
+          "startFrame": 705,
+          "endFrame": 712,
+          "probability": 0.996
+        },
+        {
+          "word": "you",
+          "start": 23.74,
+          "end": 23.86,
+          "startFrame": 712,
+          "endFrame": 716,
+          "probability": 0.975
+        },
+        {
+          "word": "walk",
+          "start": 23.86,
+          "end": 24.02,
+          "startFrame": 716,
+          "endFrame": 721,
+          "probability": 0.993
+        },
+        {
+          "word": "past.",
+          "start": 24.02,
+          "end": 24.42,
+          "startFrame": 721,
+          "endFrame": 733,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "text": "The email stop, and your old desk already has someone else's family photos on it.",
+      "start": 24.56,
+      "end": 28.48,
+      "startFrame": 737,
+      "endFrame": 854,
+      "words": [
+        {
+          "word": "The",
+          "start": 24.56,
+          "end": 24.8,
+          "startFrame": 737,
+          "endFrame": 744,
+          "probability": 0.99
+        },
+        {
+          "word": "email",
+          "start": 24.8,
+          "end": 25.02,
+          "startFrame": 744,
+          "endFrame": 751,
+          "probability": 0.655
+        },
+        {
+          "word": "stop,",
+          "start": 25.02,
+          "end": 25.38,
+          "startFrame": 751,
+          "endFrame": 761,
+          "probability": 0.872
+        },
+        {
+          "word": "and",
+          "start": 25.56,
+          "end": 25.68,
+          "startFrame": 767,
+          "endFrame": 770,
+          "probability": 0.978
+        },
+        {
+          "word": "your",
+          "start": 25.68,
+          "end": 25.78,
+          "startFrame": 770,
+          "endFrame": 773,
+          "probability": 0.985
+        },
+        {
+          "word": "old",
+          "start": 25.78,
+          "end": 25.98,
+          "startFrame": 773,
+          "endFrame": 779,
+          "probability": 0.979
+        },
+        {
+          "word": "desk",
+          "start": 25.98,
+          "end": 26.26,
+          "startFrame": 779,
+          "endFrame": 788,
+          "probability": 0.998
+        },
+        {
+          "word": "already",
+          "start": 26.26,
+          "end": 26.58,
+          "startFrame": 788,
+          "endFrame": 797,
+          "probability": 0.982
+        },
+        {
+          "word": "has",
+          "start": 26.58,
+          "end": 26.86,
+          "startFrame": 797,
+          "endFrame": 806,
+          "probability": 0.99
+        },
+        {
+          "word": "someone",
+          "start": 26.86,
+          "end": 27.04,
+          "startFrame": 806,
+          "endFrame": 811,
+          "probability": 0.995
+        },
+        {
+          "word": "else's",
+          "start": 27.04,
+          "end": 27.42,
+          "startFrame": 811,
+          "endFrame": 823,
+          "probability": 0.996
+        },
+        {
+          "word": "family",
+          "start": 27.42,
+          "end": 27.74,
+          "startFrame": 823,
+          "endFrame": 832,
+          "probability": 0.995
+        },
+        {
+          "word": "photos",
+          "start": 27.74,
+          "end": 28.06,
+          "startFrame": 832,
+          "endFrame": 842,
+          "probability": 0.987
+        },
+        {
+          "word": "on",
+          "start": 28.06,
+          "end": 28.28,
+          "startFrame": 842,
+          "endFrame": 848,
+          "probability": 0.994
+        },
+        {
+          "word": "it.",
+          "start": 28.28,
+          "end": 28.48,
+          "startFrame": 848,
+          "endFrame": 854,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "text": "Every Friday, your boss pops his head in with a big smile to ask how you're enjoying your new role.",
+      "start": 28.48,
+      "end": 33.08,
+      "startFrame": 854,
+      "endFrame": 992,
+      "words": [
+        {
+          "word": "Every",
+          "start": 28.48,
+          "end": 28.82,
+          "startFrame": 854,
+          "endFrame": 865,
+          "probability": 0.832
+        },
+        {
+          "word": "Friday,",
+          "start": 28.82,
+          "end": 29.24,
+          "startFrame": 865,
+          "endFrame": 877,
+          "probability": 0.988
+        },
+        {
+          "word": "your",
+          "start": 29.42,
+          "end": 29.56,
+          "startFrame": 883,
+          "endFrame": 887,
+          "probability": 0.981
+        },
+        {
+          "word": "boss",
+          "start": 29.56,
+          "end": 29.82,
+          "startFrame": 887,
+          "endFrame": 895,
+          "probability": 0.932
+        },
+        {
+          "word": "pops",
+          "start": 29.82,
+          "end": 30.06,
+          "startFrame": 895,
+          "endFrame": 902,
+          "probability": 0.976
+        },
+        {
+          "word": "his",
+          "start": 30.06,
+          "end": 30.28,
+          "startFrame": 902,
+          "endFrame": 908,
+          "probability": 0.997
+        },
+        {
+          "word": "head",
+          "start": 30.28,
+          "end": 30.42,
+          "startFrame": 908,
+          "endFrame": 913,
+          "probability": 0.999
+        },
+        {
+          "word": "in",
+          "start": 30.42,
+          "end": 30.54,
+          "startFrame": 913,
+          "endFrame": 916,
+          "probability": 0.993
+        },
+        {
+          "word": "with",
+          "start": 30.54,
+          "end": 30.7,
+          "startFrame": 916,
+          "endFrame": 921,
+          "probability": 0.978
+        },
+        {
+          "word": "a",
+          "start": 30.7,
+          "end": 30.88,
+          "startFrame": 921,
+          "endFrame": 926,
+          "probability": 0.995
+        },
+        {
+          "word": "big",
+          "start": 30.88,
+          "end": 31.1,
+          "startFrame": 926,
+          "endFrame": 933,
+          "probability": 0.988
+        },
+        {
+          "word": "smile",
+          "start": 31.1,
+          "end": 31.44,
+          "startFrame": 933,
+          "endFrame": 943,
+          "probability": 0.998
+        },
+        {
+          "word": "to",
+          "start": 31.44,
+          "end": 31.62,
+          "startFrame": 943,
+          "endFrame": 949,
+          "probability": 0.992
+        },
+        {
+          "word": "ask",
+          "start": 31.62,
+          "end": 31.8,
+          "startFrame": 949,
+          "endFrame": 954,
+          "probability": 0.997
+        },
+        {
+          "word": "how",
+          "start": 31.8,
+          "end": 31.98,
+          "startFrame": 954,
+          "endFrame": 959,
+          "probability": 0.973
+        },
+        {
+          "word": "you're",
+          "start": 31.98,
+          "end": 32.14,
+          "startFrame": 959,
+          "endFrame": 964,
+          "probability": 0.961
+        },
+        {
+          "word": "enjoying",
+          "start": 32.14,
+          "end": 32.42,
+          "startFrame": 964,
+          "endFrame": 973,
+          "probability": 0.994
+        },
+        {
+          "word": "your",
+          "start": 32.42,
+          "end": 32.62,
+          "startFrame": 973,
+          "endFrame": 979,
+          "probability": 0.995
+        },
+        {
+          "word": "new",
+          "start": 32.62,
+          "end": 32.9,
+          "startFrame": 979,
+          "endFrame": 987,
+          "probability": 0.987
+        },
+        {
+          "word": "role.",
+          "start": 32.9,
+          "end": 33.08,
+          "startFrame": 987,
+          "endFrame": 992,
+          "probability": 0.944
+        }
+      ]
+    },
+    {
+      "text": "Still, the guy in the corner has been doing this for three years and looks happier than anyone in the building.",
+      "start": 33.38,
+      "end": 38.1,
+      "startFrame": 1001,
+      "endFrame": 1143,
+      "words": [
+        {
+          "word": "Still,",
+          "start": 33.38,
+          "end": 33.58,
+          "startFrame": 1001,
+          "endFrame": 1007,
+          "probability": 0.982
+        },
+        {
+          "word": "the",
+          "start": 33.76,
+          "end": 33.92,
+          "startFrame": 1013,
+          "endFrame": 1018,
+          "probability": 0.971
+        },
+        {
+          "word": "guy",
+          "start": 33.92,
+          "end": 34.0,
+          "startFrame": 1018,
+          "endFrame": 1020,
+          "probability": 0.997
+        },
+        {
+          "word": "in",
+          "start": 34.0,
+          "end": 34.16,
+          "startFrame": 1020,
+          "endFrame": 1025,
+          "probability": 0.916
+        },
+        {
+          "word": "the",
+          "start": 34.16,
+          "end": 34.26,
+          "startFrame": 1025,
+          "endFrame": 1028,
+          "probability": 0.988
+        },
+        {
+          "word": "corner",
+          "start": 34.26,
+          "end": 34.48,
+          "startFrame": 1028,
+          "endFrame": 1034,
+          "probability": 0.982
+        },
+        {
+          "word": "has",
+          "start": 34.48,
+          "end": 34.72,
+          "startFrame": 1034,
+          "endFrame": 1042,
+          "probability": 0.987
+        },
+        {
+          "word": "been",
+          "start": 34.72,
+          "end": 34.8,
+          "startFrame": 1042,
+          "endFrame": 1044,
+          "probability": 0.998
+        },
+        {
+          "word": "doing",
+          "start": 34.8,
+          "end": 35.02,
+          "startFrame": 1044,
+          "endFrame": 1051,
+          "probability": 0.997
+        },
+        {
+          "word": "this",
+          "start": 35.02,
+          "end": 35.2,
+          "startFrame": 1051,
+          "endFrame": 1056,
+          "probability": 0.997
+        },
+        {
+          "word": "for",
+          "start": 35.2,
+          "end": 35.42,
+          "startFrame": 1056,
+          "endFrame": 1063,
+          "probability": 0.999
+        },
+        {
+          "word": "three",
+          "start": 35.42,
+          "end": 35.7,
+          "startFrame": 1063,
+          "endFrame": 1071,
+          "probability": 0.792
+        },
+        {
+          "word": "years",
+          "start": 35.7,
+          "end": 36.2,
+          "startFrame": 1071,
+          "endFrame": 1086,
+          "probability": 0.999
+        },
+        {
+          "word": "and",
+          "start": 36.2,
+          "end": 36.36,
+          "startFrame": 1086,
+          "endFrame": 1091,
+          "probability": 0.639
+        },
+        {
+          "word": "looks",
+          "start": 36.36,
+          "end": 36.58,
+          "startFrame": 1091,
+          "endFrame": 1097,
+          "probability": 0.992
+        },
+        {
+          "word": "happier",
+          "start": 36.58,
+          "end": 36.9,
+          "startFrame": 1097,
+          "endFrame": 1107,
+          "probability": 0.986
+        },
+        {
+          "word": "than",
+          "start": 36.9,
+          "end": 37.24,
+          "startFrame": 1107,
+          "endFrame": 1117,
+          "probability": 0.998
+        },
+        {
+          "word": "anyone",
+          "start": 37.24,
+          "end": 37.52,
+          "startFrame": 1117,
+          "endFrame": 1126,
+          "probability": 0.98
+        },
+        {
+          "word": "in",
+          "start": 37.52,
+          "end": 37.7,
+          "startFrame": 1126,
+          "endFrame": 1131,
+          "probability": 0.997
+        },
+        {
+          "word": "the",
+          "start": 37.7,
+          "end": 37.78,
+          "startFrame": 1131,
+          "endFrame": 1133,
+          "probability": 0.996
+        },
+        {
+          "word": "building.",
+          "start": 37.78,
+          "end": 38.1,
+          "startFrame": 1133,
+          "endFrame": 1143,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "text": "So, if they want to pay you to do nothing, fine, you kick your feet up right next to him.",
+      "start": 38.34,
+      "end": 42.38,
+      "startFrame": 1150,
+      "endFrame": 1271,
+      "words": [
+        {
+          "word": "So,",
+          "start": 38.34,
+          "end": 38.6,
+          "startFrame": 1150,
+          "endFrame": 1158,
+          "probability": 0.988
+        },
+        {
+          "word": "if",
+          "start": 38.66,
+          "end": 38.74,
+          "startFrame": 1160,
+          "endFrame": 1162,
+          "probability": 0.997
+        },
+        {
+          "word": "they",
+          "start": 38.74,
+          "end": 38.94,
+          "startFrame": 1162,
+          "endFrame": 1168,
+          "probability": 0.991
+        },
+        {
+          "word": "want",
+          "start": 38.94,
+          "end": 39.1,
+          "startFrame": 1168,
+          "endFrame": 1173,
+          "probability": 0.818
+        },
+        {
+          "word": "to",
+          "start": 39.1,
+          "end": 39.18,
+          "startFrame": 1173,
+          "endFrame": 1175,
+          "probability": 0.997
+        },
+        {
+          "word": "pay",
+          "start": 39.18,
+          "end": 39.28,
+          "startFrame": 1175,
+          "endFrame": 1178,
+          "probability": 0.985
+        },
+        {
+          "word": "you",
+          "start": 39.28,
+          "end": 39.44,
+          "startFrame": 1178,
+          "endFrame": 1183,
+          "probability": 0.996
+        },
+        {
+          "word": "to",
+          "start": 39.44,
+          "end": 39.54,
+          "startFrame": 1183,
+          "endFrame": 1186,
+          "probability": 0.992
+        },
+        {
+          "word": "do",
+          "start": 39.54,
+          "end": 39.68,
+          "startFrame": 1186,
+          "endFrame": 1190,
+          "probability": 0.995
+        },
+        {
+          "word": "nothing,",
+          "start": 39.68,
+          "end": 39.98,
+          "startFrame": 1190,
+          "endFrame": 1199,
+          "probability": 0.993
+        },
+        {
+          "word": "fine,",
+          "start": 40.3,
+          "end": 40.52,
+          "startFrame": 1209,
+          "endFrame": 1216,
+          "probability": 0.831
+        },
+        {
+          "word": "you",
+          "start": 40.64,
+          "end": 40.8,
+          "startFrame": 1219,
+          "endFrame": 1224,
+          "probability": 0.989
+        },
+        {
+          "word": "kick",
+          "start": 40.8,
+          "end": 40.96,
+          "startFrame": 1224,
+          "endFrame": 1229,
+          "probability": 0.985
+        },
+        {
+          "word": "your",
+          "start": 40.96,
+          "end": 41.16,
+          "startFrame": 1229,
+          "endFrame": 1235,
+          "probability": 0.994
+        },
+        {
+          "word": "feet",
+          "start": 41.16,
+          "end": 41.36,
+          "startFrame": 1235,
+          "endFrame": 1241,
+          "probability": 0.936
+        },
+        {
+          "word": "up",
+          "start": 41.36,
+          "end": 41.58,
+          "startFrame": 1241,
+          "endFrame": 1247,
+          "probability": 0.99
+        },
+        {
+          "word": "right",
+          "start": 41.58,
+          "end": 41.8,
+          "startFrame": 1247,
+          "endFrame": 1254,
+          "probability": 0.973
+        },
+        {
+          "word": "next",
+          "start": 41.8,
+          "end": 42.02,
+          "startFrame": 1254,
+          "endFrame": 1261,
+          "probability": 0.999
+        },
+        {
+          "word": "to",
+          "start": 42.02,
+          "end": 42.16,
+          "startFrame": 1261,
+          "endFrame": 1265,
+          "probability": 0.999
+        },
+        {
+          "word": "him.",
+          "start": 42.16,
+          "end": 42.38,
+          "startFrame": 1265,
+          "endFrame": 1271,
+          "probability": 0.926
+        }
+      ]
+    },
+    {
+      "text": "Then, one Monday, you walk in and he's gone. His chair is pushed in, his desk is cleared, and nobody will tell you where he went.",
+      "start": 42.44,
+      "end": 49.1,
+      "startFrame": 1273,
+      "endFrame": 1473,
+      "words": [
+        {
+          "word": "Then,",
+          "start": 42.44,
+          "end": 42.72,
+          "startFrame": 1273,
+          "endFrame": 1282,
+          "probability": 0.983
+        },
+        {
+          "word": "one",
+          "start": 42.96,
+          "end": 43.08,
+          "startFrame": 1289,
+          "endFrame": 1292,
+          "probability": 0.961
+        },
+        {
+          "word": "Monday,",
+          "start": 43.08,
+          "end": 43.42,
+          "startFrame": 1292,
+          "endFrame": 1303,
+          "probability": 0.93
+        },
+        {
+          "word": "you",
+          "start": 43.68,
+          "end": 43.82,
+          "startFrame": 1310,
+          "endFrame": 1315,
+          "probability": 0.99
+        },
+        {
+          "word": "walk",
+          "start": 43.82,
+          "end": 44.02,
+          "startFrame": 1315,
+          "endFrame": 1321,
+          "probability": 0.996
+        },
+        {
+          "word": "in",
+          "start": 44.02,
+          "end": 44.36,
+          "startFrame": 1321,
+          "endFrame": 1331,
+          "probability": 0.979
+        },
+        {
+          "word": "and",
+          "start": 44.36,
+          "end": 44.52,
+          "startFrame": 1331,
+          "endFrame": 1336,
+          "probability": 0.635
+        },
+        {
+          "word": "he's",
+          "start": 44.52,
+          "end": 44.78,
+          "startFrame": 1336,
+          "endFrame": 1343,
+          "probability": 0.995
+        },
+        {
+          "word": "gone.",
+          "start": 44.78,
+          "end": 45.02,
+          "startFrame": 1343,
+          "endFrame": 1351,
+          "probability": 0.998
+        },
+        {
+          "word": "His",
+          "start": 45.18,
+          "end": 45.42,
+          "startFrame": 1355,
+          "endFrame": 1363,
+          "probability": 0.986
+        },
+        {
+          "word": "chair",
+          "start": 45.42,
+          "end": 45.62,
+          "startFrame": 1363,
+          "endFrame": 1369,
+          "probability": 0.976
+        },
+        {
+          "word": "is",
+          "start": 45.62,
+          "end": 45.8,
+          "startFrame": 1369,
+          "endFrame": 1374,
+          "probability": 0.908
+        },
+        {
+          "word": "pushed",
+          "start": 45.8,
+          "end": 46.02,
+          "startFrame": 1374,
+          "endFrame": 1381,
+          "probability": 0.99
+        },
+        {
+          "word": "in,",
+          "start": 46.02,
+          "end": 46.38,
+          "startFrame": 1381,
+          "endFrame": 1391,
+          "probability": 0.999
+        },
+        {
+          "word": "his",
+          "start": 46.5,
+          "end": 46.66,
+          "startFrame": 1395,
+          "endFrame": 1400,
+          "probability": 0.992
+        },
+        {
+          "word": "desk",
+          "start": 46.66,
+          "end": 46.9,
+          "startFrame": 1400,
+          "endFrame": 1407,
+          "probability": 0.995
+        },
+        {
+          "word": "is",
+          "start": 46.9,
+          "end": 47.14,
+          "startFrame": 1407,
+          "endFrame": 1414,
+          "probability": 0.994
+        },
+        {
+          "word": "cleared,",
+          "start": 47.14,
+          "end": 47.36,
+          "startFrame": 1414,
+          "endFrame": 1421,
+          "probability": 0.988
+        },
+        {
+          "word": "and",
+          "start": 47.6,
+          "end": 47.8,
+          "startFrame": 1428,
+          "endFrame": 1434,
+          "probability": 0.997
+        },
+        {
+          "word": "nobody",
+          "start": 47.8,
+          "end": 48.1,
+          "startFrame": 1434,
+          "endFrame": 1443,
+          "probability": 0.994
+        },
+        {
+          "word": "will",
+          "start": 48.1,
+          "end": 48.34,
+          "startFrame": 1443,
+          "endFrame": 1450,
+          "probability": 0.998
+        },
+        {
+          "word": "tell",
+          "start": 48.34,
+          "end": 48.54,
+          "startFrame": 1450,
+          "endFrame": 1456,
+          "probability": 0.999
+        },
+        {
+          "word": "you",
+          "start": 48.54,
+          "end": 48.64,
+          "startFrame": 1456,
+          "endFrame": 1459,
+          "probability": 0.993
+        },
+        {
+          "word": "where",
+          "start": 48.64,
+          "end": 48.74,
+          "startFrame": 1459,
+          "endFrame": 1462,
+          "probability": 0.997
+        },
+        {
+          "word": "he",
+          "start": 48.74,
+          "end": 48.88,
+          "startFrame": 1462,
+          "endFrame": 1466,
+          "probability": 0.996
+        },
+        {
+          "word": "went.",
+          "start": 48.88,
+          "end": 49.1,
+          "startFrame": 1466,
+          "endFrame": 1473,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "text": "You see, Japanese law makes it almost impossible to fire someone, but there's no law against making them miserable.",
+      "start": 49.26,
+      "end": 54.94,
+      "startFrame": 1478,
+      "endFrame": 1648,
+      "words": [
+        {
+          "word": "You",
+          "start": 49.26,
+          "end": 49.4,
+          "startFrame": 1478,
+          "endFrame": 1482,
+          "probability": 0.989
+        },
+        {
+          "word": "see,",
+          "start": 49.4,
+          "end": 49.78,
+          "startFrame": 1482,
+          "endFrame": 1493,
+          "probability": 0.998
+        },
+        {
+          "word": "Japanese",
+          "start": 49.86,
+          "end": 50.16,
+          "startFrame": 1496,
+          "endFrame": 1505,
+          "probability": 0.951
+        },
+        {
+          "word": "law",
+          "start": 50.16,
+          "end": 50.54,
+          "startFrame": 1505,
+          "endFrame": 1516,
+          "probability": 0.909
+        },
+        {
+          "word": "makes",
+          "start": 50.54,
+          "end": 50.74,
+          "startFrame": 1516,
+          "endFrame": 1522,
+          "probability": 0.996
+        },
+        {
+          "word": "it",
+          "start": 50.74,
+          "end": 51.02,
+          "startFrame": 1522,
+          "endFrame": 1531,
+          "probability": 1.0
+        },
+        {
+          "word": "almost",
+          "start": 51.02,
+          "end": 51.28,
+          "startFrame": 1531,
+          "endFrame": 1538,
+          "probability": 0.998
+        },
+        {
+          "word": "impossible",
+          "start": 51.28,
+          "end": 51.9,
+          "startFrame": 1538,
+          "endFrame": 1557,
+          "probability": 0.998
+        },
+        {
+          "word": "to",
+          "start": 51.9,
+          "end": 52.14,
+          "startFrame": 1557,
+          "endFrame": 1564,
+          "probability": 1.0
+        },
+        {
+          "word": "fire",
+          "start": 52.14,
+          "end": 52.4,
+          "startFrame": 1564,
+          "endFrame": 1572,
+          "probability": 0.99
+        },
+        {
+          "word": "someone,",
+          "start": 52.4,
+          "end": 52.76,
+          "startFrame": 1572,
+          "endFrame": 1583,
+          "probability": 0.994
+        },
+        {
+          "word": "but",
+          "start": 52.88,
+          "end": 52.98,
+          "startFrame": 1586,
+          "endFrame": 1589,
+          "probability": 0.996
+        },
+        {
+          "word": "there's",
+          "start": 52.98,
+          "end": 53.22,
+          "startFrame": 1589,
+          "endFrame": 1597,
+          "probability": 0.993
+        },
+        {
+          "word": "no",
+          "start": 53.22,
+          "end": 53.46,
+          "startFrame": 1597,
+          "endFrame": 1604,
+          "probability": 0.999
+        },
+        {
+          "word": "law",
+          "start": 53.46,
+          "end": 53.74,
+          "startFrame": 1604,
+          "endFrame": 1612,
+          "probability": 0.9
+        },
+        {
+          "word": "against",
+          "start": 53.74,
+          "end": 53.98,
+          "startFrame": 1612,
+          "endFrame": 1619,
+          "probability": 0.998
+        },
+        {
+          "word": "making",
+          "start": 53.98,
+          "end": 54.26,
+          "startFrame": 1619,
+          "endFrame": 1628,
+          "probability": 0.997
+        },
+        {
+          "word": "them",
+          "start": 54.26,
+          "end": 54.54,
+          "startFrame": 1628,
+          "endFrame": 1636,
+          "probability": 0.94
+        },
+        {
+          "word": "miserable.",
+          "start": 54.54,
+          "end": 54.94,
+          "startFrame": 1636,
+          "endFrame": 1648,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "text": "So, they take away your work and your friends and just wait because nobody can do nothing forever.",
+      "start": 54.94,
+      "end": 60.28,
+      "startFrame": 1648,
+      "endFrame": 1808,
+      "words": [
+        {
+          "word": "So,",
+          "start": 54.94,
+          "end": 55.4,
+          "startFrame": 1648,
+          "endFrame": 1662,
+          "probability": 0.618
+        },
+        {
+          "word": "they",
+          "start": 55.6,
+          "end": 55.7,
+          "startFrame": 1668,
+          "endFrame": 1671,
+          "probability": 0.962
+        },
+        {
+          "word": "take",
+          "start": 55.7,
+          "end": 55.98,
+          "startFrame": 1671,
+          "endFrame": 1679,
+          "probability": 0.992
+        },
+        {
+          "word": "away",
+          "start": 55.98,
+          "end": 56.14,
+          "startFrame": 1679,
+          "endFrame": 1684,
+          "probability": 0.99
+        },
+        {
+          "word": "your",
+          "start": 56.14,
+          "end": 56.34,
+          "startFrame": 1684,
+          "endFrame": 1690,
+          "probability": 0.997
+        },
+        {
+          "word": "work",
+          "start": 56.34,
+          "end": 56.62,
+          "startFrame": 1690,
+          "endFrame": 1699,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 56.62,
+          "end": 56.96,
+          "startFrame": 1699,
+          "endFrame": 1709,
+          "probability": 0.784
+        },
+        {
+          "word": "your",
+          "start": 56.96,
+          "end": 57.1,
+          "startFrame": 1709,
+          "endFrame": 1713,
+          "probability": 0.986
+        },
+        {
+          "word": "friends",
+          "start": 57.1,
+          "end": 57.5,
+          "startFrame": 1713,
+          "endFrame": 1725,
+          "probability": 0.994
+        },
+        {
+          "word": "and",
+          "start": 57.5,
+          "end": 57.84,
+          "startFrame": 1725,
+          "endFrame": 1735,
+          "probability": 0.661
+        },
+        {
+          "word": "just",
+          "start": 57.84,
+          "end": 58.1,
+          "startFrame": 1735,
+          "endFrame": 1743,
+          "probability": 0.976
+        },
+        {
+          "word": "wait",
+          "start": 58.1,
+          "end": 58.32,
+          "startFrame": 1743,
+          "endFrame": 1750,
+          "probability": 0.991
+        },
+        {
+          "word": "because",
+          "start": 58.32,
+          "end": 58.64,
+          "startFrame": 1750,
+          "endFrame": 1759,
+          "probability": 0.573
+        },
+        {
+          "word": "nobody",
+          "start": 58.64,
+          "end": 59.08,
+          "startFrame": 1759,
+          "endFrame": 1772,
+          "probability": 0.985
+        },
+        {
+          "word": "can",
+          "start": 59.08,
+          "end": 59.36,
+          "startFrame": 1772,
+          "endFrame": 1781,
+          "probability": 0.997
+        },
+        {
+          "word": "do",
+          "start": 59.36,
+          "end": 59.62,
+          "startFrame": 1781,
+          "endFrame": 1789,
+          "probability": 0.99
+        },
+        {
+          "word": "nothing",
+          "start": 59.62,
+          "end": 59.9,
+          "startFrame": 1789,
+          "endFrame": 1797,
+          "probability": 0.984
+        },
+        {
+          "word": "forever.",
+          "start": 59.9,
+          "end": 60.28,
+          "startFrame": 1797,
+          "endFrame": 1808,
+          "probability": 0.97
+        }
+      ]
+    }
+  ]
+}

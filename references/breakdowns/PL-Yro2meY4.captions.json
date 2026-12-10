@@ -1,0 +1,2412 @@
+{
+  "language": "en",
+  "duration": 39.126,
+  "fps": 30,
+  "totalFrames": 1174,
+  "text": "If you fall asleep holding two steel balls, you might wake up a genius. You see, first you put two metal plates on the floor, sit down right above them, and hold a steel ball in each hand. Then, you just let yourself drift off. Now, here's the weird part. The second you fall asleep, your hands go limp. The balls smash into the plates, and the noise jolt you awake. Sounds like the worst nap ever, but Thomas Edison was rumored to do it on purpose. That's because right before deep sleep, your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas it never would while you're awake. Normally, you sink right past it and forget everything. But the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.28,
+      "startFrame": 0,
+      "endFrame": 8,
+      "probability": 0.716
+    },
+    {
+      "word": "you",
+      "start": 0.28,
+      "end": 0.46,
+      "startFrame": 8,
+      "endFrame": 14,
+      "probability": 0.996
+    },
+    {
+      "word": "fall",
+      "start": 0.46,
+      "end": 0.62,
+      "startFrame": 14,
+      "endFrame": 19,
+      "probability": 0.993
+    },
+    {
+      "word": "asleep",
+      "start": 0.62,
+      "end": 0.92,
+      "startFrame": 19,
+      "endFrame": 28,
+      "probability": 0.998
+    },
+    {
+      "word": "holding",
+      "start": 0.92,
+      "end": 1.26,
+      "startFrame": 28,
+      "endFrame": 38,
+      "probability": 0.919
+    },
+    {
+      "word": "two",
+      "start": 1.26,
+      "end": 1.64,
+      "startFrame": 38,
+      "endFrame": 49,
+      "probability": 0.895
+    },
+    {
+      "word": "steel",
+      "start": 1.64,
+      "end": 1.92,
+      "startFrame": 49,
+      "endFrame": 58,
+      "probability": 0.965
+    },
+    {
+      "word": "balls,",
+      "start": 1.92,
+      "end": 2.34,
+      "startFrame": 58,
+      "endFrame": 70,
+      "probability": 0.968
+    },
+    {
+      "word": "you",
+      "start": 2.6,
+      "end": 2.68,
+      "startFrame": 78,
+      "endFrame": 80,
+      "probability": 0.972
+    },
+    {
+      "word": "might",
+      "start": 2.68,
+      "end": 2.84,
+      "startFrame": 80,
+      "endFrame": 85,
+      "probability": 0.981
+    },
+    {
+      "word": "wake",
+      "start": 2.84,
+      "end": 3.02,
+      "startFrame": 85,
+      "endFrame": 91,
+      "probability": 0.994
+    },
+    {
+      "word": "up",
+      "start": 3.02,
+      "end": 3.32,
+      "startFrame": 91,
+      "endFrame": 100,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 3.32,
+      "end": 3.42,
+      "startFrame": 100,
+      "endFrame": 103,
+      "probability": 0.911
+    },
+    {
+      "word": "genius.",
+      "start": 3.42,
+      "end": 3.8,
+      "startFrame": 103,
+      "endFrame": 114,
+      "probability": 0.985
+    },
+    {
+      "word": "You",
+      "start": 4.0,
+      "end": 4.08,
+      "startFrame": 120,
+      "endFrame": 122,
+      "probability": 0.957
+    },
+    {
+      "word": "see,",
+      "start": 4.08,
+      "end": 4.3,
+      "startFrame": 122,
+      "endFrame": 129,
+      "probability": 0.995
+    },
+    {
+      "word": "first",
+      "start": 4.52,
+      "end": 4.8,
+      "startFrame": 136,
+      "endFrame": 144,
+      "probability": 0.991
+    },
+    {
+      "word": "you",
+      "start": 4.8,
+      "end": 5.0,
+      "startFrame": 144,
+      "endFrame": 150,
+      "probability": 0.478
+    },
+    {
+      "word": "put",
+      "start": 5.0,
+      "end": 5.18,
+      "startFrame": 150,
+      "endFrame": 155,
+      "probability": 0.997
+    },
+    {
+      "word": "two",
+      "start": 5.18,
+      "end": 5.5,
+      "startFrame": 155,
+      "endFrame": 165,
+      "probability": 0.977
+    },
+    {
+      "word": "metal",
+      "start": 5.5,
+      "end": 5.68,
+      "startFrame": 165,
+      "endFrame": 170,
+      "probability": 0.995
+    },
+    {
+      "word": "plates",
+      "start": 5.68,
+      "end": 5.96,
+      "startFrame": 170,
+      "endFrame": 179,
+      "probability": 0.994
+    },
+    {
+      "word": "on",
+      "start": 5.96,
+      "end": 6.1,
+      "startFrame": 179,
+      "endFrame": 183,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 6.1,
+      "end": 6.28,
+      "startFrame": 183,
+      "endFrame": 188,
+      "probability": 0.998
+    },
+    {
+      "word": "floor,",
+      "start": 6.28,
+      "end": 6.5,
+      "startFrame": 188,
+      "endFrame": 195,
+      "probability": 1.0
+    },
+    {
+      "word": "sit",
+      "start": 6.9,
+      "end": 6.92,
+      "startFrame": 207,
+      "endFrame": 208,
+      "probability": 0.987
+    },
+    {
+      "word": "down",
+      "start": 6.92,
+      "end": 7.26,
+      "startFrame": 208,
+      "endFrame": 218,
+      "probability": 0.997
+    },
+    {
+      "word": "right",
+      "start": 7.26,
+      "end": 7.44,
+      "startFrame": 218,
+      "endFrame": 223,
+      "probability": 0.769
+    },
+    {
+      "word": "above",
+      "start": 7.44,
+      "end": 7.68,
+      "startFrame": 223,
+      "endFrame": 230,
+      "probability": 0.999
+    },
+    {
+      "word": "them,",
+      "start": 7.68,
+      "end": 8.04,
+      "startFrame": 230,
+      "endFrame": 241,
+      "probability": 0.983
+    },
+    {
+      "word": "and",
+      "start": 8.04,
+      "end": 8.16,
+      "startFrame": 241,
+      "endFrame": 245,
+      "probability": 0.98
+    },
+    {
+      "word": "hold",
+      "start": 8.16,
+      "end": 8.28,
+      "startFrame": 245,
+      "endFrame": 248,
+      "probability": 0.991
+    },
+    {
+      "word": "a",
+      "start": 8.28,
+      "end": 8.5,
+      "startFrame": 248,
+      "endFrame": 255,
+      "probability": 0.997
+    },
+    {
+      "word": "steel",
+      "start": 8.5,
+      "end": 8.76,
+      "startFrame": 255,
+      "endFrame": 263,
+      "probability": 0.996
+    },
+    {
+      "word": "ball",
+      "start": 8.76,
+      "end": 9.04,
+      "startFrame": 263,
+      "endFrame": 271,
+      "probability": 0.983
+    },
+    {
+      "word": "in",
+      "start": 9.04,
+      "end": 9.32,
+      "startFrame": 271,
+      "endFrame": 280,
+      "probability": 0.976
+    },
+    {
+      "word": "each",
+      "start": 9.32,
+      "end": 9.46,
+      "startFrame": 280,
+      "endFrame": 284,
+      "probability": 0.995
+    },
+    {
+      "word": "hand.",
+      "start": 9.46,
+      "end": 9.74,
+      "startFrame": 284,
+      "endFrame": 292,
+      "probability": 0.988
+    },
+    {
+      "word": "Then,",
+      "start": 9.88,
+      "end": 10.2,
+      "startFrame": 296,
+      "endFrame": 306,
+      "probability": 0.971
+    },
+    {
+      "word": "you",
+      "start": 10.28,
+      "end": 10.48,
+      "startFrame": 308,
+      "endFrame": 314,
+      "probability": 0.993
+    },
+    {
+      "word": "just",
+      "start": 10.48,
+      "end": 10.7,
+      "startFrame": 314,
+      "endFrame": 321,
+      "probability": 0.97
+    },
+    {
+      "word": "let",
+      "start": 10.7,
+      "end": 10.84,
+      "startFrame": 321,
+      "endFrame": 325,
+      "probability": 0.989
+    },
+    {
+      "word": "yourself",
+      "start": 10.84,
+      "end": 11.14,
+      "startFrame": 325,
+      "endFrame": 334,
+      "probability": 0.995
+    },
+    {
+      "word": "drift",
+      "start": 11.14,
+      "end": 11.4,
+      "startFrame": 334,
+      "endFrame": 342,
+      "probability": 0.987
+    },
+    {
+      "word": "off.",
+      "start": 11.4,
+      "end": 11.74,
+      "startFrame": 342,
+      "endFrame": 352,
+      "probability": 0.998
+    },
+    {
+      "word": "Now,",
+      "start": 12.08,
+      "end": 12.08,
+      "startFrame": 362,
+      "endFrame": 362,
+      "probability": 0.966
+    },
+    {
+      "word": "here's",
+      "start": 12.26,
+      "end": 12.5,
+      "startFrame": 368,
+      "endFrame": 375,
+      "probability": 0.973
+    },
+    {
+      "word": "the",
+      "start": 12.5,
+      "end": 12.68,
+      "startFrame": 375,
+      "endFrame": 380,
+      "probability": 0.992
+    },
+    {
+      "word": "weird",
+      "start": 12.68,
+      "end": 12.92,
+      "startFrame": 380,
+      "endFrame": 388,
+      "probability": 0.984
+    },
+    {
+      "word": "part.",
+      "start": 12.92,
+      "end": 13.22,
+      "startFrame": 388,
+      "endFrame": 397,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 13.4,
+      "end": 13.54,
+      "startFrame": 402,
+      "endFrame": 406,
+      "probability": 0.976
+    },
+    {
+      "word": "second",
+      "start": 13.54,
+      "end": 13.84,
+      "startFrame": 406,
+      "endFrame": 415,
+      "probability": 0.993
+    },
+    {
+      "word": "you",
+      "start": 13.84,
+      "end": 14.08,
+      "startFrame": 415,
+      "endFrame": 422,
+      "probability": 0.989
+    },
+    {
+      "word": "fall",
+      "start": 14.08,
+      "end": 14.16,
+      "startFrame": 422,
+      "endFrame": 425,
+      "probability": 0.998
+    },
+    {
+      "word": "asleep,",
+      "start": 14.16,
+      "end": 14.54,
+      "startFrame": 425,
+      "endFrame": 436,
+      "probability": 1.0
+    },
+    {
+      "word": "your",
+      "start": 14.78,
+      "end": 14.92,
+      "startFrame": 443,
+      "endFrame": 448,
+      "probability": 0.995
+    },
+    {
+      "word": "hands",
+      "start": 14.92,
+      "end": 15.16,
+      "startFrame": 448,
+      "endFrame": 455,
+      "probability": 0.993
+    },
+    {
+      "word": "go",
+      "start": 15.16,
+      "end": 15.44,
+      "startFrame": 455,
+      "endFrame": 463,
+      "probability": 0.997
+    },
+    {
+      "word": "limp.",
+      "start": 15.44,
+      "end": 15.66,
+      "startFrame": 463,
+      "endFrame": 470,
+      "probability": 0.979
+    },
+    {
+      "word": "The",
+      "start": 15.8,
+      "end": 15.96,
+      "startFrame": 474,
+      "endFrame": 479,
+      "probability": 0.994
+    },
+    {
+      "word": "balls",
+      "start": 15.96,
+      "end": 16.26,
+      "startFrame": 479,
+      "endFrame": 488,
+      "probability": 0.731
+    },
+    {
+      "word": "smash",
+      "start": 16.26,
+      "end": 16.62,
+      "startFrame": 488,
+      "endFrame": 499,
+      "probability": 0.855
+    },
+    {
+      "word": "into",
+      "start": 16.62,
+      "end": 16.84,
+      "startFrame": 499,
+      "endFrame": 505,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 16.84,
+      "end": 17.06,
+      "startFrame": 505,
+      "endFrame": 512,
+      "probability": 0.997
+    },
+    {
+      "word": "plates,",
+      "start": 17.06,
+      "end": 17.3,
+      "startFrame": 512,
+      "endFrame": 519,
+      "probability": 0.99
+    },
+    {
+      "word": "and",
+      "start": 17.44,
+      "end": 17.56,
+      "startFrame": 523,
+      "endFrame": 527,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 17.56,
+      "end": 17.76,
+      "startFrame": 527,
+      "endFrame": 533,
+      "probability": 0.978
+    },
+    {
+      "word": "noise",
+      "start": 17.76,
+      "end": 17.98,
+      "startFrame": 533,
+      "endFrame": 539,
+      "probability": 0.985
+    },
+    {
+      "word": "jolt",
+      "start": 17.98,
+      "end": 18.34,
+      "startFrame": 539,
+      "endFrame": 550,
+      "probability": 0.726
+    },
+    {
+      "word": "you",
+      "start": 18.34,
+      "end": 18.56,
+      "startFrame": 550,
+      "endFrame": 557,
+      "probability": 0.623
+    },
+    {
+      "word": "awake.",
+      "start": 18.56,
+      "end": 18.88,
+      "startFrame": 557,
+      "endFrame": 566,
+      "probability": 0.886
+    },
+    {
+      "word": "Sounds",
+      "start": 19.06,
+      "end": 19.3,
+      "startFrame": 572,
+      "endFrame": 579,
+      "probability": 0.916
+    },
+    {
+      "word": "like",
+      "start": 19.3,
+      "end": 19.54,
+      "startFrame": 579,
+      "endFrame": 586,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 19.54,
+      "end": 19.72,
+      "startFrame": 586,
+      "endFrame": 592,
+      "probability": 0.954
+    },
+    {
+      "word": "worst",
+      "start": 19.72,
+      "end": 19.92,
+      "startFrame": 592,
+      "endFrame": 598,
+      "probability": 0.775
+    },
+    {
+      "word": "nap",
+      "start": 19.92,
+      "end": 20.2,
+      "startFrame": 598,
+      "endFrame": 606,
+      "probability": 0.808
+    },
+    {
+      "word": "ever,",
+      "start": 20.2,
+      "end": 20.62,
+      "startFrame": 606,
+      "endFrame": 619,
+      "probability": 0.964
+    },
+    {
+      "word": "but",
+      "start": 20.78,
+      "end": 21.02,
+      "startFrame": 623,
+      "endFrame": 631,
+      "probability": 0.993
+    },
+    {
+      "word": "Thomas",
+      "start": 21.02,
+      "end": 21.26,
+      "startFrame": 631,
+      "endFrame": 638,
+      "probability": 0.971
+    },
+    {
+      "word": "Edison",
+      "start": 21.26,
+      "end": 21.6,
+      "startFrame": 638,
+      "endFrame": 648,
+      "probability": 0.983
+    },
+    {
+      "word": "was",
+      "start": 21.6,
+      "end": 21.92,
+      "startFrame": 648,
+      "endFrame": 658,
+      "probability": 0.996
+    },
+    {
+      "word": "rumored",
+      "start": 21.92,
+      "end": 22.12,
+      "startFrame": 658,
+      "endFrame": 664,
+      "probability": 0.866
+    },
+    {
+      "word": "to",
+      "start": 22.12,
+      "end": 22.26,
+      "startFrame": 664,
+      "endFrame": 668,
+      "probability": 0.998
+    },
+    {
+      "word": "do",
+      "start": 22.26,
+      "end": 22.36,
+      "startFrame": 668,
+      "endFrame": 671,
+      "probability": 0.999
+    },
+    {
+      "word": "it",
+      "start": 22.36,
+      "end": 22.52,
+      "startFrame": 671,
+      "endFrame": 676,
+      "probability": 0.998
+    },
+    {
+      "word": "on",
+      "start": 22.52,
+      "end": 22.64,
+      "startFrame": 676,
+      "endFrame": 679,
+      "probability": 0.998
+    },
+    {
+      "word": "purpose.",
+      "start": 22.64,
+      "end": 23.02,
+      "startFrame": 679,
+      "endFrame": 691,
+      "probability": 0.992
+    },
+    {
+      "word": "That's",
+      "start": 23.14,
+      "end": 23.44,
+      "startFrame": 694,
+      "endFrame": 703,
+      "probability": 0.995
+    },
+    {
+      "word": "because",
+      "start": 23.44,
+      "end": 23.66,
+      "startFrame": 703,
+      "endFrame": 710,
+      "probability": 0.997
+    },
+    {
+      "word": "right",
+      "start": 23.66,
+      "end": 24.0,
+      "startFrame": 710,
+      "endFrame": 720,
+      "probability": 0.951
+    },
+    {
+      "word": "before",
+      "start": 24.0,
+      "end": 24.36,
+      "startFrame": 720,
+      "endFrame": 731,
+      "probability": 0.994
+    },
+    {
+      "word": "deep",
+      "start": 24.36,
+      "end": 24.6,
+      "startFrame": 731,
+      "endFrame": 738,
+      "probability": 0.493
+    },
+    {
+      "word": "sleep,",
+      "start": 24.6,
+      "end": 24.9,
+      "startFrame": 738,
+      "endFrame": 747,
+      "probability": 0.983
+    },
+    {
+      "word": "your",
+      "start": 25.06,
+      "end": 25.24,
+      "startFrame": 752,
+      "endFrame": 757,
+      "probability": 0.982
+    },
+    {
+      "word": "brain",
+      "start": 25.24,
+      "end": 25.48,
+      "startFrame": 757,
+      "endFrame": 764,
+      "probability": 0.997
+    },
+    {
+      "word": "hits",
+      "start": 25.48,
+      "end": 25.74,
+      "startFrame": 764,
+      "endFrame": 772,
+      "probability": 0.974
+    },
+    {
+      "word": "a",
+      "start": 25.74,
+      "end": 25.96,
+      "startFrame": 772,
+      "endFrame": 779,
+      "probability": 0.997
+    },
+    {
+      "word": "strange",
+      "start": 25.96,
+      "end": 26.26,
+      "startFrame": 779,
+      "endFrame": 788,
+      "probability": 0.996
+    },
+    {
+      "word": "halfway",
+      "start": 26.26,
+      "end": 26.66,
+      "startFrame": 788,
+      "endFrame": 800,
+      "probability": 0.957
+    },
+    {
+      "word": "state",
+      "start": 26.66,
+      "end": 27.04,
+      "startFrame": 800,
+      "endFrame": 811,
+      "probability": 0.954
+    },
+    {
+      "word": "called",
+      "start": 27.04,
+      "end": 27.32,
+      "startFrame": 811,
+      "endFrame": 820,
+      "probability": 0.978
+    },
+    {
+      "word": "hypnagogia,",
+      "start": 27.32,
+      "end": 28.08,
+      "startFrame": 820,
+      "endFrame": 842,
+      "probability": 0.592
+    },
+    {
+      "word": "where",
+      "start": 28.26,
+      "end": 28.36,
+      "startFrame": 848,
+      "endFrame": 851,
+      "probability": 0.997
+    },
+    {
+      "word": "it",
+      "start": 28.36,
+      "end": 28.48,
+      "startFrame": 851,
+      "endFrame": 854,
+      "probability": 0.998
+    },
+    {
+      "word": "starts",
+      "start": 28.48,
+      "end": 28.66,
+      "startFrame": 854,
+      "endFrame": 860,
+      "probability": 0.994
+    },
+    {
+      "word": "connecting",
+      "start": 28.66,
+      "end": 28.98,
+      "startFrame": 860,
+      "endFrame": 869,
+      "probability": 0.986
+    },
+    {
+      "word": "ideas",
+      "start": 28.98,
+      "end": 29.46,
+      "startFrame": 869,
+      "endFrame": 884,
+      "probability": 0.999
+    },
+    {
+      "word": "it",
+      "start": 29.46,
+      "end": 29.68,
+      "startFrame": 884,
+      "endFrame": 890,
+      "probability": 0.308
+    },
+    {
+      "word": "never",
+      "start": 29.68,
+      "end": 30.06,
+      "startFrame": 890,
+      "endFrame": 902,
+      "probability": 0.915
+    },
+    {
+      "word": "would",
+      "start": 30.06,
+      "end": 30.34,
+      "startFrame": 902,
+      "endFrame": 910,
+      "probability": 0.983
+    },
+    {
+      "word": "while",
+      "start": 30.34,
+      "end": 30.54,
+      "startFrame": 910,
+      "endFrame": 916,
+      "probability": 0.804
+    },
+    {
+      "word": "you're",
+      "start": 30.54,
+      "end": 30.7,
+      "startFrame": 916,
+      "endFrame": 921,
+      "probability": 0.941
+    },
+    {
+      "word": "awake.",
+      "start": 30.7,
+      "end": 30.98,
+      "startFrame": 921,
+      "endFrame": 929,
+      "probability": 0.994
+    },
+    {
+      "word": "Normally,",
+      "start": 31.24,
+      "end": 31.5,
+      "startFrame": 937,
+      "endFrame": 945,
+      "probability": 0.982
+    },
+    {
+      "word": "you",
+      "start": 31.7,
+      "end": 31.86,
+      "startFrame": 951,
+      "endFrame": 956,
+      "probability": 0.997
+    },
+    {
+      "word": "sink",
+      "start": 31.86,
+      "end": 32.04,
+      "startFrame": 956,
+      "endFrame": 961,
+      "probability": 0.64
+    },
+    {
+      "word": "right",
+      "start": 32.04,
+      "end": 32.38,
+      "startFrame": 961,
+      "endFrame": 971,
+      "probability": 0.985
+    },
+    {
+      "word": "past",
+      "start": 32.38,
+      "end": 32.66,
+      "startFrame": 971,
+      "endFrame": 980,
+      "probability": 0.991
+    },
+    {
+      "word": "it",
+      "start": 32.66,
+      "end": 32.86,
+      "startFrame": 980,
+      "endFrame": 986,
+      "probability": 0.99
+    },
+    {
+      "word": "and",
+      "start": 32.86,
+      "end": 32.96,
+      "startFrame": 986,
+      "endFrame": 989,
+      "probability": 0.938
+    },
+    {
+      "word": "forget",
+      "start": 32.96,
+      "end": 33.22,
+      "startFrame": 989,
+      "endFrame": 997,
+      "probability": 0.993
+    },
+    {
+      "word": "everything.",
+      "start": 33.22,
+      "end": 33.72,
+      "startFrame": 997,
+      "endFrame": 1012,
+      "probability": 0.984
+    },
+    {
+      "word": "But",
+      "start": 33.86,
+      "end": 33.96,
+      "startFrame": 1016,
+      "endFrame": 1019,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 33.96,
+      "end": 34.14,
+      "startFrame": 1019,
+      "endFrame": 1024,
+      "probability": 0.942
+    },
+    {
+      "word": "crash",
+      "start": 34.14,
+      "end": 34.4,
+      "startFrame": 1024,
+      "endFrame": 1032,
+      "probability": 0.947
+    },
+    {
+      "word": "yanks",
+      "start": 34.4,
+      "end": 34.8,
+      "startFrame": 1032,
+      "endFrame": 1044,
+      "probability": 0.726
+    },
+    {
+      "word": "you",
+      "start": 34.8,
+      "end": 35.0,
+      "startFrame": 1044,
+      "endFrame": 1050,
+      "probability": 0.998
+    },
+    {
+      "word": "out",
+      "start": 35.0,
+      "end": 35.22,
+      "startFrame": 1050,
+      "endFrame": 1057,
+      "probability": 0.974
+    },
+    {
+      "word": "right",
+      "start": 35.22,
+      "end": 35.42,
+      "startFrame": 1057,
+      "endFrame": 1063,
+      "probability": 0.959
+    },
+    {
+      "word": "in",
+      "start": 35.42,
+      "end": 35.6,
+      "startFrame": 1063,
+      "endFrame": 1068,
+      "probability": 0.993
+    },
+    {
+      "word": "the",
+      "start": 35.6,
+      "end": 35.64,
+      "startFrame": 1068,
+      "endFrame": 1069,
+      "probability": 0.999
+    },
+    {
+      "word": "middle",
+      "start": 35.64,
+      "end": 35.82,
+      "startFrame": 1069,
+      "endFrame": 1075,
+      "probability": 0.999
+    },
+    {
+      "word": "of",
+      "start": 35.82,
+      "end": 36.02,
+      "startFrame": 1075,
+      "endFrame": 1081,
+      "probability": 0.998
+    },
+    {
+      "word": "it,",
+      "start": 36.02,
+      "end": 36.24,
+      "startFrame": 1081,
+      "endFrame": 1087,
+      "probability": 0.998
+    },
+    {
+      "word": "so",
+      "start": 36.28,
+      "end": 36.44,
+      "startFrame": 1088,
+      "endFrame": 1093,
+      "probability": 0.99
+    },
+    {
+      "word": "you",
+      "start": 36.44,
+      "end": 36.58,
+      "startFrame": 1093,
+      "endFrame": 1097,
+      "probability": 0.989
+    },
+    {
+      "word": "wake",
+      "start": 36.58,
+      "end": 36.68,
+      "startFrame": 1097,
+      "endFrame": 1100,
+      "probability": 0.99
+    },
+    {
+      "word": "up",
+      "start": 36.68,
+      "end": 36.92,
+      "startFrame": 1100,
+      "endFrame": 1108,
+      "probability": 0.994
+    },
+    {
+      "word": "holding",
+      "start": 36.92,
+      "end": 37.16,
+      "startFrame": 1108,
+      "endFrame": 1115,
+      "probability": 0.974
+    },
+    {
+      "word": "the",
+      "start": 37.16,
+      "end": 37.4,
+      "startFrame": 1115,
+      "endFrame": 1122,
+      "probability": 0.996
+    },
+    {
+      "word": "idea",
+      "start": 37.4,
+      "end": 37.82,
+      "startFrame": 1122,
+      "endFrame": 1135,
+      "probability": 0.99
+    },
+    {
+      "word": "instead",
+      "start": 37.82,
+      "end": 38.16,
+      "startFrame": 1135,
+      "endFrame": 1145,
+      "probability": 0.985
+    },
+    {
+      "word": "of",
+      "start": 38.16,
+      "end": 38.36,
+      "startFrame": 1145,
+      "endFrame": 1151,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 38.36,
+      "end": 38.54,
+      "startFrame": 1151,
+      "endFrame": 1156,
+      "probability": 0.974
+    },
+    {
+      "word": "balls.",
+      "start": 38.54,
+      "end": 38.76,
+      "startFrame": 1156,
+      "endFrame": 1163,
+      "probability": 0.976
+    }
+  ],
+  "segments": [
+    {
+      "text": "If you fall asleep holding two steel balls, you might wake up a genius.",
+      "start": 0.0,
+      "end": 3.8,
+      "startFrame": 0,
+      "endFrame": 114,
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.28,
+          "startFrame": 0,
+          "endFrame": 8,
+          "probability": 0.716
+        },
+        {
+          "word": "you",
+          "start": 0.28,
+          "end": 0.46,
+          "startFrame": 8,
+          "endFrame": 14,
+          "probability": 0.996
+        },
+        {
+          "word": "fall",
+          "start": 0.46,
+          "end": 0.62,
+          "startFrame": 14,
+          "endFrame": 19,
+          "probability": 0.993
+        },
+        {
+          "word": "asleep",
+          "start": 0.62,
+          "end": 0.92,
+          "startFrame": 19,
+          "endFrame": 28,
+          "probability": 0.998
+        },
+        {
+          "word": "holding",
+          "start": 0.92,
+          "end": 1.26,
+          "startFrame": 28,
+          "endFrame": 38,
+          "probability": 0.919
+        },
+        {
+          "word": "two",
+          "start": 1.26,
+          "end": 1.64,
+          "startFrame": 38,
+          "endFrame": 49,
+          "probability": 0.895
+        },
+        {
+          "word": "steel",
+          "start": 1.64,
+          "end": 1.92,
+          "startFrame": 49,
+          "endFrame": 58,
+          "probability": 0.965
+        },
+        {
+          "word": "balls,",
+          "start": 1.92,
+          "end": 2.34,
+          "startFrame": 58,
+          "endFrame": 70,
+          "probability": 0.968
+        },
+        {
+          "word": "you",
+          "start": 2.6,
+          "end": 2.68,
+          "startFrame": 78,
+          "endFrame": 80,
+          "probability": 0.972
+        },
+        {
+          "word": "might",
+          "start": 2.68,
+          "end": 2.84,
+          "startFrame": 80,
+          "endFrame": 85,
+          "probability": 0.981
+        },
+        {
+          "word": "wake",
+          "start": 2.84,
+          "end": 3.02,
+          "startFrame": 85,
+          "endFrame": 91,
+          "probability": 0.994
+        },
+        {
+          "word": "up",
+          "start": 3.02,
+          "end": 3.32,
+          "startFrame": 91,
+          "endFrame": 100,
+          "probability": 0.999
+        },
+        {
+          "word": "a",
+          "start": 3.32,
+          "end": 3.42,
+          "startFrame": 100,
+          "endFrame": 103,
+          "probability": 0.911
+        },
+        {
+          "word": "genius.",
+          "start": 3.42,
+          "end": 3.8,
+          "startFrame": 103,
+          "endFrame": 114,
+          "probability": 0.985
+        }
+      ]
+    },
+    {
+      "text": "You see, first you put two metal plates on the floor, sit down right above them,",
+      "start": 4.0,
+      "end": 8.04,
+      "startFrame": 120,
+      "endFrame": 241,
+      "words": [
+        {
+          "word": "You",
+          "start": 4.0,
+          "end": 4.08,
+          "startFrame": 120,
+          "endFrame": 122,
+          "probability": 0.957
+        },
+        {
+          "word": "see,",
+          "start": 4.08,
+          "end": 4.3,
+          "startFrame": 122,
+          "endFrame": 129,
+          "probability": 0.995
+        },
+        {
+          "word": "first",
+          "start": 4.52,
+          "end": 4.8,
+          "startFrame": 136,
+          "endFrame": 144,
+          "probability": 0.991
+        },
+        {
+          "word": "you",
+          "start": 4.8,
+          "end": 5.0,
+          "startFrame": 144,
+          "endFrame": 150,
+          "probability": 0.478
+        },
+        {
+          "word": "put",
+          "start": 5.0,
+          "end": 5.18,
+          "startFrame": 150,
+          "endFrame": 155,
+          "probability": 0.997
+        },
+        {
+          "word": "two",
+          "start": 5.18,
+          "end": 5.5,
+          "startFrame": 155,
+          "endFrame": 165,
+          "probability": 0.977
+        },
+        {
+          "word": "metal",
+          "start": 5.5,
+          "end": 5.68,
+          "startFrame": 165,
+          "endFrame": 170,
+          "probability": 0.995
+        },
+        {
+          "word": "plates",
+          "start": 5.68,
+          "end": 5.96,
+          "startFrame": 170,
+          "endFrame": 179,
+          "probability": 0.994
+        },
+        {
+          "word": "on",
+          "start": 5.96,
+          "end": 6.1,
+          "startFrame": 179,
+          "endFrame": 183,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 6.1,
+          "end": 6.28,
+          "startFrame": 183,
+          "endFrame": 188,
+          "probability": 0.998
+        },
+        {
+          "word": "floor,",
+          "start": 6.28,
+          "end": 6.5,
+          "startFrame": 188,
+          "endFrame": 195,
+          "probability": 1.0
+        },
+        {
+          "word": "sit",
+          "start": 6.9,
+          "end": 6.92,
+          "startFrame": 207,
+          "endFrame": 208,
+          "probability": 0.987
+        },
+        {
+          "word": "down",
+          "start": 6.92,
+          "end": 7.26,
+          "startFrame": 208,
+          "endFrame": 218,
+          "probability": 0.997
+        },
+        {
+          "word": "right",
+          "start": 7.26,
+          "end": 7.44,
+          "startFrame": 218,
+          "endFrame": 223,
+          "probability": 0.769
+        },
+        {
+          "word": "above",
+          "start": 7.44,
+          "end": 7.68,
+          "startFrame": 223,
+          "endFrame": 230,
+          "probability": 0.999
+        },
+        {
+          "word": "them,",
+          "start": 7.68,
+          "end": 8.04,
+          "startFrame": 230,
+          "endFrame": 241,
+          "probability": 0.983
+        }
+      ]
+    },
+    {
+      "text": "and hold a steel ball in each hand. Then, you just let yourself drift off.",
+      "start": 8.04,
+      "end": 11.74,
+      "startFrame": 241,
+      "endFrame": 352,
+      "words": [
+        {
+          "word": "and",
+          "start": 8.04,
+          "end": 8.16,
+          "startFrame": 241,
+          "endFrame": 245,
+          "probability": 0.98
+        },
+        {
+          "word": "hold",
+          "start": 8.16,
+          "end": 8.28,
+          "startFrame": 245,
+          "endFrame": 248,
+          "probability": 0.991
+        },
+        {
+          "word": "a",
+          "start": 8.28,
+          "end": 8.5,
+          "startFrame": 248,
+          "endFrame": 255,
+          "probability": 0.997
+        },
+        {
+          "word": "steel",
+          "start": 8.5,
+          "end": 8.76,
+          "startFrame": 255,
+          "endFrame": 263,
+          "probability": 0.996
+        },
+        {
+          "word": "ball",
+          "start": 8.76,
+          "end": 9.04,
+          "startFrame": 263,
+          "endFrame": 271,
+          "probability": 0.983
+        },
+        {
+          "word": "in",
+          "start": 9.04,
+          "end": 9.32,
+          "startFrame": 271,
+          "endFrame": 280,
+          "probability": 0.976
+        },
+        {
+          "word": "each",
+          "start": 9.32,
+          "end": 9.46,
+          "startFrame": 280,
+          "endFrame": 284,
+          "probability": 0.995
+        },
+        {
+          "word": "hand.",
+          "start": 9.46,
+          "end": 9.74,
+          "startFrame": 284,
+          "endFrame": 292,
+          "probability": 0.988
+        },
+        {
+          "word": "Then,",
+          "start": 9.88,
+          "end": 10.2,
+          "startFrame": 296,
+          "endFrame": 306,
+          "probability": 0.971
+        },
+        {
+          "word": "you",
+          "start": 10.28,
+          "end": 10.48,
+          "startFrame": 308,
+          "endFrame": 314,
+          "probability": 0.993
+        },
+        {
+          "word": "just",
+          "start": 10.48,
+          "end": 10.7,
+          "startFrame": 314,
+          "endFrame": 321,
+          "probability": 0.97
+        },
+        {
+          "word": "let",
+          "start": 10.7,
+          "end": 10.84,
+          "startFrame": 321,
+          "endFrame": 325,
+          "probability": 0.989
+        },
+        {
+          "word": "yourself",
+          "start": 10.84,
+          "end": 11.14,
+          "startFrame": 325,
+          "endFrame": 334,
+          "probability": 0.995
+        },
+        {
+          "word": "drift",
+          "start": 11.14,
+          "end": 11.4,
+          "startFrame": 334,
+          "endFrame": 342,
+          "probability": 0.987
+        },
+        {
+          "word": "off.",
+          "start": 11.4,
+          "end": 11.74,
+          "startFrame": 342,
+          "endFrame": 352,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "text": "Now, here's the weird part. The second you fall asleep, your hands go limp.",
+      "start": 12.08,
+      "end": 15.66,
+      "startFrame": 362,
+      "endFrame": 470,
+      "words": [
+        {
+          "word": "Now,",
+          "start": 12.08,
+          "end": 12.08,
+          "startFrame": 362,
+          "endFrame": 362,
+          "probability": 0.966
+        },
+        {
+          "word": "here's",
+          "start": 12.26,
+          "end": 12.5,
+          "startFrame": 368,
+          "endFrame": 375,
+          "probability": 0.973
+        },
+        {
+          "word": "the",
+          "start": 12.5,
+          "end": 12.68,
+          "startFrame": 375,
+          "endFrame": 380,
+          "probability": 0.992
+        },
+        {
+          "word": "weird",
+          "start": 12.68,
+          "end": 12.92,
+          "startFrame": 380,
+          "endFrame": 388,
+          "probability": 0.984
+        },
+        {
+          "word": "part.",
+          "start": 12.92,
+          "end": 13.22,
+          "startFrame": 388,
+          "endFrame": 397,
+          "probability": 0.998
+        },
+        {
+          "word": "The",
+          "start": 13.4,
+          "end": 13.54,
+          "startFrame": 402,
+          "endFrame": 406,
+          "probability": 0.976
+        },
+        {
+          "word": "second",
+          "start": 13.54,
+          "end": 13.84,
+          "startFrame": 406,
+          "endFrame": 415,
+          "probability": 0.993
+        },
+        {
+          "word": "you",
+          "start": 13.84,
+          "end": 14.08,
+          "startFrame": 415,
+          "endFrame": 422,
+          "probability": 0.989
+        },
+        {
+          "word": "fall",
+          "start": 14.08,
+          "end": 14.16,
+          "startFrame": 422,
+          "endFrame": 425,
+          "probability": 0.998
+        },
+        {
+          "word": "asleep,",
+          "start": 14.16,
+          "end": 14.54,
+          "startFrame": 425,
+          "endFrame": 436,
+          "probability": 1.0
+        },
+        {
+          "word": "your",
+          "start": 14.78,
+          "end": 14.92,
+          "startFrame": 443,
+          "endFrame": 448,
+          "probability": 0.995
+        },
+        {
+          "word": "hands",
+          "start": 14.92,
+          "end": 15.16,
+          "startFrame": 448,
+          "endFrame": 455,
+          "probability": 0.993
+        },
+        {
+          "word": "go",
+          "start": 15.16,
+          "end": 15.44,
+          "startFrame": 455,
+          "endFrame": 463,
+          "probability": 0.997
+        },
+        {
+          "word": "limp.",
+          "start": 15.44,
+          "end": 15.66,
+          "startFrame": 463,
+          "endFrame": 470,
+          "probability": 0.979
+        }
+      ]
+    },
+    {
+      "text": "The balls smash into the plates, and the noise jolt you awake. Sounds like the worst nap ever,",
+      "start": 15.8,
+      "end": 20.62,
+      "startFrame": 474,
+      "endFrame": 619,
+      "words": [
+        {
+          "word": "The",
+          "start": 15.8,
+          "end": 15.96,
+          "startFrame": 474,
+          "endFrame": 479,
+          "probability": 0.994
+        },
+        {
+          "word": "balls",
+          "start": 15.96,
+          "end": 16.26,
+          "startFrame": 479,
+          "endFrame": 488,
+          "probability": 0.731
+        },
+        {
+          "word": "smash",
+          "start": 16.26,
+          "end": 16.62,
+          "startFrame": 488,
+          "endFrame": 499,
+          "probability": 0.855
+        },
+        {
+          "word": "into",
+          "start": 16.62,
+          "end": 16.84,
+          "startFrame": 499,
+          "endFrame": 505,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 16.84,
+          "end": 17.06,
+          "startFrame": 505,
+          "endFrame": 512,
+          "probability": 0.997
+        },
+        {
+          "word": "plates,",
+          "start": 17.06,
+          "end": 17.3,
+          "startFrame": 512,
+          "endFrame": 519,
+          "probability": 0.99
+        },
+        {
+          "word": "and",
+          "start": 17.44,
+          "end": 17.56,
+          "startFrame": 523,
+          "endFrame": 527,
+          "probability": 0.994
+        },
+        {
+          "word": "the",
+          "start": 17.56,
+          "end": 17.76,
+          "startFrame": 527,
+          "endFrame": 533,
+          "probability": 0.978
+        },
+        {
+          "word": "noise",
+          "start": 17.76,
+          "end": 17.98,
+          "startFrame": 533,
+          "endFrame": 539,
+          "probability": 0.985
+        },
+        {
+          "word": "jolt",
+          "start": 17.98,
+          "end": 18.34,
+          "startFrame": 539,
+          "endFrame": 550,
+          "probability": 0.726
+        },
+        {
+          "word": "you",
+          "start": 18.34,
+          "end": 18.56,
+          "startFrame": 550,
+          "endFrame": 557,
+          "probability": 0.623
+        },
+        {
+          "word": "awake.",
+          "start": 18.56,
+          "end": 18.88,
+          "startFrame": 557,
+          "endFrame": 566,
+          "probability": 0.886
+        },
+        {
+          "word": "Sounds",
+          "start": 19.06,
+          "end": 19.3,
+          "startFrame": 572,
+          "endFrame": 579,
+          "probability": 0.916
+        },
+        {
+          "word": "like",
+          "start": 19.3,
+          "end": 19.54,
+          "startFrame": 579,
+          "endFrame": 586,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 19.54,
+          "end": 19.72,
+          "startFrame": 586,
+          "endFrame": 592,
+          "probability": 0.954
+        },
+        {
+          "word": "worst",
+          "start": 19.72,
+          "end": 19.92,
+          "startFrame": 592,
+          "endFrame": 598,
+          "probability": 0.775
+        },
+        {
+          "word": "nap",
+          "start": 19.92,
+          "end": 20.2,
+          "startFrame": 598,
+          "endFrame": 606,
+          "probability": 0.808
+        },
+        {
+          "word": "ever,",
+          "start": 20.2,
+          "end": 20.62,
+          "startFrame": 606,
+          "endFrame": 619,
+          "probability": 0.964
+        }
+      ]
+    },
+    {
+      "text": "but Thomas Edison was rumored to do it on purpose. That's because right before deep sleep,",
+      "start": 20.78,
+      "end": 24.9,
+      "startFrame": 623,
+      "endFrame": 747,
+      "words": [
+        {
+          "word": "but",
+          "start": 20.78,
+          "end": 21.02,
+          "startFrame": 623,
+          "endFrame": 631,
+          "probability": 0.993
+        },
+        {
+          "word": "Thomas",
+          "start": 21.02,
+          "end": 21.26,
+          "startFrame": 631,
+          "endFrame": 638,
+          "probability": 0.971
+        },
+        {
+          "word": "Edison",
+          "start": 21.26,
+          "end": 21.6,
+          "startFrame": 638,
+          "endFrame": 648,
+          "probability": 0.983
+        },
+        {
+          "word": "was",
+          "start": 21.6,
+          "end": 21.92,
+          "startFrame": 648,
+          "endFrame": 658,
+          "probability": 0.996
+        },
+        {
+          "word": "rumored",
+          "start": 21.92,
+          "end": 22.12,
+          "startFrame": 658,
+          "endFrame": 664,
+          "probability": 0.866
+        },
+        {
+          "word": "to",
+          "start": 22.12,
+          "end": 22.26,
+          "startFrame": 664,
+          "endFrame": 668,
+          "probability": 0.998
+        },
+        {
+          "word": "do",
+          "start": 22.26,
+          "end": 22.36,
+          "startFrame": 668,
+          "endFrame": 671,
+          "probability": 0.999
+        },
+        {
+          "word": "it",
+          "start": 22.36,
+          "end": 22.52,
+          "startFrame": 671,
+          "endFrame": 676,
+          "probability": 0.998
+        },
+        {
+          "word": "on",
+          "start": 22.52,
+          "end": 22.64,
+          "startFrame": 676,
+          "endFrame": 679,
+          "probability": 0.998
+        },
+        {
+          "word": "purpose.",
+          "start": 22.64,
+          "end": 23.02,
+          "startFrame": 679,
+          "endFrame": 691,
+          "probability": 0.992
+        },
+        {
+          "word": "That's",
+          "start": 23.14,
+          "end": 23.44,
+          "startFrame": 694,
+          "endFrame": 703,
+          "probability": 0.995
+        },
+        {
+          "word": "because",
+          "start": 23.44,
+          "end": 23.66,
+          "startFrame": 703,
+          "endFrame": 710,
+          "probability": 0.997
+        },
+        {
+          "word": "right",
+          "start": 23.66,
+          "end": 24.0,
+          "startFrame": 710,
+          "endFrame": 720,
+          "probability": 0.951
+        },
+        {
+          "word": "before",
+          "start": 24.0,
+          "end": 24.36,
+          "startFrame": 720,
+          "endFrame": 731,
+          "probability": 0.994
+        },
+        {
+          "word": "deep",
+          "start": 24.36,
+          "end": 24.6,
+          "startFrame": 731,
+          "endFrame": 738,
+          "probability": 0.493
+        },
+        {
+          "word": "sleep,",
+          "start": 24.6,
+          "end": 24.9,
+          "startFrame": 738,
+          "endFrame": 747,
+          "probability": 0.983
+        }
+      ]
+    },
+    {
+      "text": "your brain hits a strange halfway state called hypnagogia, where it starts connecting ideas",
+      "start": 25.06,
+      "end": 29.46,
+      "startFrame": 752,
+      "endFrame": 884,
+      "words": [
+        {
+          "word": "your",
+          "start": 25.06,
+          "end": 25.24,
+          "startFrame": 752,
+          "endFrame": 757,
+          "probability": 0.982
+        },
+        {
+          "word": "brain",
+          "start": 25.24,
+          "end": 25.48,
+          "startFrame": 757,
+          "endFrame": 764,
+          "probability": 0.997
+        },
+        {
+          "word": "hits",
+          "start": 25.48,
+          "end": 25.74,
+          "startFrame": 764,
+          "endFrame": 772,
+          "probability": 0.974
+        },
+        {
+          "word": "a",
+          "start": 25.74,
+          "end": 25.96,
+          "startFrame": 772,
+          "endFrame": 779,
+          "probability": 0.997
+        },
+        {
+          "word": "strange",
+          "start": 25.96,
+          "end": 26.26,
+          "startFrame": 779,
+          "endFrame": 788,
+          "probability": 0.996
+        },
+        {
+          "word": "halfway",
+          "start": 26.26,
+          "end": 26.66,
+          "startFrame": 788,
+          "endFrame": 800,
+          "probability": 0.957
+        },
+        {
+          "word": "state",
+          "start": 26.66,
+          "end": 27.04,
+          "startFrame": 800,
+          "endFrame": 811,
+          "probability": 0.954
+        },
+        {
+          "word": "called",
+          "start": 27.04,
+          "end": 27.32,
+          "startFrame": 811,
+          "endFrame": 820,
+          "probability": 0.978
+        },
+        {
+          "word": "hypnagogia,",
+          "start": 27.32,
+          "end": 28.08,
+          "startFrame": 820,
+          "endFrame": 842,
+          "probability": 0.592
+        },
+        {
+          "word": "where",
+          "start": 28.26,
+          "end": 28.36,
+          "startFrame": 848,
+          "endFrame": 851,
+          "probability": 0.997
+        },
+        {
+          "word": "it",
+          "start": 28.36,
+          "end": 28.48,
+          "startFrame": 851,
+          "endFrame": 854,
+          "probability": 0.998
+        },
+        {
+          "word": "starts",
+          "start": 28.48,
+          "end": 28.66,
+          "startFrame": 854,
+          "endFrame": 860,
+          "probability": 0.994
+        },
+        {
+          "word": "connecting",
+          "start": 28.66,
+          "end": 28.98,
+          "startFrame": 860,
+          "endFrame": 869,
+          "probability": 0.986
+        },
+        {
+          "word": "ideas",
+          "start": 28.98,
+          "end": 29.46,
+          "startFrame": 869,
+          "endFrame": 884,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "text": "it never would while you're awake. Normally, you sink right past it and forget everything.",
+      "start": 29.46,
+      "end": 33.72,
+      "startFrame": 884,
+      "endFrame": 1012,
+      "words": [
+        {
+          "word": "it",
+          "start": 29.46,
+          "end": 29.68,
+          "startFrame": 884,
+          "endFrame": 890,
+          "probability": 0.308
+        },
+        {
+          "word": "never",
+          "start": 29.68,
+          "end": 30.06,
+          "startFrame": 890,
+          "endFrame": 902,
+          "probability": 0.915
+        },
+        {
+          "word": "would",
+          "start": 30.06,
+          "end": 30.34,
+          "startFrame": 902,
+          "endFrame": 910,
+          "probability": 0.983
+        },
+        {
+          "word": "while",
+          "start": 30.34,
+          "end": 30.54,
+          "startFrame": 910,
+          "endFrame": 916,
+          "probability": 0.804
+        },
+        {
+          "word": "you're",
+          "start": 30.54,
+          "end": 30.7,
+          "startFrame": 916,
+          "endFrame": 921,
+          "probability": 0.941
+        },
+        {
+          "word": "awake.",
+          "start": 30.7,
+          "end": 30.98,
+          "startFrame": 921,
+          "endFrame": 929,
+          "probability": 0.994
+        },
+        {
+          "word": "Normally,",
+          "start": 31.24,
+          "end": 31.5,
+          "startFrame": 937,
+          "endFrame": 945,
+          "probability": 0.982
+        },
+        {
+          "word": "you",
+          "start": 31.7,
+          "end": 31.86,
+          "startFrame": 951,
+          "endFrame": 956,
+          "probability": 0.997
+        },
+        {
+          "word": "sink",
+          "start": 31.86,
+          "end": 32.04,
+          "startFrame": 956,
+          "endFrame": 961,
+          "probability": 0.64
+        },
+        {
+          "word": "right",
+          "start": 32.04,
+          "end": 32.38,
+          "startFrame": 961,
+          "endFrame": 971,
+          "probability": 0.985
+        },
+        {
+          "word": "past",
+          "start": 32.38,
+          "end": 32.66,
+          "startFrame": 971,
+          "endFrame": 980,
+          "probability": 0.991
+        },
+        {
+          "word": "it",
+          "start": 32.66,
+          "end": 32.86,
+          "startFrame": 980,
+          "endFrame": 986,
+          "probability": 0.99
+        },
+        {
+          "word": "and",
+          "start": 32.86,
+          "end": 32.96,
+          "startFrame": 986,
+          "endFrame": 989,
+          "probability": 0.938
+        },
+        {
+          "word": "forget",
+          "start": 32.96,
+          "end": 33.22,
+          "startFrame": 989,
+          "endFrame": 997,
+          "probability": 0.993
+        },
+        {
+          "word": "everything.",
+          "start": 33.22,
+          "end": 33.72,
+          "startFrame": 997,
+          "endFrame": 1012,
+          "probability": 0.984
+        }
+      ]
+    },
+    {
+      "text": "But the crash yanks you out right in the middle of it, so you wake up holding the idea instead of the balls.",
+      "start": 33.86,
+      "end": 38.76,
+      "startFrame": 1016,
+      "endFrame": 1163,
+      "words": [
+        {
+          "word": "But",
+          "start": 33.86,
+          "end": 33.96,
+          "startFrame": 1016,
+          "endFrame": 1019,
+          "probability": 0.996
+        },
+        {
+          "word": "the",
+          "start": 33.96,
+          "end": 34.14,
+          "startFrame": 1019,
+          "endFrame": 1024,
+          "probability": 0.942
+        },
+        {
+          "word": "crash",
+          "start": 34.14,
+          "end": 34.4,
+          "startFrame": 1024,
+          "endFrame": 1032,
+          "probability": 0.947
+        },
+        {
+          "word": "yanks",
+          "start": 34.4,
+          "end": 34.8,
+          "startFrame": 1032,
+          "endFrame": 1044,
+          "probability": 0.726
+        },
+        {
+          "word": "you",
+          "start": 34.8,
+          "end": 35.0,
+          "startFrame": 1044,
+          "endFrame": 1050,
+          "probability": 0.998
+        },
+        {
+          "word": "out",
+          "start": 35.0,
+          "end": 35.22,
+          "startFrame": 1050,
+          "endFrame": 1057,
+          "probability": 0.974
+        },
+        {
+          "word": "right",
+          "start": 35.22,
+          "end": 35.42,
+          "startFrame": 1057,
+          "endFrame": 1063,
+          "probability": 0.959
+        },
+        {
+          "word": "in",
+          "start": 35.42,
+          "end": 35.6,
+          "startFrame": 1063,
+          "endFrame": 1068,
+          "probability": 0.993
+        },
+        {
+          "word": "the",
+          "start": 35.6,
+          "end": 35.64,
+          "startFrame": 1068,
+          "endFrame": 1069,
+          "probability": 0.999
+        },
+        {
+          "word": "middle",
+          "start": 35.64,
+          "end": 35.82,
+          "startFrame": 1069,
+          "endFrame": 1075,
+          "probability": 0.999
+        },
+        {
+          "word": "of",
+          "start": 35.82,
+          "end": 36.02,
+          "startFrame": 1075,
+          "endFrame": 1081,
+          "probability": 0.998
+        },
+        {
+          "word": "it,",
+          "start": 36.02,
+          "end": 36.24,
+          "startFrame": 1081,
+          "endFrame": 1087,
+          "probability": 0.998
+        },
+        {
+          "word": "so",
+          "start": 36.28,
+          "end": 36.44,
+          "startFrame": 1088,
+          "endFrame": 1093,
+          "probability": 0.99
+        },
+        {
+          "word": "you",
+          "start": 36.44,
+          "end": 36.58,
+          "startFrame": 1093,
+          "endFrame": 1097,
+          "probability": 0.989
+        },
+        {
+          "word": "wake",
+          "start": 36.58,
+          "end": 36.68,
+          "startFrame": 1097,
+          "endFrame": 1100,
+          "probability": 0.99
+        },
+        {
+          "word": "up",
+          "start": 36.68,
+          "end": 36.92,
+          "startFrame": 1100,
+          "endFrame": 1108,
+          "probability": 0.994
+        },
+        {
+          "word": "holding",
+          "start": 36.92,
+          "end": 37.16,
+          "startFrame": 1108,
+          "endFrame": 1115,
+          "probability": 0.974
+        },
+        {
+          "word": "the",
+          "start": 37.16,
+          "end": 37.4,
+          "startFrame": 1115,
+          "endFrame": 1122,
+          "probability": 0.996
+        },
+        {
+          "word": "idea",
+          "start": 37.4,
+          "end": 37.82,
+          "startFrame": 1122,
+          "endFrame": 1135,
+          "probability": 0.99
+        },
+        {
+          "word": "instead",
+          "start": 37.82,
+          "end": 38.16,
+          "startFrame": 1135,
+          "endFrame": 1145,
+          "probability": 0.985
+        },
+        {
+          "word": "of",
+          "start": 38.16,
+          "end": 38.36,
+          "startFrame": 1145,
+          "endFrame": 1151,
+          "probability": 0.997
+        },
+        {
+          "word": "the",
+          "start": 38.36,
+          "end": 38.54,
+          "startFrame": 1151,
+          "endFrame": 1156,
+          "probability": 0.974
+        },
+        {
+          "word": "balls.",
+          "start": 38.54,
+          "end": 38.76,
+          "startFrame": 1156,
+          "endFrame": 1163,
+          "probability": 0.976
+        }
+      ]
+    }
+  ]
+}

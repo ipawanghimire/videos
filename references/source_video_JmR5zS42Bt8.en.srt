@@ -1,0 +1,2384 @@
+1
+00:00:00,000 --> 00:00:04,200
+Everyone teaches you how to make those
+
+2
+00:00:01,500 --> 00:00:06,000
+3D videos with Claude Code, but nobody
+
+3
+00:00:04,200 --> 00:00:07,900
+teaches you how to use antigravity to do
+
+4
+00:00:06,000 --> 00:00:10,400
+it for free. Take a look at this
+
+5
+00:00:07,900 --> 00:00:12,400
+channel, Zelva Studio. It has been going
+
+6
+00:00:10,400 --> 00:00:13,900
+viral recently, and everyone has been
+
+7
+00:00:12,400 --> 00:00:16,000
+wondering how to make videos in this
+
+8
+00:00:13,900 --> 00:00:17,800
+style. the ones that put it behind a
+
+9
+00:00:16,000 --> 00:00:20,400
+paywall still can't figure out how to
+
+10
+00:00:17,800 --> 00:00:22,200
+achieve this style. Well, I managed to
+
+11
+00:00:20,400 --> 00:00:24,600
+successfully replicate his style, and
+
+12
+00:00:22,200 --> 00:00:26,700
+I'm giving it out to you for free. I
+
+13
+00:00:24,600 --> 00:00:29,400
+also replicated Rick Clips videos, I
+
+14
+00:00:26,700 --> 00:00:32,000
+replicated Zack D Films, and Fern. No
+
+15
+00:00:29,400 --> 00:00:33,800
+blender, just code. At first, I didn't
+
+16
+00:00:32,000 --> 00:00:36,600
+think antigravity could even make those
+
+17
+00:00:33,800 --> 00:00:38,200
+cool 3D videos until I actually used it.
+
+18
+00:00:36,600 --> 00:00:40,200
+I never ran out of credits, and
+
+19
+00:00:38,200 --> 00:00:42,200
+generations were 10 times faster than
+
+20
+00:00:40,200 --> 00:00:44,000
+with Claude. So this video is going to
+
+21
+00:00:42,200 --> 00:00:46,300
+be a well-detailed course on how to
+
+22
+00:00:44,000 --> 00:00:48,400
+actually make 3D videos with antigravity
+
+23
+00:00:46,300 --> 00:00:50,400
+for free. We are going to replicate
+
+24
+00:00:48,400 --> 00:00:51,900
+different 3D styles of different YouTube
+
+25
+00:00:50,400 --> 00:00:54,200
+channels that are going viral as we
+
+26
+00:00:51,900 --> 00:00:56,600
+speak. The very last one will cover how
+
+27
+00:00:54,200 --> 00:00:58,200
+to make videos like Zelva Studios. So
+
+28
+00:00:56,600 --> 00:01:00,200
+first, we'll show you how to make videos
+
+29
+00:00:58,200 --> 00:01:02,200
+like Rick Clips. Then we'll show you how
+
+30
+00:01:00,200 --> 00:01:05,000
+to make Netflix-style documentaries.
+
+31
+00:01:02,200 --> 00:01:07,700
+Then pixelated 3D explainers. Then the
+
+32
+00:01:05,000 --> 00:01:09,000
+viral In This Town Roblox meme. Then
+
+33
+00:01:07,700 --> 00:01:11,800
+we'll show you how to make Zack D
+
+34
+00:01:09,000 --> 00:01:14,400
+Films-type videos. Then Fern-style of 3D
+
+35
+00:01:11,800 --> 00:01:16,800
+videos. And lastly, Zelva Studio-style
+
+36
+00:01:14,400 --> 00:01:19,300
+of videos. All with antigravity for
+
+37
+00:01:16,800 --> 00:01:21,500
+free. This course is going to be packed
+
+38
+00:01:19,300 --> 00:01:23,900
+with knowledge. Now we are going to use
+
+39
+00:01:21,500 --> 00:01:26,000
+a lot of skills, references, prompts,
+
+40
+00:01:23,900 --> 00:01:28,300
+and documents in this video. If you want
+
+41
+00:01:26,000 --> 00:01:29,700
+them for free, first like the video,
+
+42
+00:01:28,300 --> 00:01:32,400
+then subscribe to the channel, and
+
+43
+00:01:29,700 --> 00:01:33,900
+comment, I want the AI document. Once my
+
+44
+00:01:32,400 --> 00:01:36,400
+bot sees you've done all three of these
+
+45
+00:01:33,900 --> 00:01:38,400
+things, it'll send it over to you.
+
+46
+00:01:36,400 --> 00:01:41,500
+Here are five antigravity skills that
+
+47
+00:01:38,400 --> 00:01:44,400
+would help you a lot in this video. One,
+
+48
+00:01:41,500 --> 00:01:47,800
+Three.js skills. Builds your 3D scenes,
+
+49
+00:01:44,400 --> 00:01:50,800
+cameras, and lighting. Two, watch. Your
+
+50
+00:01:47,800 --> 00:01:54,500
+agent watches any video frame by frame.
+
+51
+00:01:50,800 --> 00:01:58,200
+Three, REA video. Reverse engineers any
+
+52
+00:01:54,500 --> 00:02:01,692
+video shot by shot. Four, shot director.
+
+53
+00:01:58,200 --> 00:02:03,892
+Real camera language for shot. Five, web
+
+54
+00:02:01,692 --> 00:02:06,592
+app testing. Your agent checks its own
+
+55
+00:02:03,892 --> 00:02:08,892
+renders. Now, let's get started. Part
+
+56
+00:02:06,592 --> 00:02:11,392
+one, Ricks Clips. A 3D stickman style
+
+57
+00:02:08,892 --> 00:02:14,092
+with 220,000 subscribers
+
+58
+00:02:11,392 --> 00:02:16,492
+and 12 million views on one short.
+
+59
+00:02:14,092 --> 00:02:17,792
+Okay, so this is the very first style
+
+60
+00:02:16,492 --> 00:02:19,092
+that we are going to replicate with
+
+61
+00:02:17,792 --> 00:02:20,692
+Anti-Gravity.
+
+62
+00:02:19,092 --> 00:02:22,692
+A lot of people have made tons of
+
+63
+00:02:20,692 --> 00:02:24,892
+tutorials on this because the style is
+
+64
+00:02:22,692 --> 00:02:27,092
+actually very unique and it is going
+
+65
+00:02:24,892 --> 00:02:29,292
+viral right now as we speak. It's
+
+66
+00:02:27,092 --> 00:02:31,892
+accumulating thousands and thousands of
+
+67
+00:02:29,292 --> 00:02:34,492
+views. Actually, millions of views. As
+
+68
+00:02:31,892 --> 00:02:36,192
+you can see, 12 million views. And I'm
+
+69
+00:02:34,492 --> 00:02:38,492
+going to show you how we can replicate
+
+70
+00:02:36,192 --> 00:02:40,992
+this for free with Anti-Gravity as the
+
+71
+00:02:38,492 --> 00:02:42,592
+very first lesson in this course.
+
+72
+00:02:40,992 --> 00:02:45,092
+So I'm going to teach you how you can
+
+73
+00:02:42,592 --> 00:02:47,092
+actually engineer the prompt for this.
+
+74
+00:02:45,092 --> 00:02:48,692
+Then afterward, I'll show you how to get
+
+75
+00:02:47,092 --> 00:02:50,792
+the skill that I'm going to make so that
+
+76
+00:02:48,692 --> 00:02:52,292
+it's easier for you. But first of all,
+
+77
+00:02:50,792 --> 00:02:54,292
+you need to be able to learn how to
+
+78
+00:02:52,292 --> 00:02:55,892
+engineer the prompt yourself so that if
+
+79
+00:02:54,292 --> 00:02:57,792
+there's any other style you want to
+
+80
+00:02:55,892 --> 00:03:00,292
+replicate, you can work together with
+
+81
+00:02:57,792 --> 00:03:02,092
+Anti-Gravity to achieve it. So I want
+
+82
+00:03:00,292 --> 00:03:03,692
+you to open up your Anti-Gravity and
+
+83
+00:03:02,092 --> 00:03:05,692
+make sure you have a project set up
+
+84
+00:03:03,692 --> 00:03:07,392
+specifically for what you're doing.
+
+85
+00:03:05,692 --> 00:03:09,392
+Whenever you come across a video whose
+
+86
+00:03:07,392 --> 00:03:11,592
+style you'd like to replicate, what you
+
+87
+00:03:09,392 --> 00:03:12,692
+want to do is get a few reference videos
+
+88
+00:03:11,592 --> 00:03:14,292
+from the site.
+
+89
+00:03:12,692 --> 00:03:16,892
+So I've gotten two videos from this
+
+90
+00:03:14,292 --> 00:03:18,692
+particular channel and essentially this
+
+91
+00:03:16,892 --> 00:03:20,592
+is what you are going to do.
+
+92
+00:03:18,692 --> 00:03:22,592
+Here you want to describe the style you
+
+93
+00:03:20,592 --> 00:03:24,392
+want to replicate and don't worry about
+
+94
+00:03:22,592 --> 00:03:25,992
+the documents provided. You can just
+
+95
+00:03:24,392 --> 00:03:28,292
+retrieve them to see the mechanism of
+
+96
+00:03:25,992 --> 00:03:30,992
+how it works and then you can basically
+
+97
+00:03:28,292 --> 00:03:32,892
+paste it in here. For this, you actually
+
+98
+00:03:30,992 --> 00:03:36,192
+want to use the free model that is also
+
+99
+00:03:32,892 --> 00:03:38,292
+capable, which is Gemini 4 Neon in here.
+
+100
+00:03:36,192 --> 00:03:40,592
+And essentially, it's to create this PDF
+
+101
+00:03:38,292 --> 00:03:42,492
+guide for Gemini to follow. Now this
+
+102
+00:03:40,592 --> 00:03:44,692
+particular PDF will also be in the
+
+103
+00:03:42,492 --> 00:03:46,592
+description for easy access so that you
+
+104
+00:03:44,692 --> 00:03:48,192
+don't need to spend unnecessary tokens
+
+105
+00:03:46,592 --> 00:03:50,592
+or usage power.
+
+106
+00:03:48,192 --> 00:03:53,492
+So this is what you provided. Now I'm
+
+107
+00:03:50,592 --> 00:03:55,292
+just going to paste in this PDF. So here
+
+108
+00:03:53,492 --> 00:03:57,292
+I have pasted in the prompt and our
+
+109
+00:03:55,292 --> 00:03:59,592
+references because we also created
+
+110
+00:03:57,292 --> 00:04:02,092
+reference images for it to actually use.
+
+111
+00:03:59,592 --> 00:04:03,894
+Then using Gemini 4 Neon, I'm going to
+
+112
+00:04:02,092 --> 00:04:05,894
+press enter. But the process is
+
+113
+00:04:03,894 --> 00:04:08,094
+basically this. Any video you see
+
+114
+00:04:05,894 --> 00:04:10,194
+online, simply go ahead and download the
+
+115
+00:04:08,094 --> 00:04:12,394
+videos that you want to replicate. Then
+
+116
+00:04:10,194 --> 00:04:14,894
+after that, what you want to do is paste
+
+117
+00:04:12,394 --> 00:04:16,694
+in a prompt like this. Hey, you want to
+
+118
+00:04:14,894 --> 00:04:19,894
+get this style where the background is
+
+119
+00:04:16,694 --> 00:04:21,494
+in 3D. The characters are 2D stickman
+
+120
+00:04:19,894 --> 00:04:24,094
+and you must ensure that it is a
+
+121
+00:04:21,494 --> 00:04:26,194
+one-to-one style. It should be well
+
+122
+00:04:24,094 --> 00:04:28,494
+detailed so you can also look at how the
+
+123
+00:04:26,194 --> 00:04:30,794
+script is written, how the camera moves,
+
+124
+00:04:28,494 --> 00:04:32,694
+and how the video is directed so that
+
+125
+00:04:30,794 --> 00:04:34,894
+you can get exactly the type of result
+
+126
+00:04:32,694 --> 00:04:36,794
+that you particularly want. And as you
+
+127
+00:04:34,894 --> 00:04:39,494
+can see right here, it is currently
+
+128
+00:04:36,794 --> 00:04:41,994
+studying. Now it is done. And this is
+
+129
+00:04:39,494 --> 00:04:44,894
+why I love anti-gravity with Gemini for
+
+130
+00:04:41,994 --> 00:04:46,794
+Neon. Not only is it fast, but it is
+
+131
+00:04:44,894 --> 00:04:48,894
+free. And just take a look at what it
+
+132
+00:04:46,794 --> 00:04:50,694
+generated. First of all, you can look at
+
+133
+00:04:48,894 --> 00:04:52,594
+the script because the process is
+
+134
+00:04:50,694 --> 00:04:54,494
+actually quite interesting and it
+
+135
+00:04:52,594 --> 00:04:56,494
+ensures that every frame matches our
+
+136
+00:04:54,494 --> 00:04:58,394
+contact sheet because this was part of
+
+137
+00:04:56,494 --> 00:05:00,794
+our prompting technique. It made sure
+
+138
+00:04:58,394 --> 00:05:03,094
+that everything matched. And this is the
+
+139
+00:05:00,794 --> 00:05:03,994
+video generated, obviously with audio as
+
+140
+00:05:03,094 --> 00:05:06,794
+well.
+
+141
+00:05:03,994 --> 00:05:08,794
+As you can see, it has that 3D look,
+
+142
+00:05:06,794 --> 00:05:10,894
+even the same lighting as Rick's clips,
+
+143
+00:05:08,794 --> 00:05:13,194
+generated here for free. Now I just told
+
+144
+00:05:10,894 --> 00:05:15,294
+it to make a quick 10-second demo just
+
+145
+00:05:13,194 --> 00:05:17,294
+so I can show you guys how good it is.
+
+146
+00:05:15,294 --> 00:05:19,294
+It really is that everything hinges on
+
+147
+00:05:17,294 --> 00:05:21,294
+the prompt. So make sure it looks at the
+
+148
+00:05:19,294 --> 00:05:23,394
+references as it is making the video for
+
+149
+00:05:21,294 --> 00:05:25,994
+you so that it can get the exact style
+
+150
+00:05:23,394 --> 00:05:27,794
+one-to-one. Now again, if you want
+
+151
+00:05:25,994 --> 00:05:29,994
+access to the skill so that you can just
+
+152
+00:05:27,794 --> 00:05:32,294
+plug it into anti-gravity and do it,
+
+153
+00:05:29,994 --> 00:05:34,894
+just type in your idea. First of all,
+
+154
+00:05:32,294 --> 00:05:36,694
+like, subscribe, and comment, I want the
+
+155
+00:05:34,894 --> 00:05:39,294
+document, and I will send it over to
+
+156
+00:05:36,694 --> 00:05:40,494
+you. Let's head over to the next style.
+
+157
+00:05:39,294 --> 00:05:41,694
+Part two,
+
+158
+00:05:40,494 --> 00:05:43,794
+Vox.
+
+159
+00:05:41,694 --> 00:05:45,494
+Netflix style documentary with 12.7
+
+160
+00:05:43,794 --> 00:05:47,094
+million subscribers and almost 4 billion
+
+161
+00:05:45,494 --> 00:05:48,994
+views.
+
+162
+00:05:47,094 --> 00:05:51,394
+Next up, I'm going to show you how I can
+
+163
+00:05:48,994 --> 00:05:53,194
+make cool Netflix-like documentaries
+
+164
+00:05:51,394 --> 00:05:55,094
+just like this channel with millions of
+
+165
+00:05:53,194 --> 00:05:57,994
+subscribers that has accumulated more
+
+166
+00:05:55,094 --> 00:05:59,994
+than 3 billion views. This is perfect
+
+167
+00:05:57,994 --> 00:06:01,594
+for documentary channels. And you can do
+
+168
+00:05:59,994 --> 00:06:04,194
+this by just typing in your idea
+
+169
+00:06:01,594 --> 00:06:06,695
+directly on anti-gravity with Gemini for
+
+170
+00:06:04,194 --> 00:06:08,395
+Neon, even on the free plan. let me show
+
+171
+00:06:06,695 --> 00:06:10,795
+you how you can go ahead and do it.
+
+172
+00:06:08,395 --> 00:06:12,795
+Remember our rule. If you see any video
+
+173
+00:06:10,795 --> 00:06:15,195
+that you want to replicate with AI,
+
+174
+00:06:12,795 --> 00:06:17,495
+simply go ahead and download the video.
+
+175
+00:06:15,195 --> 00:06:19,695
+Download around two to three references
+
+176
+00:06:17,495 --> 00:06:21,695
+and then use a similar prompt pattern.
+
+177
+00:06:19,695 --> 00:06:23,795
+With this, simply go ahead and tell
+
+178
+00:06:21,695 --> 00:06:25,795
+Anti-Gravity to create a detailed prompt
+
+179
+00:06:23,795 --> 00:06:28,095
+guide for itself to replicate it. For
+
+180
+00:06:25,795 --> 00:06:31,395
+me, this is what I got. The skill for
+
+181
+00:06:28,095 --> 00:06:33,095
+this, the MD file, and the references.
+
+182
+00:06:31,395 --> 00:06:34,995
+Obviously, all of these things will be
+
+183
+00:06:33,095 --> 00:06:37,195
+in the description. If you want access
+
+184
+00:06:34,995 --> 00:06:39,495
+to it, you know what to do. Subscribe
+
+185
+00:06:37,195 --> 00:06:41,595
+and comment, I want the documents, and
+
+186
+00:06:39,495 --> 00:06:43,795
+my bot will send it over. So all you
+
+187
+00:06:41,595 --> 00:06:45,695
+need to do is paste in the MD file and
+
+188
+00:06:43,795 --> 00:06:47,795
+then paste in the references. And you
+
+189
+00:06:45,695 --> 00:06:50,195
+can add something like a quick test just
+
+190
+00:06:47,795 --> 00:06:52,495
+to see a demo before you fully commit.
+
+191
+00:06:50,195 --> 00:06:54,795
+Let's see. When done going through it,
+
+192
+00:06:52,495 --> 00:06:56,895
+make a 15-second demo video based on
+
+193
+00:06:54,795 --> 00:06:58,495
+what This is just to ensure that once
+
+194
+00:06:56,895 --> 00:07:00,895
+it's done reading the references and the
+
+195
+00:06:58,495 --> 00:07:02,995
+MD file, it actually makes a demo so we
+
+196
+00:07:00,895 --> 00:07:05,095
+can see whether it's good or not. So
+
+197
+00:07:02,995 --> 00:07:07,995
+I'll just press enter. And now it's
+
+198
+00:07:05,095 --> 00:07:09,795
+cooking. Now Gemini 4 Neon and
+
+199
+00:07:07,995 --> 00:07:12,195
+Anti-Gravity have actually gotten this
+
+200
+00:07:09,795 --> 00:07:14,095
+done. And as you can see, the final
+
+201
+00:07:12,195 --> 00:07:16,595
+video is here. And this is just a
+
+202
+00:07:14,095 --> 00:07:18,995
+15-second demo. But just take a look at
+
+203
+00:07:16,595 --> 00:07:21,095
+how high quality this thing is. You no
+
+204
+00:07:18,995 --> 00:07:23,195
+longer need to pay for a video editor.
+
+205
+00:07:21,095 --> 00:07:25,495
+It does all the research for you. If you
+
+206
+00:07:23,195 --> 00:07:27,695
+have an idea, just tell it and it
+
+207
+00:07:25,495 --> 00:07:29,495
+automatically does all the research, no
+
+208
+00:07:27,695 --> 00:07:31,895
+video editing needed. And this is a
+
+209
+00:07:29,495 --> 00:07:33,995
+unique style, so YouTube themselves
+
+210
+00:07:31,895 --> 00:07:36,595
+cannot even demonetize it because this
+
+211
+00:07:33,995 --> 00:07:38,895
+style is unique. Now remember, rule
+
+212
+00:07:36,595 --> 00:07:41,595
+number one. If there's any style that
+
+213
+00:07:38,895 --> 00:07:43,495
+you naturally want, just simply tell it.
+
+214
+00:07:41,595 --> 00:07:45,795
+See, I just said how to make things
+
+215
+00:07:43,495 --> 00:07:47,995
+faster and it naturally suggests things
+
+216
+00:07:45,795 --> 00:07:50,695
+that will make it faster. And if you now
+
+217
+00:07:47,995 --> 00:07:53,395
+look here, as you can see, it suggests
+
+218
+00:07:50,695 --> 00:07:55,195
+ways on how to make it faster. So all of
+
+219
+00:07:53,395 --> 00:07:57,495
+this is just teaching you to be a better
+
+220
+00:07:55,195 --> 00:07:59,495
+prompt engineer. Part three, engineered
+
+221
+00:07:57,495 --> 00:08:03,295
+within, Pixel 3D Explainers, only eight
+
+222
+00:07:59,495 --> 00:08:03,295
+posts but 106,000 followers.
+
+223
+00:08:04,295 --> 00:08:08,297
+Now let me show you another style that
+
+224
+00:08:05,995 --> 00:08:10,697
+we are going to do. So this right here
+
+225
+00:08:08,297 --> 00:08:14,497
+is this Instagram page. It's only eight
+
+226
+00:08:10,697 --> 00:08:16,297
+posts, but it has 106,000 followers. I
+
+227
+00:08:14,497 --> 00:08:19,497
+don't know about you, but this is just
+
+228
+00:08:16,297 --> 00:08:22,797
+unbelievable. This one has 5.6 million
+
+229
+00:08:19,497 --> 00:08:25,797
+views. This one has 1.5 million views,
+
+230
+00:08:22,797 --> 00:08:28,297
+1.7 million views, and 2.2 million
+
+231
+00:08:25,797 --> 00:08:30,197
+views. Now, if you look closely, they
+
+232
+00:08:28,297 --> 00:08:32,097
+made their own unique style.
+
+233
+00:08:30,197 --> 00:08:34,397
+Essentially, they are explaining certain
+
+234
+00:08:32,097 --> 00:08:37,697
+things, but with this sort of pixelated
+
+235
+00:08:34,397 --> 00:08:40,397
+3D explainer along with an upbeat song
+
+236
+00:08:37,697 --> 00:08:42,397
+the pace matching each explanation. So,
+
+237
+00:08:40,397 --> 00:08:44,397
+this style is actually very, very
+
+238
+00:08:42,397 --> 00:08:46,597
+unique. And so, what you're going to do
+
+239
+00:08:44,397 --> 00:08:48,997
+again is if you want to replicate this
+
+240
+00:08:46,597 --> 00:08:51,997
+style, simply get about three or four
+
+241
+00:08:48,997 --> 00:08:54,197
+references, open and see everything, and
+
+242
+00:08:51,997 --> 00:08:56,797
+essentially paste a prompt like this.
+
+243
+00:08:54,197 --> 00:08:58,797
+So, you can see do for this style how
+
+244
+00:08:56,797 --> 00:09:01,397
+the pace is matching the upbeat music
+
+245
+00:08:58,797 --> 00:09:02,997
+and the pixelated 3D. Now, obviously,
+
+246
+00:09:01,397 --> 00:09:05,097
+all of these skills will be available to
+
+247
+00:09:02,997 --> 00:09:07,697
+subscribers who comment at once the AI
+
+248
+00:09:05,097 --> 00:09:09,897
+documents. But this is just me teaching
+
+249
+00:09:07,697 --> 00:09:11,997
+how to be a good prompt engineer. So, as
+
+250
+00:09:09,897 --> 00:09:14,297
+you can see, these are the references,
+
+251
+00:09:11,997 --> 00:09:16,497
+and this is the MD file and ref folder
+
+252
+00:09:14,297 --> 00:09:18,597
+that I got. So, just simply paste it in
+
+253
+00:09:16,497 --> 00:09:20,497
+here. Don't worry. If you want the easy
+
+254
+00:09:18,597 --> 00:09:22,697
+life, all of these things will be in the
+
+255
+00:09:20,497 --> 00:09:24,697
+description. Paste it in here, and I'll
+
+256
+00:09:22,697 --> 00:09:27,697
+be okay. When do I make a short
+
+257
+00:09:24,697 --> 00:09:29,997
+10-second video in this style? So, yeah,
+
+258
+00:09:27,697 --> 00:09:32,197
+I'll just say when you are done reading
+
+259
+00:09:29,997 --> 00:09:34,897
+this file, make a 10-second video in
+
+260
+00:09:32,197 --> 00:09:36,797
+this style. So, it is done. I'll just
+
+261
+00:09:34,897 --> 00:09:39,197
+take a look at what is generated. As you
+
+262
+00:09:36,797 --> 00:09:41,897
+can see, it's copied that style one to
+
+263
+00:09:39,197 --> 00:09:43,697
+one using Gemini 4 Neon. And this way,
+
+264
+00:09:41,897 --> 00:09:45,997
+you can actually try this even on the
+
+265
+00:09:43,697 --> 00:09:48,497
+web. Obviously, using anti-gravity on
+
+266
+00:09:45,997 --> 00:09:50,997
+your PC is much better. But we have
+
+267
+00:09:48,497 --> 00:09:52,797
+successfully achieved this exact style
+
+268
+00:09:50,997 --> 00:09:54,497
+that we have wanted. Some people would
+
+269
+00:09:52,797 --> 00:09:57,297
+even think that this was generated with
+
+270
+00:09:54,497 --> 00:09:59,297
+Opus. Now, obviously, if you still find
+
+271
+00:09:57,297 --> 00:10:01,497
+some issues, always be sure to tell
+
+272
+00:09:59,297 --> 00:10:03,397
+Claude. Part four, the viral Roblox
+
+273
+00:10:01,497 --> 00:10:06,997
+story style. Reels like these pull an
+
+274
+00:10:03,397 --> 00:10:06,997
+estimated 5 million views each.
+
+275
+00:10:08,197 --> 00:10:12,998
+Now, the next style is this viral Roblox
+
+276
+00:10:10,698 --> 00:10:15,198
+style, where in this world they more or
+
+277
+00:10:12,998 --> 00:10:17,298
+less use a very fun script along with a
+
+278
+00:10:15,198 --> 00:10:19,798
+very funny meme in order to get a
+
+279
+00:10:17,298 --> 00:10:22,298
+realistic and truly engaging piece of
+
+280
+00:10:19,798 --> 00:10:24,198
+content using the Roblox style. So
+
+281
+00:10:22,298 --> 00:10:27,098
+that's what we're going to do, again
+
+282
+00:10:24,198 --> 00:10:28,798
+using our normal method. So as always,
+
+283
+00:10:27,098 --> 00:10:30,998
+pick four videos from this page and
+
+284
+00:10:28,798 --> 00:10:33,498
+download them. Then in order to get
+
+285
+00:10:30,998 --> 00:10:35,698
+those large detailed MD prompts with the
+
+286
+00:10:33,498 --> 00:10:36,898
+reference folder, this is essentially
+
+287
+00:10:35,698 --> 00:10:39,398
+the prompt structure that you should
+
+288
+00:10:36,898 --> 00:10:40,798
+use. I've already done it here, but this
+
+289
+00:10:39,398 --> 00:10:42,898
+is the way you want to recreate this
+
+290
+00:10:40,798 --> 00:10:45,298
+style in just 3D code.
+
+291
+00:10:42,898 --> 00:10:47,398
+Take note of the references, write a
+
+292
+00:10:45,298 --> 00:10:49,198
+very detailed prompt together with the
+
+293
+00:10:47,398 --> 00:10:51,398
+reference. Take a look at all the
+
+294
+00:10:49,198 --> 00:10:54,198
+frames, how they are, how they script
+
+295
+00:10:51,398 --> 00:10:56,198
+their videos, the scenes, the direction.
+
+296
+00:10:54,198 --> 00:10:58,498
+I want the prompt to be very detailed
+
+297
+00:10:56,198 --> 00:11:00,498
+and ensure it's a one over one replica.
+
+298
+00:10:58,498 --> 00:11:02,798
+Now the whole point is that whatever
+
+299
+00:11:00,498 --> 00:11:04,398
+video you see online, you can try to get
+
+300
+00:11:02,798 --> 00:11:07,098
+it by just pasting in the references
+
+301
+00:11:04,398 --> 00:11:09,298
+here and this. Now whichever style
+
+302
+00:11:07,098 --> 00:11:11,498
+you're going for or whatever inspiration
+
+303
+00:11:09,298 --> 00:11:12,998
+you're going for, you can actually maybe
+
+304
+00:11:11,498 --> 00:11:15,398
+add certain scenes that you want to
+
+305
+00:11:12,998 --> 00:11:17,498
+ensure are in the prompt. But this is
+
+306
+00:11:15,398 --> 00:11:19,698
+just the baseline, the general outlook
+
+307
+00:11:17,498 --> 00:11:21,998
+of how to get those very large essential
+
+308
+00:11:19,698 --> 00:11:24,598
+prompts and guides for your other agents
+
+309
+00:11:21,998 --> 00:11:26,298
+to use inside anti-gravity. Like right
+
+310
+00:11:24,598 --> 00:11:28,598
+now I'm going to create a new
+
+311
+00:11:26,298 --> 00:11:30,998
+conversation. Right now I've created the
+
+312
+00:11:28,598 --> 00:11:32,998
+Roblox style prompt. You can see this is
+
+313
+00:11:30,998 --> 00:11:35,698
+the MD file which is what we're going to
+
+314
+00:11:32,998 --> 00:11:37,498
+use because it's easier for AI. And
+
+315
+00:11:35,698 --> 00:11:39,998
+these are more or less the references
+
+316
+00:11:37,498 --> 00:11:42,198
+and all of this. Then if you click on
+
+317
+00:11:39,998 --> 00:11:44,798
+it, you can see just how detailed this
+
+318
+00:11:42,198 --> 00:11:47,798
+is, really getting the AI to understand
+
+319
+00:11:44,798 --> 00:11:50,898
+how to work. So now obviously the prompt
+
+320
+00:11:47,798 --> 00:11:53,398
+is most important. So I can drag it in
+
+321
+00:11:50,898 --> 00:11:55,698
+and also drag in the references as well.
+
+322
+00:11:53,398 --> 00:11:59,298
+Like okay, once it's done reading the
+
+323
+00:11:55,698 --> 00:12:01,598
+files for the create a 15 second demo
+
+324
+00:11:59,298 --> 00:12:04,598
+and I'll basically send it over and it's
+
+325
+00:12:01,598 --> 00:12:07,798
+going to start cooking and now it is
+
+326
+00:12:04,598 --> 00:12:10,298
+finally done. It is finally done and
+
+327
+00:12:07,798 --> 00:12:12,198
+this right here is the video. As you can
+
+328
+00:12:10,298 --> 00:12:14,299
+see, you've replicated the style as
+
+329
+00:12:12,198 --> 00:12:16,699
+well, especially the realistic lighting
+
+330
+00:12:14,299 --> 00:12:18,899
+that comes with Roblox. Blocks, it has
+
+331
+00:12:16,699 --> 00:12:21,699
+been able to replicate it. Obviously,
+
+332
+00:12:18,899 --> 00:12:23,999
+sometimes it's not perfect. So right now
+
+333
+00:12:21,699 --> 00:12:25,199
+I can tell, okay, make the characters
+
+334
+00:12:23,999 --> 00:12:27,199
+move more.
+
+335
+00:12:25,199 --> 00:12:29,199
+So essentially, each time you correct
+
+336
+00:12:27,199 --> 00:12:32,399
+it, and I always recommend you do a
+
+337
+00:12:29,199 --> 00:12:34,299
+short 10 to 15 seconds demo, I just say
+
+338
+00:12:32,399 --> 00:12:36,799
+make the characters move more, just like
+
+339
+00:12:34,299 --> 00:12:39,499
+that, and it's adjusted perfectly. But
+
+340
+00:12:36,799 --> 00:12:42,599
+yeah, so I've gotten this style, and as
+
+341
+00:12:39,499 --> 00:12:44,999
+you can see, it's very very good. No
+
+342
+00:12:42,599 --> 00:12:46,999
+need to be outrageous. Please just learn
+
+343
+00:12:44,999 --> 00:12:49,199
+how to do this. You can literally learn
+
+344
+00:12:46,999 --> 00:12:51,099
+how to do it yourself. Part five, Zach D
+
+345
+00:12:49,199 --> 00:12:53,899
+Films photoreal 3D shorts with almost 30
+
+346
+00:12:51,099 --> 00:12:53,899
+million subscribers.
+
+347
+00:12:56,299 --> 00:13:01,499
+So now time to the actual complicated or
+
+348
+00:12:59,299 --> 00:13:03,699
+complex styles of video that we're going
+
+349
+00:13:01,499 --> 00:13:06,399
+to replicate. First of all, it's the
+
+350
+00:13:03,699 --> 00:13:08,999
+Zach D Films style of video where, as
+
+351
+00:13:06,399 --> 00:13:10,499
+you can see, for the longest time people
+
+352
+00:13:08,999 --> 00:13:11,999
+thought that you could only do this with
+
+353
+00:13:10,499 --> 00:13:14,199
+Blender, that you had to be a
+
+354
+00:13:11,999 --> 00:13:16,899
+professional with every frame costing
+
+355
+00:13:14,199 --> 00:13:19,399
+you thousands of dollars. Well, with
+
+356
+00:13:16,899 --> 00:13:21,999
+Gemini for Neon, you can even do this
+
+357
+00:13:19,399 --> 00:13:24,099
+for free with anti-gravity. So once
+
+358
+00:13:21,999 --> 00:13:26,399
+again, what you're going to do is copy
+
+359
+00:13:24,099 --> 00:13:28,499
+at least two or three references or two
+
+360
+00:13:26,399 --> 00:13:30,299
+videos that you like to rip and take
+
+361
+00:13:28,499 --> 00:13:33,099
+those reference videos that you want to
+
+362
+00:13:30,299 --> 00:13:34,999
+use and create a proper MD file. So
+
+363
+00:13:33,099 --> 00:13:37,699
+right now I've got our MD file on the
+
+364
+00:13:34,999 --> 00:13:39,499
+left, and once again, we can just simply
+
+365
+00:13:37,699 --> 00:13:41,199
+paste that in. Always include the
+
+366
+00:13:39,499 --> 00:13:43,799
+reference back, and when you're done
+
+367
+00:13:41,199 --> 00:13:46,699
+with the file, the folder, create a
+
+368
+00:13:43,799 --> 00:13:49,899
+short, obviously, 8 seconds in this
+
+369
+00:13:46,699 --> 00:13:51,799
+style. Now obviously it's just a demo
+
+370
+00:13:49,899 --> 00:13:54,599
+because the Zach D Films style is pretty
+
+371
+00:13:51,799 --> 00:13:56,299
+complex. So we'll generate a short demo
+
+372
+00:13:54,599 --> 00:13:59,799
+and then from there we'll work towards
+
+373
+00:13:56,299 --> 00:14:01,699
+it. All right, so it's finally done. And
+
+374
+00:13:59,799 --> 00:14:03,999
+this right here is the video. You can
+
+375
+00:14:01,699 --> 00:14:06,399
+click on it. And as you can see, we've
+
+376
+00:14:03,999 --> 00:14:09,099
+got that Zach D Films style of video.
+
+377
+00:14:06,399 --> 00:14:11,599
+However, this one doesn't have all of
+
+378
+00:14:09,099 --> 00:14:14,099
+the humans for some reason. So I'm going
+
+379
+00:14:11,599 --> 00:14:15,601
+to prompt it again. So essentially, I
+
+380
+00:14:14,099 --> 00:14:16,401
+just wanted to talk about this one with
+
+381
+00:14:15,601 --> 00:14:18,701
+it.
+
+382
+00:14:16,401 --> 00:14:21,201
+Okay, please ensure the lighting looks
+
+383
+00:14:18,701 --> 00:14:23,901
+like the reference given to you and try
+
+384
+00:14:21,201 --> 00:14:26,801
+to use a story or a demo story that
+
+385
+00:14:23,901 --> 00:14:30,001
+involves textures, lighting, camera
+
+386
+00:14:26,801 --> 00:14:32,401
+movement, most of it 100% similar to the
+
+387
+00:14:30,001 --> 00:14:34,801
+reference. So essentially, this is what
+
+388
+00:14:32,401 --> 00:14:36,601
+I've told it. I'm doing this for you so
+
+389
+00:14:34,801 --> 00:14:38,601
+you know how you can control your own
+
+390
+00:14:36,601 --> 00:14:40,801
+output. This is like the ultimate
+
+391
+00:14:38,601 --> 00:14:42,701
+course. So after this, you can go do it
+
+392
+00:14:40,801 --> 00:14:45,301
+by yourself. Now let's see what it
+
+393
+00:14:42,701 --> 00:14:47,401
+should do. Now one tip, whenever you're
+
+394
+00:14:45,301 --> 00:14:49,901
+doing or whenever you want to create
+
+395
+00:14:47,401 --> 00:14:51,401
+Zach D Films type of content, you want
+
+396
+00:14:49,901 --> 00:14:53,801
+to go ahead and download certain
+
+397
+00:14:51,401 --> 00:14:56,801
+textures. Like now, it's currently
+
+398
+00:14:53,801 --> 00:14:59,601
+downloading the HDRI and PBR textures
+
+399
+00:14:56,801 --> 00:15:02,101
+and even human GLBs. Obviously, the one
+
+400
+00:14:59,601 --> 00:15:04,101
+that's really free that was currently
+
+401
+00:15:02,101 --> 00:15:06,801
+doing and it's integrated into the
+
+402
+00:15:04,101 --> 00:15:08,201
+video. That's just a simple process. So
+
+403
+00:15:06,801 --> 00:15:10,401
+you don't need to start creating the
+
+404
+00:15:08,201 --> 00:15:12,601
+models from scratch or textures from
+
+405
+00:15:10,401 --> 00:15:14,701
+scratch. No, there are a lot of
+
+406
+00:15:12,601 --> 00:15:17,401
+royalty-free frameworks which it's going
+
+407
+00:15:14,701 --> 00:15:20,101
+to use that will simplify the process.
+
+408
+00:15:17,401 --> 00:15:22,801
+So it's done. And again, it downloaded a
+
+409
+00:15:20,101 --> 00:15:25,001
+lot of the textures. Like this, it also
+
+410
+00:15:22,801 --> 00:15:27,301
+dropped links to them, rigged humans,
+
+411
+00:15:25,001 --> 00:15:29,701
+actual assets. And this right here is
+
+412
+00:15:27,301 --> 00:15:32,001
+the video. Let's see how it looks. As
+
+413
+00:15:29,701 --> 00:15:34,401
+you can see, it actually looks like Zach
+
+414
+00:15:32,001 --> 00:15:36,701
+D Films in terms of style. So this is
+
+415
+00:15:34,401 --> 00:15:39,201
+actually pretty decent. Now we only did
+
+416
+00:15:36,701 --> 00:15:41,101
+8 seconds. So you can try and make it
+
+417
+00:15:39,201 --> 00:15:44,001
+longer and you can tweak whatever you
+
+418
+00:15:41,101 --> 00:15:46,601
+want. So like now you can see the humans
+
+419
+00:15:44,001 --> 00:15:49,001
+look dead or the hand animation with
+
+420
+00:15:46,601 --> 00:15:51,301
+this board, you can just simply tell it
+
+421
+00:15:49,001 --> 00:15:54,301
+and it looks so beautiful. I think this
+
+422
+00:15:51,301 --> 00:15:56,701
+is very very good, especially because we
+
+423
+00:15:54,301 --> 00:15:58,901
+didn't use Blender. So we didn't really
+
+424
+00:15:56,701 --> 00:16:00,801
+have to use our graphics card. So if you
+
+425
+00:15:58,901 --> 00:16:03,101
+don't have a graphics card, this is good
+
+426
+00:16:00,801 --> 00:16:05,501
+for you. And you actually still maintain
+
+427
+00:16:03,101 --> 00:16:07,701
+Zach D Films type of style and you can
+
+428
+00:16:05,501 --> 00:16:10,401
+actually use it in Gemini 4 Neon, which
+
+429
+00:16:07,701 --> 00:16:13,801
+is like a much much cheaper and free
+
+430
+00:16:10,401 --> 00:16:15,101
+version of Opus 5.5. All in all, I think
+
+431
+00:16:13,801 --> 00:16:16,501
+this is on point.
+
+432
+00:16:15,101 --> 00:16:18,402
+Part six, Fern long form 3D
+
+433
+00:16:16,501 --> 00:16:20,902
+documentaries with 5.7 million
+
+434
+00:16:18,402 --> 00:16:20,902
+subscribers.
+
+435
+00:16:23,102 --> 00:16:28,202
+So now, the next channel that we are
+
+436
+00:16:24,702 --> 00:16:31,002
+going to work with is Fern. Again, 5.7
+
+437
+00:16:28,202 --> 00:16:34,502
+million subscribers. And we have almost
+
+438
+00:16:31,002 --> 00:16:36,802
+over 760 million views. We just do
+
+439
+00:16:34,502 --> 00:16:39,402
+long-form content. They have almost over
+
+440
+00:16:36,802 --> 00:16:41,902
+600 million views. And we are going to
+
+441
+00:16:39,402 --> 00:16:43,802
+work with this Fern channel. Now, what
+
+442
+00:16:41,902 --> 00:16:46,502
+we are going to do is we're going to
+
+443
+00:16:43,802 --> 00:16:48,402
+source the most popular video, and that
+
+444
+00:16:46,502 --> 00:16:50,602
+is the one we are going to try to rip.
+
+445
+00:16:48,402 --> 00:16:52,902
+So here's what we are going to do to try
+
+446
+00:16:50,602 --> 00:16:56,102
+to replicate. So here's what we're going
+
+447
+00:16:52,902 --> 00:16:57,602
+to do. Again, remember our style. If you
+
+448
+00:16:56,102 --> 00:16:59,702
+ever see any video that you want to
+
+449
+00:16:57,602 --> 00:17:02,002
+replicate, simply get around two to
+
+450
+00:16:59,702 --> 00:17:04,402
+three references. Then, using our
+
+451
+00:17:02,002 --> 00:17:06,102
+reverse engineer any style prompt, just
+
+452
+00:17:04,402 --> 00:17:09,002
+paste the ref links here and give it to
+
+453
+00:17:06,102 --> 00:17:12,302
+your AI agent or to Gemini. So it is
+
+454
+00:17:09,002 --> 00:17:14,702
+finally done. It takes quite some time.
+
+455
+00:17:12,302 --> 00:17:17,102
+So I'm going to drag in the MD file and
+
+456
+00:17:14,702 --> 00:17:19,202
+the reference. Now, generally for all of
+
+457
+00:17:17,102 --> 00:17:21,302
+these, the most important thing is
+
+458
+00:17:19,202 --> 00:17:23,702
+honestly the prompt. Once you get the
+
+459
+00:17:21,302 --> 00:17:25,802
+prompt, you yourself can find any that
+
+460
+00:17:23,702 --> 00:17:27,702
+you like, and then it can make a proper
+
+461
+00:17:25,802 --> 00:17:30,502
+skill from there so that it will not
+
+462
+00:17:27,702 --> 00:17:32,402
+make the same mistakes. So I'll say,
+
+463
+00:17:30,502 --> 00:17:35,202
+make a 20-second demo when you're done
+
+464
+00:17:32,402 --> 00:17:37,602
+reading the file slash folder and simply
+
+465
+00:17:35,202 --> 00:17:40,302
+send it. And Gemini 4 Neon runs the
+
+466
+00:17:37,602 --> 00:17:42,702
+entire agentic workflow in anti-gravity
+
+467
+00:17:40,302 --> 00:17:44,402
+along with the entire reference group.
+
+468
+00:17:42,702 --> 00:17:46,402
+Now, obviously you're not going to be
+
+469
+00:17:44,402 --> 00:17:48,302
+able to do all of this simultaneously on
+
+470
+00:17:46,402 --> 00:17:50,202
+the free plan. You can obviously just
+
+471
+00:17:48,302 --> 00:17:52,302
+pick a particular style that you want to
+
+472
+00:17:50,202 --> 00:17:55,402
+and stick to it. That 's why I love
+
+473
+00:17:52,302 --> 00:17:58,202
+anti-gravity so much. Okay, so the Fern
+
+474
+00:17:55,402 --> 00:18:00,002
+style video is finally done. It actually
+
+475
+00:17:58,202 --> 00:18:02,502
+took some time because the Fern videos
+
+476
+00:18:00,002 --> 00:18:04,702
+were long, so you had to incorporate all
+
+477
+00:18:02,502 --> 00:18:07,302
+of that to make our perfect video. And
+
+478
+00:18:04,702 --> 00:18:10,102
+the demo is here. Now, this right here
+
+479
+00:18:07,302 --> 00:18:12,502
+is the demo in Fern style. I can really
+
+480
+00:18:10,102 --> 00:18:15,102
+see that Gemini 4 Neon with anti-gravity
+
+481
+00:18:12,502 --> 00:18:16,902
+is already cooking. Now, obviously there
+
+482
+00:18:15,102 --> 00:18:19,502
+are some errors there. You can always
+
+483
+00:18:16,902 --> 00:18:21,003
+correct it, but I I all in all, it's
+
+484
+00:18:19,502 --> 00:18:23,503
+pretty decent. Now, here's what I
+
+485
+00:18:21,003 --> 00:18:26,103
+noticed from the video. Some scenes
+
+486
+00:18:23,503 --> 00:18:27,903
+didn't make sense. So, I use a critique
+
+487
+00:18:26,103 --> 00:18:29,903
+agent to ensure that objects aren't
+
+488
+00:18:27,903 --> 00:18:32,303
+passing through each other and to ensure
+
+489
+00:18:29,903 --> 00:18:34,703
+that things make sense and look cool.
+
+490
+00:18:32,303 --> 00:18:37,103
+Now I always try to use a critique agent
+
+491
+00:18:34,703 --> 00:18:38,803
+whenever I'm doing anything AI because
+
+492
+00:18:37,103 --> 00:18:41,003
+the critique agent points out what is
+
+493
+00:18:38,803 --> 00:18:42,903
+wrong and then corrects it. That's why I
+
+494
+00:18:41,003 --> 00:18:45,203
+told you to always start with a short
+
+495
+00:18:42,903 --> 00:18:48,003
+demo. So from there you can work on it
+
+496
+00:18:45,203 --> 00:18:49,903
+properly. So this is done and as you can
+
+497
+00:18:48,003 --> 00:18:52,003
+see this is what the critique agent
+
+498
+00:18:49,903 --> 00:18:54,103
+called for us. And if you actually play
+
+499
+00:18:52,003 --> 00:18:56,503
+the video, you can see his hands are now
+
+500
+00:18:54,103 --> 00:18:59,303
+actually typing. It has that fern style
+
+501
+00:18:56,503 --> 00:19:01,903
+type of video. It's now very realistic
+
+502
+00:18:59,303 --> 00:19:05,003
+and things now make sense. Everything is
+
+503
+00:19:01,903 --> 00:19:07,403
+on point. So with this I can do fern
+
+504
+00:19:05,003 --> 00:19:08,603
+style. Let's go on to the next part
+
+505
+00:19:07,403 --> 00:19:09,803
+seven.
+
+506
+00:19:08,603 --> 00:19:12,003
+Zelva.
+
+507
+00:19:09,803 --> 00:19:15,003
+Cinematic 2D story shorts pulling 6.2
+
+508
+00:19:12,003 --> 00:19:16,903
+million views in just the past week.
+
+509
+00:19:15,003 --> 00:19:19,203
+And now this is a style that's been
+
+510
+00:19:16,903 --> 00:19:20,703
+going viral on Twitter. A lot of people
+
+511
+00:19:19,203 --> 00:19:21,903
+have been trying to replicate it using
+
+512
+00:19:20,703 --> 00:19:23,503
+Claude code.
+
+513
+00:19:21,903 --> 00:19:25,703
+But is this just being kept behind a
+
+514
+00:19:23,503 --> 00:19:27,703
+paywall? Someone selling information on
+
+515
+00:19:25,703 --> 00:19:29,703
+how to do it? They still can't manage to
+
+516
+00:19:27,703 --> 00:19:31,803
+get results like this because if you
+
+517
+00:19:29,703 --> 00:19:34,703
+take a look at this video, it's not your
+
+518
+00:19:31,803 --> 00:19:35,703
+regular AI video or even your regular 3D
+
+519
+00:19:34,703 --> 00:19:37,903
+video.
+
+520
+00:19:35,703 --> 00:19:39,403
+This one was done by professionals and
+
+521
+00:19:37,903 --> 00:19:41,403
+people have been trying to find ways to
+
+522
+00:19:39,403 --> 00:19:43,203
+replicate it. Well, I 'm going to show
+
+523
+00:19:41,403 --> 00:19:45,803
+you how you can get similar quality
+
+524
+00:19:43,203 --> 00:19:47,703
+using AI and anti-gravity.
+
+525
+00:19:45,803 --> 00:19:50,603
+This is going to be a bit involved, so
+
+526
+00:19:47,703 --> 00:19:52,803
+do stick around. Now as always, I want
+
+527
+00:19:50,603 --> 00:19:55,103
+you to gather the top five most popular
+
+528
+00:19:52,803 --> 00:19:56,703
+videos. Just simply download them, the
+
+529
+00:19:55,103 --> 00:19:58,503
+top [clears throat] five videos. And the
+
+530
+00:19:56,703 --> 00:20:01,103
+thing about this is it isn't just
+
+531
+00:19:58,503 --> 00:20:03,003
+regular Sea Dance 2.5 on its own.
+
+532
+00:20:01,103 --> 00:20:05,303
+There's a lot that goes into it. And the
+
+533
+00:20:03,003 --> 00:20:08,103
+very first step is this. Head over to
+
+534
+00:20:05,303 --> 00:20:10,403
+the site k-e.ai.
+
+535
+00:20:08,103 --> 00:20:12,803
+They essentially sell API access to all
+
+536
+00:20:10,403 --> 00:20:14,703
+the top AI models and that's the one I
+
+537
+00:20:12,803 --> 00:20:16,103
+personally recommend you get in order to
+
+538
+00:20:14,703 --> 00:20:18,703
+achieve this. We're going to use a
+
+539
+00:20:16,103 --> 00:20:20,803
+combination of Sea Dance 2.5 and
+
+540
+00:20:18,703 --> 00:20:22,303
+anti-gravity as well. I'll show you how
+
+541
+00:20:20,803 --> 00:20:24,505
+we're we're to integrate it. So you
+
+542
+00:20:22,303 --> 00:20:26,105
+actually need to fund your wallet. As
+
+543
+00:20:24,505 --> 00:20:28,505
+you can see, this is the cost of
+
+544
+00:20:26,105 --> 00:20:30,505
+everything. So just head over to billing
+
+545
+00:20:28,505 --> 00:20:32,605
+and add credits and then you'll be able
+
+546
+00:20:30,505 --> 00:20:35,405
+to get your API. All you need to do is
+
+547
+00:20:32,605 --> 00:20:37,305
+head over here, click on API keys and
+
+548
+00:20:35,405 --> 00:20:40,305
+create an API key so that you gain
+
+549
+00:20:37,305 --> 00:20:43,005
+access. That way, Antigravity itself can
+
+550
+00:20:40,305 --> 00:20:44,905
+access Seedance 2.5 and the image models
+
+551
+00:20:43,005 --> 00:20:48,205
+that we're going to use in combination
+
+552
+00:20:44,905 --> 00:20:50,305
+with 3D. Then open Antigravity. Now this
+
+553
+00:20:48,205 --> 00:20:52,405
+folder is going to be available. So just
+
+554
+00:20:50,305 --> 00:20:54,705
+subscribe and comment. Everything I've
+
+555
+00:20:52,405 --> 00:20:56,405
+used in this video, all the AI documents
+
+556
+00:20:54,705 --> 00:20:58,405
+will be available and my bot will send
+
+557
+00:20:56,405 --> 00:21:00,705
+it directly to you. So what you want to
+
+558
+00:20:58,405 --> 00:21:03,005
+do is go ahead and paste the Antigravity
+
+559
+00:21:00,705 --> 00:21:05,605
+keys right here. Then you can give it a
+
+560
+00:21:03,005 --> 00:21:07,905
+prompt like read this carefully,
+
+561
+00:21:05,605 --> 00:21:10,505
+recreate it one to one and make sure it
+
+562
+00:21:07,905 --> 00:21:13,105
+matches. Then you hit enter. I'm using a
+
+563
+00:21:10,505 --> 00:21:15,405
+prompt like this. You send it over and
+
+564
+00:21:13,105 --> 00:21:17,505
+Gemini 4 Neon starts cooking. And this
+
+565
+00:21:15,405 --> 00:21:20,005
+is where I love Antigravity. It's
+
+566
+00:21:17,505 --> 00:21:22,205
+already done. And again, there's nothing
+
+567
+00:21:20,005 --> 00:21:23,905
+like usually running out. Even on a free
+
+568
+00:21:22,205 --> 00:21:26,005
+planet it may run out, but once you get
+
+569
+00:21:23,905 --> 00:21:29,105
+a paid one, you can generate a lot of
+
+570
+00:21:26,005 --> 00:21:31,605
+content, a lot of usage. So this right
+
+571
+00:21:29,105 --> 00:21:32,905
+here is the video. And as you can see,
+
+572
+00:21:31,605 --> 00:21:35,705
+we've achieved the style that we
+
+573
+00:21:32,905 --> 00:21:38,305
+actually wanted. Now it's not perfect,
+
+574
+00:21:35,705 --> 00:21:40,405
+but this is actually very, very good.
+
+575
+00:21:38,305 --> 00:21:43,105
+Now you can work on it. You can correct
+
+576
+00:21:40,405 --> 00:21:45,005
+it. Like I can see something here. The
+
+577
+00:21:43,105 --> 00:21:46,805
+background characters don't quite stay
+
+578
+00:21:45,005 --> 00:21:49,105
+consistent and some aren't even
+
+579
+00:21:46,805 --> 00:21:51,305
+translated into our style. I can type in
+
+580
+00:21:49,105 --> 00:21:53,305
+something like this and it will fix it
+
+581
+00:21:51,305 --> 00:21:55,905
+for us. So we can achieve the style that
+
+582
+00:21:53,305 --> 00:21:58,105
+I want. But I think this is very, very
+
+583
+00:21:55,905 --> 00:22:00,905
+good. No one else has really been able
+
+584
+00:21:58,105 --> 00:22:03,105
+to crack this style except for me. So
+
+585
+00:22:00,905 --> 00:22:05,205
+please be sure to like and subscribe.
+
+586
+00:22:03,105 --> 00:22:07,305
+You can always edit it and tell the AI
+
+587
+00:22:05,205 --> 00:22:08,905
+to look at the video and correct it.
+
+588
+00:22:07,305 --> 00:22:10,605
+Tell it what's wrong, what you want
+
+589
+00:22:08,905 --> 00:22:13,305
+added, or even come up with your own
+
+590
+00:22:10,605 --> 00:22:15,405
+style. So yes, everyone else is keeping
+
+591
+00:22:13,305 --> 00:22:17,705
+this behind a paywall, but I'm giving it
+
+592
+00:22:15,405 --> 00:22:19,905
+to you for free. If you want the skill,
+
+593
+00:22:17,705 --> 00:22:22,105
+just subscribe and comment I want the AI
+
+594
+00:22:19,905 --> 00:22:23,705
+document. And my bot will personally
+
+595
+00:22:22,105 --> 00:22:26,305
+send it over to you. Please do
+
+596
+00:22:23,705 --> 00:22:26,305
+subscribe.
+

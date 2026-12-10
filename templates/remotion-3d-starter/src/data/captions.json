@@ -1,0 +1,16 @@
+{
+  "language": "en",
+  "duration": 3.0,
+  "fps": 30,
+  "totalFrames": 90,
+  "text": "Your 3D video studio is live.",
+  "words": [
+    { "word": "Your", "start": 0.1, "end": 0.45, "startFrame": 3, "endFrame": 14 },
+    { "word": "3D", "start": 0.48, "end": 0.9, "startFrame": 15, "endFrame": 27 },
+    { "word": "video", "start": 0.95, "end": 1.4, "startFrame": 29, "endFrame": 42 },
+    { "word": "studio", "start": 1.45, "end": 1.95, "startFrame": 44, "endFrame": 59 },
+    { "word": "is", "start": 2.0, "end": 2.3, "startFrame": 60, "endFrame": 69 },
+    { "word": "live.", "start": 2.35, "end": 2.85, "startFrame": 71, "endFrame": 86 }
+  ],
+  "segments": []
+}
