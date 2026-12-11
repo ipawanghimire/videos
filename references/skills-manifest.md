@@ -4,11 +4,13 @@ All skills below are installed locally in [`.agents/skills/`](../.agents/skills/
 
 ---
 
-## Installed Skill Inventory (31 Skills)
+## Installed Skill Inventory (33 Skills)
 
 | Category | Skill Name(s) | Upstream Source | Purpose |
 | :--- | :--- | :--- | :--- |
 | **Orchestration** | `video-studio-orchestrator` | Local custom skill | End-to-end 7-stage pipeline tying REAS, TTS, Whisper, Three.js, Remotion, QA & FFmpeg together |
+| **Ricks Clips Style** | `ricks-style` | Local custom skill | Turnkey 1:1 Ricks Clips viral 3D/2D Short generator (`RickBeanRig`, ~215 WPM, sentence-case captions) |
+| **YouTube Publishing** | `publish-short` | Local custom skill | Analyze finished video/script, craft viral title/description/tags, save `upload.json`, and publish publicly via logged-in Chrome |
 | **Video Ingestion & QA** | `watch` | [`bradautomates/claude-video`](https://github.com/bradautomates/claude-video) (`skills/watch`) | Download videos, extract frames via FFmpeg, transcribe & inspect frame-by-frame |
 | **Style Forensics** | `rea-video` | [`JuneYaooo/rea-video`](https://github.com/JuneYaooo/rea-video) (`skills/rea-video` + Python CLI in `.venv`) | Shot-by-shot reverse engineering into structured `VIDEO.md` remake blueprints |
 | **Cinematography** | `shot-director`, `still-to-film` | [`AustinZ21/cinematic-skills`](https://github.com/AustinZ21/cinematic-skills) | 22 camera moves, lens/framing language, beat-grid animatics, 2.5D depth parallax |

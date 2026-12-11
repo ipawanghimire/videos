@@ -31,3 +31,7 @@ models_cache/
 .DS_Store
 .env
 .env.local
+
+# Browser session profiles & upload debug screenshots (contains login cookies - NEVER commit)
+.youtube-browser-profile/
+.upload_debug.png

@@ -17,6 +17,8 @@ deep-dive: what happens if you never sleep (20s)
 night-file: the ship found floating with zero crew (60s)
 paper-atlas: how one map mistake started a war (60s)
 clone-style: <paste 2-5 YouTube Shorts / TikTok / Reels URLs>
+publish-short: plants-come-to-life
+publish-short: latest (unlisted)
 ```
 
 | Keyword | Style |
@@ -30,8 +32,9 @@ clone-style: <paste 2-5 YouTube Shorts / TikTok / Reels URLs>
 | `inside-out` | Flat 2D X-ray explainers |
 | `tall-tale` | Funny true stories in sunny 3D worlds |
 | `clone-style` | Reverse-engineer 2–5 reference URLs into a brand-new style bible & keyword |
+| `publish-short` | Analyze finished video/script, craft viral title/description/tags, and publish publicly to YouTube Shorts via logged-in Chrome |
 
-Add `(20s)` for a fast demo, `(60s)` for a full Short, or `(2K)` for a `1440×2560` master export.
+Add `(20s)` for a fast demo, `(60s)` for a full Short, `(2K)` for a `1440×2560` master export, or `(unlisted)` / `(private)` / `(draft)` with `publish-short`.
 
 ---
 
@@ -57,6 +60,10 @@ All workspace skills are auto-discovered by Antigravity on demand. See [`referen
 
 # 3. Build a visual QA contact sheet from a rendered video
 ./scripts/make_contact_sheet.sh projects/demo/out/draft.mp4 projects/demo/out/qa_sheet.png
+
+# 4. Upload a finished Short to YouTube Studio via logged-in Chrome (no API needed)
+.venv/bin/python scripts/upload_youtube_short.py --login   # one-time Google/YouTube login
+.venv/bin/python scripts/upload_youtube_short.py --video exports/plants-come-to-life.mp4 --title "What If Plants Came to Life? #Shorts" --visibility unlisted --review
 ```
 
 ## Reference Docs

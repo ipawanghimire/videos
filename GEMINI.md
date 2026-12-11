@@ -19,8 +19,9 @@ Whenever the user opens a prompt with any keyword below (e.g., `ricks-style: wha
 | **`inside-out`** | Skill `ai-antigravity-video-skill` (`styles/inside-out/`) | `templates/remotion-3d-starter/` | Flat 2D X-ray anatomical/mechanical explainers |
 | **`tall-tale`** | Skill `ai-antigravity-video-skill` (`styles/tall-tale/`) | `templates/remotion-3d-starter/` | Funny true stories with 2D cartoons in sunny 3D world |
 | **`clone-style`** + URLs | Skills `watch` + `rea-video` + `references/REAS-prompt.txt` | — | Download 2–5 reference clips, create `VIDEO.md` + new reusable `STYLE_BIBLE.md` + new style keyword |
+| **`publish-short`** *(aliases: `publish`, `upload-short`, `yt-publish`)* | Skill `publish-short` + `scripts/upload_youtube_short.py` | — | Analyze video/script, craft viral title/description/tags, save `upload.json`, and publish publicly to YouTube Shorts via logged-in Chrome |
 
-**Length shorthand:** append `(20s)` / `(demo)` for a 15–20s test clip, `(60s)` / `(full)` for a full 55–65s Short, or `(2K)` for a `1440×2560` master export.
+**Length & visibility shorthand:** append `(20s)` / `(demo)` for a 15–20s test clip, `(60s)` / `(full)` for a full 55–65s Short, `(2K)` for a `1440×2560` master export, or `(unlisted)` / `(private)` / `(draft)` when using `publish-short`.
 
 ---
 
@@ -33,6 +34,7 @@ Whenever the user opens a prompt with any keyword below (e.g., `ricks-style: wha
   - `.venv/bin/python scripts/tts_generate.py` — Generate voiceovers locally (`edge-tts` or offline `kokoro`).
   - `.venv/bin/python scripts/align_captions.py` — Extract word-level timestamps (`faster-whisper`) to JSON.
   - `scripts/make_contact_sheet.sh` — Generate FFmpeg frame contact sheets for visual QA.
+  - `.venv/bin/python scripts/upload_youtube_short.py` — Upload finished Shorts to YouTube Studio via logged-in Chrome (no API needed).
 - `assets/` — Shared fonts, SFX, music, and 3D `.glb`/`.gltf` models.
 - `projects/<slug>/` — One self-contained folder per video (brief, script, audio, Remotion/Three.js source, intermediate renders).
 - `exports/` — Final approved MP4 renders ready to upload.
