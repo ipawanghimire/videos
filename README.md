@@ -17,8 +17,9 @@ deep-dive: what happens if you never sleep (20s)
 night-file: the ship found floating with zero crew (60s)
 paper-atlas: how one map mistake started a war (60s)
 clone-style: <paste 2-5 YouTube Shorts / TikTok / Reels URLs>
-publish-short: plants-come-to-life
-publish-short: latest (unlisted)
+schedule-short: wake-up-rich-demo
+schedule-short: all
+publish-short: plants-come-to-life (now)
 ```
 
 | Keyword | Style |
@@ -32,9 +33,9 @@ publish-short: latest (unlisted)
 | `inside-out` | Flat 2D X-ray explainers |
 | `tall-tale` | Funny true stories in sunny 3D worlds |
 | `clone-style` | Reverse-engineer 2–5 reference URLs into a brand-new style bible & keyword |
-| `publish-short` | Analyze finished video/script, craft viral title/description/tags, and publish publicly to YouTube Shorts via logged-in Chrome |
+| `schedule-short` *(or `publish-short`)* | Analyze video(s)/scripts, craft viral metadata, and schedule into next 2/day slot (`schedule.json`) or batch-schedule a week via logged-in Chrome |
 
-Add `(20s)` for a fast demo, `(60s)` for a full Short, `(2K)` for a `1440×2560` master export, or `(unlisted)` / `(private)` / `(draft)` with `publish-short`.
+Add `(20s)` for a fast demo, `(60s)` for a full Short, `(2K)` for a `1440×2560` master export, or `(now)` / `(unlisted)` / `(private)` / `(draft)` to override the default 2/day schedule.
 
 ---
 
@@ -61,9 +62,12 @@ All workspace skills are auto-discovered by Antigravity on demand. See [`referen
 # 3. Build a visual QA contact sheet from a rendered video
 ./scripts/make_contact_sheet.sh projects/demo/out/draft.mp4 projects/demo/out/qa_sheet.png
 
-# 4. Upload a finished Short to YouTube Studio via logged-in Chrome (no API needed)
-.venv/bin/python scripts/upload_youtube_short.py --login   # one-time Google/YouTube login
-.venv/bin/python scripts/upload_youtube_short.py --video exports/plants-come-to-life.mp4 --title "What If Plants Came to Life? #Shorts" --visibility unlisted --review
+# 4. Upload or schedule Shorts in YouTube Studio via logged-in Chrome (no API needed)
+.venv/bin/python scripts/upload_youtube_short.py --login                 # one-time Google/YouTube login
+.venv/bin/python scripts/schedule_shorts.py status                       # view schedule.json & next open 2/day slots
+.venv/bin/python scripts/schedule_shorts.py add --slug wake-up-rich-demo # schedule into next open slot
+.venv/bin/python scripts/schedule_shorts.py batch --all-ready --dry-run  # preview a full weekend batch schedule
+.venv/bin/python scripts/schedule_shorts.py batch --all-ready            # batch-schedule all ready Shorts (2/day)
 ```
 
 ## Reference Docs

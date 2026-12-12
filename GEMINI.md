@@ -11,6 +11,7 @@ Whenever the user opens a prompt with any keyword below (e.g., `ricks-style: wha
 | Keyword | Skill & Style Bible | Starter Template | Aesthetic |
 | :--- | :--- | :--- | :--- |
 | **`ricks-style`** *(aliases: `rick`, `ricks`)* | Skill `ricks-style` + `references/style-bibles/ricks-clips-style-bible.md` | `templates/ricks-clips-starter/` | Ricks Clips 1:1 (Rick-Bean 2D chars in toon-outlined 3D worlds, 215 WPM, sentence-case captions, cutaway metaphors) |
+| **`longform:rickstyles`** *(aliases: `longform-rickstyles`, `longform ricks`)* | Skill `longform-rickstyles` + `references/style-bibles/ricks-clips-style-bible.md` | `templates/ricks-clips-starter/` (16:9 chapter scaffold) | 8–12+ min 16:9 Ricks Clips long-form documentary: interactive ideation -> high-retention nested-loop script -> modular chapter-by-chapter 3D render -> FFmpeg master stitch + `.srt` + `chapters.txt` + thumbnail |
 | **`cartoon-style`** | Skill `cartoon-3d-short` + `references/style-bibles/cartoon-3d-short-style-bible.md` | `templates/cartoon-3d-template/` | Painted 3D town/world + flat 2D bean-head story shorts (no captions, march music) |
 | **`deep-dive`** | Skill `ai-antigravity-video-skill` (`styles/deep-dive/`) | `templates/remotion-3d-starter/` | Zack D. Films-like 3D "what happens if" body/science explainers |
 | **`night-file`** | Skill `ai-antigravity-video-skill` (`styles/night-file/`) | `templates/remotion-3d-starter/` | Moody 3D unsolved mysteries / true-crime shorts |
@@ -19,9 +20,9 @@ Whenever the user opens a prompt with any keyword below (e.g., `ricks-style: wha
 | **`inside-out`** | Skill `ai-antigravity-video-skill` (`styles/inside-out/`) | `templates/remotion-3d-starter/` | Flat 2D X-ray anatomical/mechanical explainers |
 | **`tall-tale`** | Skill `ai-antigravity-video-skill` (`styles/tall-tale/`) | `templates/remotion-3d-starter/` | Funny true stories with 2D cartoons in sunny 3D world |
 | **`clone-style`** + URLs | Skills `watch` + `rea-video` + `references/REAS-prompt.txt` | — | Download 2–5 reference clips, create `VIDEO.md` + new reusable `STYLE_BIBLE.md` + new style keyword |
-| **`publish-short`** *(aliases: `publish`, `upload-short`, `yt-publish`)* | Skill `publish-short` + `scripts/upload_youtube_short.py` | — | Analyze video/script, craft viral title/description/tags, save `upload.json`, and publish publicly to YouTube Shorts via logged-in Chrome |
+| **`schedule-short`** *(aliases: `publish-short`, `publish`, `upload-short`, `yt-publish`)* | Skill `publish-short` + `scripts/schedule_shorts.py` + `schedule.json` | — | Analyze video(s)/scripts, craft viral title/description/tags, save `upload.json`, and schedule into next 2/day slot (`10:00` / `19:00`, or batch-schedule a full week) via logged-in Chrome |
 
-**Length & visibility shorthand:** append `(20s)` / `(demo)` for a 15–20s test clip, `(60s)` / `(full)` for a full 55–65s Short, `(2K)` for a `1440×2560` master export, or `(unlisted)` / `(private)` / `(draft)` when using `publish-short`.
+**Length & publish shorthand:** append `(20s)` / `(demo)` for a 15–20s test clip, `(60s)` / `(full)` for a full 55–65s Short, `(2K)` for a `1440×2560` master export, or `(now)` / `(public)` / `(unlisted)` / `(private)` / `(draft)` when overriding the default 2/day schedule.
 
 ---
 
@@ -34,7 +35,8 @@ Whenever the user opens a prompt with any keyword below (e.g., `ricks-style: wha
   - `.venv/bin/python scripts/tts_generate.py` — Generate voiceovers locally (`edge-tts` or offline `kokoro`).
   - `.venv/bin/python scripts/align_captions.py` — Extract word-level timestamps (`faster-whisper`) to JSON.
   - `scripts/make_contact_sheet.sh` — Generate FFmpeg frame contact sheets for visual QA.
-  - `.venv/bin/python scripts/upload_youtube_short.py` — Upload finished Shorts to YouTube Studio via logged-in Chrome (no API needed).
+  - `.venv/bin/python scripts/upload_youtube_short.py` — Upload/schedule finished Shorts in YouTube Studio via logged-in Chrome (no API needed).
+  - `.venv/bin/python scripts/schedule_shorts.py` — 2-videos/day scheduler & weekend batch uploader tracked in `schedule.json`.
 - `assets/` — Shared fonts, SFX, music, and 3D `.glb`/`.gltf` models.
 - `projects/<slug>/` — One self-contained folder per video (brief, script, audio, Remotion/Three.js source, intermediate renders).
 - `exports/` — Final approved MP4 renders ready to upload.

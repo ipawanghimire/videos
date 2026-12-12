@@ -34,6 +34,7 @@ Quick Start:
 from __future__ import annotations
 
 import argparse
+from datetime import datetime
 import json
 import re
 import shutil
@@ -100,9 +101,13 @@ def load_metadata(args: argparse.Namespace) -> dict[str, Any]:
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
 
     video = args.video or meta.get("video")
+    thumbnail = args.thumbnail or meta.get("thumbnail")
     title = args.title if args.title is not None else meta.get("title")
     description = args.description if args.description is not None else meta.get("description", "")
-    visibility = (args.visibility or meta.get("visibility") or "unlisted").lower()
+    schedule_str = args.schedule if args.schedule is not None else meta.get("schedule")
+    visibility = (args.visibility or meta.get("visibility") or ("schedule" if schedule_str else "unlisted")).lower()
+    if schedule_str and visibility != "draft":
+        visibility = "schedule"
     made_for_kids = args.made_for_kids if args.made_for_kids is not None else bool(meta.get("made_for_kids", False))
 
     raw_tags = args.tags if args.tags is not None else meta.get("tags", [])
@@ -133,10 +138,12 @@ def load_metadata(args: argparse.Namespace) -> dict[str, Any]:
 
     return {
         "video": Path(video).expanduser().resolve() if video else None,
+        "thumbnail": Path(thumbnail).expanduser().resolve() if thumbnail else None,
         "title": title or "",
         "description": description or "",
         "tags": tags,
         "visibility": visibility,
+        "schedule": schedule_str,
         "made_for_kids": made_for_kids,
         "channel_url": args.channel_url or meta.get("channel_url") or STUDIO_URL,
     }
@@ -338,6 +345,126 @@ def wait_for_upload_complete(page: Any, timeout_sec: int = 600) -> str:
     raise TimeoutError(f"Upload did not finish within {timeout_sec}s (last status: {last_status!r})")
 
 
+def parse_schedule_datetime(schedule_str: str) -> datetime:
+    """Parse 'YYYY-MM-DD HH:MM' or ISO 'YYYY-MM-DDTHH:MM' into a naive local datetime."""
+    cleaned = schedule_str.strip().replace("T", " ")
+    for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%d %H:%M:%S"):
+        try:
+            return datetime.strptime(cleaned, fmt)
+        except ValueError:
+            pass
+    raise ValueError(f"Invalid --schedule format: {schedule_str!r}. Expected 'YYYY-MM-DD HH:MM' (e.g. '2026-12-12 19:00').")
+
+
+def format_date_like_sample(target_dt: datetime, sample: str) -> str:
+    """Format target_dt matching the exact locale format already shown in YouTube's date picker."""
+    s = (sample or "").strip()
+    # e.g. "12 Dec 2026" (en-GB / NP / AU)
+    if re.match(r"^\d{1,2}\s+[A-Za-z]{3,}\s+\d{4}$", s):
+        return f"{target_dt.day} {target_dt.strftime('%b %Y')}"
+    # e.g. "Dec 12, 2026" (en-US)
+    if re.match(r"^[A-Za-z]{3,}\s+\d{1,2},\s+\d{4}$", s):
+        return f"{target_dt.strftime('%b')} {target_dt.day}, {target_dt.year}"
+    # e.g. "2026-12-12"
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+        return target_dt.strftime("%Y-%m-%d")
+    # Default fallback understood by YouTube Studio
+    return f"{target_dt.strftime('%b')} {target_dt.day}, {target_dt.year}"
+
+
+def format_time_like_sample(target_dt: datetime, sample: str) -> str:
+    """Format target_dt time matching 12h AM/PM or 24h HH:MM shown in YouTube's time picker."""
+    s = (sample or "").strip().lower()
+    if "am" in s or "pm" in s:
+        hour12 = target_dt.hour % 12 or 12
+        ampm = "AM" if target_dt.hour < 12 else "PM"
+        return f"{hour12}:{target_dt.minute:02d} {ampm}"
+    return target_dt.strftime("%H:%M")
+
+
+def configure_schedule(page: Any, schedule_dt: datetime) -> None:
+    """Expand YouTube Studio's Schedule panel and set exact date & time."""
+    # Expand the Schedule container (#second-container-expand-button or Schedule radio)
+    expand = first_visible(
+        page,
+        [
+            "#second-container-expand-button",
+            'tp-yt-paper-radio-button[name="SCHEDULE"]',
+            "#schedule-radio-button",
+            '#second-container:has-text("Schedule")',
+        ],
+        timeout_ms=15000,
+    )
+    expand.scroll_into_view_if_needed()
+    expand.click()
+    time.sleep(0.7)
+
+    mod = "Meta" if sys.platform == "darwin" else "Control"
+
+    # 1. Set Date
+    date_trigger = first_visible(
+        page,
+        [
+            "ytcp-text-dropdown-trigger#datepicker-trigger",
+            "#datepicker-trigger",
+        ],
+        timeout_ms=10000,
+    )
+    date_trigger.scroll_into_view_if_needed()
+    trigger_text = (date_trigger.inner_text() or "").strip()
+    date_trigger.click()
+    time.sleep(0.5)
+
+    date_input = first_visible(
+        page,
+        [
+            "ytcp-date-picker input",
+            "tp-yt-paper-dialog ytcp-date-picker input",
+            'input[aria-label*="date" i]',
+        ],
+        timeout_ms=10000,
+    )
+    existing_date = (date_input.input_value() or trigger_text).strip()
+    formatted_date = format_date_like_sample(schedule_dt, existing_date)
+    print(f"[schedule] Setting date: {formatted_date} (detected locale sample: {existing_date!r})", flush=True)
+    date_input.click()
+    date_input.press(f"{mod}+a")
+    date_input.fill(formatted_date)
+    date_input.press("Enter")
+    time.sleep(0.5)
+
+    # 2. Set Time
+    time_input = first_visible(
+        page,
+        [
+            "#time-of-day-container input",
+            "ytcp-form-input-container#time-of-day-container input",
+            "ytcp-datetime-picker tp-yt-paper-input input",
+            'input[aria-label*="time" i]',
+        ],
+        timeout_ms=10000,
+    )
+    time_input.scroll_into_view_if_needed()
+    existing_time = (time_input.input_value() or "").strip()
+    formatted_time = format_time_like_sample(schedule_dt, existing_time)
+    print(f"[schedule] Setting time: {formatted_time} (detected locale sample: {existing_time!r})", flush=True)
+    time_input.click()
+    time.sleep(0.25)
+    time_input.press(f"{mod}+a")
+    time_input.fill(formatted_time)
+    time_input.press("Enter")
+    time.sleep(0.4)
+
+    # If a dropdown menu is still open with matching time option, click it to ensure commitment
+    try:
+        opt = page.locator(f'tp-yt-paper-item:has-text("{formatted_time}")').first
+        if opt.is_visible(timeout=500):
+            opt.click()
+            time.sleep(0.3)
+    except Exception:
+        pass
+
+
 def fill_and_upload(
     page: Any,
     video_path: Path,
@@ -345,9 +472,11 @@ def fill_and_upload(
     description: str,
     tags: list[str],
     visibility: str,
+    schedule: str | None,
     made_for_kids: bool,
     review: bool,
     wait_for_checks: bool,
+    thumbnail_path: Path | None = None,
 ) -> str | None:
     """Drive the YouTube Studio upload modal from file selection to Save/Publish."""
     print(f"[upload] Opening upload dialog for {video_path.name}...", flush=True)
@@ -392,6 +521,42 @@ def fill_and_upload(
             timeout_ms=15000,
         )
         clear_and_type_contenteditable(desc_box, description)
+
+    # 1. Details — Custom Thumbnail (optional, ideal for 16:9 long-form videos)
+    if thumbnail_path:
+        if not thumbnail_path.exists():
+            print(f"[warn] Thumbnail file not found: {thumbnail_path}", file=sys.stderr)
+        else:
+            upload_thumb = thumbnail_path
+            # YouTube enforces a strict 2 MB limit on custom thumbnails; auto-compress to crisp JPEG if needed
+            if upload_thumb.stat().st_size > 1_900_000 and shutil.which("ffmpeg"):
+                jpg_thumb = upload_thumb.with_suffix(".yt.jpg")
+                subprocess.run(
+                    [
+                        "ffmpeg", "-y", "-loglevel", "error",
+                        "-i", str(upload_thumb),
+                        "-vf", "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2",
+                        "-q:v", "2",
+                        str(jpg_thumb),
+                    ],
+                    check=False,
+                )
+                if jpg_thumb.exists() and jpg_thumb.stat().st_size > 0:
+                    upload_thumb = jpg_thumb
+            print(f"[details] Uploading custom thumbnail: {upload_thumb.name} ({upload_thumb.stat().st_size // 1024} KB)...", flush=True)
+            try:
+                thumb_input = page.locator(
+                    'ytcp-video-thumbnail-with-info input#file-loader, '
+                    'ytcp-thumbnails-compact-editor input#file-loader, '
+                    'input#file-loader[accept*="image"], '
+                    'input[type="file"][accept*="image"]'
+                ).first
+                thumb_input.wait_for(state="attached", timeout=15000)
+                thumb_input.set_input_files(str(upload_thumb))
+                time.sleep(1.5)
+                print("[details] Custom thumbnail attached!", flush=True)
+            except Exception as exc:
+                print(f"[warn] Could not attach custom thumbnail automatically ({exc}); continuing upload.", file=sys.stderr)
 
     # 1. Details — Audience ("Made for kids" — required)
     audience_sel = (
@@ -466,15 +631,23 @@ def fill_and_upload(
     if not video_url:
         video_url = extract_video_url(page)
 
-    # 4. Visibility selection
-    if visibility != "draft":
+    # 4. Visibility / Schedule selection
+    if visibility == "schedule" or schedule:
+        if not schedule:
+            raise ValueError("Visibility 'schedule' requires --schedule 'YYYY-MM-DD HH:MM'.")
+        schedule_dt = parse_schedule_datetime(schedule)
+        if schedule_dt <= datetime.now():
+            raise ValueError(f"Scheduled time {schedule_dt.strftime('%Y-%m-%d %H:%M')} is in the past.")
+        configure_schedule(page, schedule_dt)
+        print(f"[visibility] Scheduled for: {schedule_dt.strftime('%Y-%m-%d %H:%M')}", flush=True)
+    elif visibility != "draft":
         vis_map = {
             "private": ('tp-yt-paper-radio-button[name="PRIVATE"]', 'tp-yt-paper-radio-button:has-text("Private")'),
             "unlisted": ('tp-yt-paper-radio-button[name="UNLISTED"]', 'tp-yt-paper-radio-button:has-text("Unlisted")'),
             "public": ('tp-yt-paper-radio-button[name="PUBLIC"]', 'tp-yt-paper-radio-button:has-text("Public")'),
         }
         if visibility not in vis_map:
-            raise ValueError(f"Unsupported visibility: {visibility!r}. Use private, unlisted, public, or draft.")
+            raise ValueError(f"Unsupported visibility: {visibility!r}. Use private, unlisted, public, schedule, or draft.")
 
         vis_radio = first_visible(page, list(vis_map[visibility]), timeout_ms=15000)
         vis_radio.scroll_into_view_if_needed()
@@ -532,12 +705,13 @@ def fill_and_upload(
         done_btn.click()
         print(f"[publish] Clicked Save/Publish ({visibility}). Waiting for confirmation...", flush=True)
 
-        # Wait for confirmation dialog ("Video published" / "Video saved")
+        # Wait for confirmation dialog ("Video published" / "Video saved" / "Video scheduled")
         try:
             first_visible(
                 page,
                 [
                     "ytcp-video-share-dialog",
+                    'ytcp-dialog:has-text("Video scheduled")',
                     'ytcp-dialog:has-text("Video published")',
                     'ytcp-dialog:has-text("Video saved")',
                     'ytcp-button#close-button',
@@ -603,14 +777,20 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--channel-url", default=None, help="Target YouTube Studio channel URL (e.g. https://studio.youtube.com/channel/UC...).")
     parser.add_argument("--meta", default=None, help="Optional JSON file with {video, title, description, tags, visibility, made_for_kids, channel_url}.")
     parser.add_argument("--video", default=None, help="Path to the .mp4 video file to upload.")
+    parser.add_argument("--thumbnail", default=None, help="Optional path to custom thumbnail image (.png/.jpg, <2MB).")
     parser.add_argument("--title", default=None, help="Short title (max 100 chars). Defaults to filename if omitted.")
     parser.add_argument("--description", default=None, help="Video description (max 5000 chars).")
     parser.add_argument("--tags", default=None, help="Comma-separated tags (optional).")
     parser.add_argument(
         "--visibility",
-        choices=["private", "unlisted", "public", "draft"],
+        choices=["private", "unlisted", "public", "schedule", "draft"],
         default=None,
-        help="Visibility setting (default: unlisted; use 'draft' to avoid saving/publishing).",
+        help="Visibility setting (default: unlisted, or schedule if --schedule is provided).",
+    )
+    parser.add_argument(
+        "--schedule",
+        default=None,
+        help="Schedule publish date/time in local time: 'YYYY-MM-DD HH:MM' (e.g. '2026-12-12 19:00').",
     )
     parser.add_argument(
         "--made-for-kids",
@@ -689,10 +869,12 @@ def main() -> int:
             video_url = fill_and_upload(
                 page=page,
                 video_path=video_path,
+                thumbnail_path=meta["thumbnail"],
                 title=meta["title"],
                 description=meta["description"],
                 tags=meta["tags"],
                 visibility=meta["visibility"],
+                schedule=meta["schedule"],
                 made_for_kids=meta["made_for_kids"],
                 review=args.review,
                 wait_for_checks=args.wait_for_checks,
@@ -700,6 +882,8 @@ def main() -> int:
             print("\n=== Upload Complete ===", flush=True)
             print(f"Title:      {meta['title']}", flush=True)
             print(f"Visibility: {meta['visibility']}", flush=True)
+            if meta["schedule"]:
+                print(f"Scheduled:  {meta['schedule']}", flush=True)
             if video_url:
                 print(f"URL:        {video_url}", flush=True)
 
