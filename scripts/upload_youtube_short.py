@@ -102,6 +102,7 @@ def load_metadata(args: argparse.Namespace) -> dict[str, Any]:
 
     video = args.video or meta.get("video")
     thumbnail = args.thumbnail or meta.get("thumbnail")
+    related_video = args.related_video if args.related_video is not None else meta.get("related_video")
     title = args.title if args.title is not None else meta.get("title")
     description = args.description if args.description is not None else meta.get("description", "")
     schedule_str = args.schedule if args.schedule is not None else meta.get("schedule")
@@ -139,6 +140,7 @@ def load_metadata(args: argparse.Namespace) -> dict[str, Any]:
     return {
         "video": Path(video).expanduser().resolve() if video else None,
         "thumbnail": Path(thumbnail).expanduser().resolve() if thumbnail else None,
+        "related_video": related_video or None,
         "title": title or "",
         "description": description or "",
         "tags": tags,
@@ -465,6 +467,74 @@ def configure_schedule(page: Any, schedule_dt: datetime) -> None:
         pass
 
 
+def attach_related_video(page: Any, query: str) -> bool:
+    """Link a Short to a related long-form video on the same channel in YouTube Studio."""
+    print(f"[related] Linking related video matching: {query!r}...", flush=True)
+    try:
+        # Locate the Related video row/button on the Details or Video elements screen
+        trigger = first_visible(
+            page,
+            [
+                'ytcp-related-video-picker',
+                '#related-video-container',
+                'ytcp-form-input-container:has-text("Related video")',
+                'button:has-text("Related video")',
+                'div.label:has-text("Related video")',
+                '[aria-label*="Related video" i]',
+            ],
+            timeout_ms=6000,
+        )
+        trigger.scroll_into_view_if_needed()
+        trigger.click()
+        time.sleep(1.2)
+
+        # Wait for the video picker dialog to open
+        dialog = first_visible(
+            page,
+            [
+                "ytcp-video-pick-dialog",
+                "ytcp-entity-picker-dialog",
+                'tp-yt-paper-dialog:has-text("Choose a video")',
+                'tp-yt-paper-dialog:has-text("Select a video")',
+                'tp-yt-paper-dialog:has-text("Your videos")',
+            ],
+            timeout_ms=10000,
+        )
+
+        # Optional search inside the dialog if a search input exists
+        search_inp = dialog.locator('input#search-input, input[type="search"], input[placeholder*="Search" i]').first
+        if search_inp.count() > 0 and search_inp.is_visible(timeout=1500):
+            search_inp.click()
+            search_inp.fill(query)
+            search_inp.press("Enter")
+            time.sleep(1.5)
+
+        # Click the matching video row inside the picker dialog
+        row = dialog.locator(
+            f'ytcp-entity-card:has-text("{query}"), '
+            f'div:has-text("{query}")'
+        ).first
+        if row.count() > 0 and row.is_visible(timeout=4000):
+            row.click()
+            time.sleep(0.8)
+            print(f"[related] Selected related video: {query}", flush=True)
+            return True
+
+        # Fallback: click the first video card if query was an ID and search filtered to 1 item
+        first_card = dialog.locator("ytcp-entity-card, .video-card, ytcp-video-pick-dialog-row").first
+        if first_card.count() > 0 and first_card.is_visible(timeout=2000):
+            first_card.click()
+            time.sleep(0.8)
+            print("[related] Selected top video card in picker!", flush=True)
+            return True
+
+        print("[warn] Could not find matching video card in Related Video dialog.", file=sys.stderr)
+        return False
+    except Exception as exc:
+        print(f"[warn] Related video picker not available on this screen ({exc}).", file=sys.stderr)
+        return False
+
+
 def fill_and_upload(
     page: Any,
     video_path: Path,
@@ -477,6 +547,7 @@ def fill_and_upload(
     review: bool,
     wait_for_checks: bool,
     thumbnail_path: Path | None = None,
+    related_video: str | None = None,
 ) -> str | None:
     """Drive the YouTube Studio upload modal from file selection to Save/Publish."""
     print(f"[upload] Opening upload dialog for {video_path.name}...", flush=True)
@@ -613,6 +684,10 @@ def fill_and_upload(
         print(f"[info] Video URL: {video_url}", flush=True)
 
     # 2 -> 3 -> 4. Advance through Video elements -> Checks -> Visibility
+    related_done = False
+    if related_video:
+        related_done = attach_related_video(page, related_video)
+
     for step_name in ("Video elements", "Checks", "Visibility"):
         next_btn = first_visible(
             page,
@@ -626,6 +701,8 @@ def fill_and_upload(
         next_btn.click()
         print(f"[step] Moved to {step_name}", flush=True)
         time.sleep(0.8)
+        if step_name == "Video elements" and related_video and not related_done:
+            related_done = attach_related_video(page, related_video)
 
     # Re-check URL once on Visibility tab
     if not video_url:
@@ -778,6 +855,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--meta", default=None, help="Optional JSON file with {video, title, description, tags, visibility, made_for_kids, channel_url}.")
     parser.add_argument("--video", default=None, help="Path to the .mp4 video file to upload.")
     parser.add_argument("--thumbnail", default=None, help="Optional path to custom thumbnail image (.png/.jpg, <2MB).")
+    parser.add_argument("--related-video", default=None, help="Optional title/query of channel video to attach as Related Video on a Short.")
     parser.add_argument("--title", default=None, help="Short title (max 100 chars). Defaults to filename if omitted.")
     parser.add_argument("--description", default=None, help="Video description (max 5000 chars).")
     parser.add_argument("--tags", default=None, help="Comma-separated tags (optional).")
@@ -870,6 +948,7 @@ def main() -> int:
                 page=page,
                 video_path=video_path,
                 thumbnail_path=meta["thumbnail"],
+                related_video=meta["related_video"],
                 title=meta["title"],
                 description=meta["description"],
                 tags=meta["tags"],
